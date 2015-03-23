@@ -2,7 +2,7 @@
 
 # How to Connect a ST7735 Display
 
-![http://wiki.ucglib.googlecode.com/hg/pic/arduino_uno_st7735.jpg](http://wiki.ucglib.googlecode.com/hg/pic/arduino_uno_st7735.jpg)
+![pic/arduino_uno_st7735.jpg](pic/arduino_uno_st7735.jpg)
 
 ## Hardware
 
@@ -11,7 +11,7 @@ There are three important parts on this display module:
   * There are five pins for the data transfer to the display: RESET, A0, SDA, SCK, CS. This indicates a 4-wire SPI interface (A0, SDA, SCK, CS).
   * The backlight LED has two pins on the right. From the datasheet: Forward voltage of the LED is about 3.3V, current about 30mA. In this example, the LED will be powered by 5 Volt. As a result, the required resistor should have the value (5V-3.3V)/0.03A = 56 Ohm. In the picture above, the resistor is at the top left corner of the display.
 
-![http://wiki.ucglib.googlecode.com/hg/pic/st7735_blue_pcb_back.jpg](http://wiki.ucglib.googlecode.com/hg/pic/st7735_blue_pcb_back.jpg)
+![pic/st7735_blue_pcb_back.jpg](pic/st7735_blue_pcb_back.jpg)
 
 ## Wiring
 
@@ -100,6 +100,6 @@ void loop(void) {
 
 # Links
 
-  * [Wiki Main Page](ucglib.md)
-  * [Reference Manual](reference.md)
-  * [Supported Displays](displays.md)
+  * [Wiki Main Page](ucglib)
+  * [Reference Manual](reference)
+  * [Supported Displays](displays)

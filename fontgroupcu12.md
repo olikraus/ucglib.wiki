@@ -46,5 +46,5 @@ SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 
 # Links
-  * [Ucglib Wiki](ucglib.md)
-  * [Fonts, overview by group](fontgroup.md)
+  * [Ucglib Wiki](ucglib)
+  * [Fonts, overview by group](fontgroup)

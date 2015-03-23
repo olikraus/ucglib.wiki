@@ -62,5 +62,5 @@ THE SOFTWARE.
 ![http://wiki.ucglib.googlecode.com/hg/font/ucg_font_profont29r.png](http://wiki.ucglib.googlecode.com/hg/font/ucg_font_profont29r.png)
 
 # Links
-  * [Ucglib Wiki](ucglib.md)
-  * [Fonts, overview by group](fontgroup.md)
+  * [Ucglib Wiki](ucglib)
+  * [Fonts, overview by group](fontgroup)

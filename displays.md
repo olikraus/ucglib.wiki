@@ -9,7 +9,7 @@ This page describes supported displays. Ucglib only supports color displays with
   * Dimension: 128x160
   * Color Depth: 18 Bit
   * Interfaces: HW SPI, SW SPI
-  * Tutorial: [How to Connect a ST7735 Display](connectst7735.md)
+  * Tutorial: [How to Connect a ST7735 Display](connectst7735)
 
 ## Arduino Constructor
 | **Constructor** | **Description** |
@@ -28,7 +28,7 @@ This page describes supported displays. Ucglib only supports color displays with
   * Dimension: 240x320
   * Color Depth: 18 Bit
   * Interfaces: HW SPI, SW SPI
-  * Tutorial: [How to connect a ILI9341 display](connectili9341.md)
+  * Tutorial: [How to connect a ILI9341 display](connectili9341)
 
 ## Arduino Constructor
 | **Constructor** | **Description** |
@@ -47,7 +47,7 @@ This page describes supported displays. Ucglib only supports color displays with
   * Dimension: 132x132
   * Color Depth: 16 Bit
   * Interfaces: HW SPI, SW SPI
-  * Tutorial: [How to connect a PCF8833 display](connectpcf8833.md)
+  * Tutorial: [How to connect a PCF8833 display](connectpcf8833)
 
 ## Arduino Constructor
 | **Constructor** | **Description** |
@@ -86,5 +86,5 @@ This page describes supported displays. Ucglib only supports color displays with
 
 # Links
 
-  * [Wiki Main Page](ucglib.md)
-  * [Reference Manual](reference.md)
+  * [Wiki Main Page](ucglib)
+  * [Reference Manual](reference)

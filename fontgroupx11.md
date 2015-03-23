@@ -106,5 +106,5 @@ Copyright string from the font file: "Public domain font.  Share and enjoy." or 
 
 
 # Links
-  * [Ucglib Wiki](ucglib.md)
-  * [Fonts, overview by group](fontgroup.md)
+  * [Ucglib Wiki](ucglib)
+  * [Fonts, overview by group](fontgroup)

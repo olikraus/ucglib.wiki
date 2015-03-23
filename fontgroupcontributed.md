@@ -33,5 +33,5 @@ Feel free to do whatever you want with it... this font is Free in all human and 
 ![http://wiki.ucglib.googlecode.com/hg/font/ucg_font_freedoomr25n.png](http://wiki.ucglib.googlecode.com/hg/font/ucg_font_freedoomr25n.png)
 
 # Links
-  * [Ucglib Wiki](ucglib.md)
-  * [Fonts, overview by group](fontgroup.md)
+  * [Ucglib Wiki](ucglib)
+  * [Fonts, overview by group](fontgroup)

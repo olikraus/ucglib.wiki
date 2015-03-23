@@ -120,5 +120,5 @@ Font Copyright Statement: FreeUniveral (c) Stephen Wilson 2009    Original Font 
 ![http://wiki.ucglib.googlecode.com/hg/font/ucg_font_fub49n.png](http://wiki.ucglib.googlecode.com/hg/font/ucg_font_fub49n.png)
 
 # Links
-  * [Ucglib Wiki](ucglib.md)
-  * [Fonts, overview by group](fontgroup.md)
+  * [Ucglib Wiki](ucglib)
+  * [Fonts, overview by group](fontgroup)

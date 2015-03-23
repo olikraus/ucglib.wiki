@@ -5,10 +5,10 @@
 ## Breakout Board
 
 The red breakout board from the following picture is a 3.3V board. It can be connected to the Arduino Due, but requires level shifters for the Uno and Mega boards.
-![http://wiki.ucglib.googlecode.com/hg/pic/ili9341_breakout_front.jpg](http://wiki.ucglib.googlecode.com/hg/pic/ili9341_breakout_front.jpg)
+![pic/ili9341_breakout_front.jpg](pic/ili9341_breakout_front.jpg)
 
 Backlight LED requires a resistor (I have used 33 Ohm). The resistor is placed on the connector (behind the cable).
-![http://wiki.ucglib.googlecode.com/hg/pic/ili9341_breakout_back.jpg](http://wiki.ucglib.googlecode.com/hg/pic/ili9341_breakout_back.jpg)
+![pic/ili9341_breakout_back.jpg](pic/ili9341_breakout_back.jpg)
 
 ### Wiring
 
@@ -73,9 +73,9 @@ void loop(void) {
 
 The Elec Freaks Shield already includes a proper supply power for the backlight LED and also level shifters for the Arduino Uno boards
 
-![http://wiki.ucglib.googlecode.com/hg/pic/ili9341_elec_freaks_display.jpg](http://wiki.ucglib.googlecode.com/hg/pic/ili9341_elec_freaks_display.jpg)
+![pic/ili9341_elec_freaks_display.jpg](pic/ili9341_elec_freaks_display.jpg)
 
-![http://wiki.ucglib.googlecode.com/hg/pic/ili9341_elec_freaks_back.jpg](http://wiki.ucglib.googlecode.com/hg/pic/ili9341_elec_freaks_back.jpg)
+![pic/ili9341_elec_freaks_back.jpg](pic/ili9341_elec_freaks_back.jpg)
 
 The wiring is fixed by the shield:
 
@@ -94,6 +94,6 @@ Ucglib_ILI9341_18x240x320_SWSPI ucg(/*sclk=*/ 4, /*data=*/ 3, /*cd=*/ 6 , /*cs=*
 
 # Links
 
-  * [Wiki Main Page](ucglib.md)
-  * [Reference Manual](reference.md)
-  * [Supported Displays](displays.md)
+  * [Wiki Main Page](ucglib)
+  * [Reference Manual](reference)
+  * [Supported Displays](displays)

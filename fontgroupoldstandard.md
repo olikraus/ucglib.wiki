@@ -100,5 +100,5 @@ Font Copyright Statement:Copyright (C) 2006-2008 Alexey Kryukov
 ![http://wiki.ucglib.googlecode.com/hg/font/ucg_font_osb35n.png](http://wiki.ucglib.googlecode.com/hg/font/ucg_font_osb35n.png)
 
 # Links
-  * [Ucglib Wiki](ucglib.md)
-  * [Fonts, overview by group](fontgroup.md)
+  * [Ucglib Wiki](ucglib)
+  * [Fonts, overview by group](fontgroup)

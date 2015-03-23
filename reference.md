@@ -30,7 +30,7 @@ The constructor in line
 ```
 Ucglib_ST7735_18x128x160_SWSPI ucg(/*sclk=*/ 13, /*data=*/ 11, /*cd=*/ 9 , /*cs=*/ 10, /*reset=*/ 8);
 ```
-will setup Ucglib for a display with ST7735 controller. A complete list of available constructors is [here](displays.md).
+will setup Ucglib for a display with ST7735 controller. A complete list of available constructors is [here](displays).
 
 # User Reference Manual
 
@@ -39,11 +39,11 @@ will setup Ucglib for a display with ST7735 controller. A complete list of avail
 ```
 uint8_t Ucglib::begin(ucg_font_mode_fnptr fontmode)
 ```
-  * **Description:** Send init code to the display, setup internal data structures and define the text output mode. Use this command in the `setup()` of the Arduino ".ino" file. The font mode can be changed later with the [setFontMode](reference#setFontMode.md) command. However, using both methods will increase the code size of the library. If text output is not required at all, then using `UCG_FONT_MODE_NONE` will greatly reduce code size.
+  * **Description:** Send init code to the display, setup internal data structures and define the text output mode. Use this command in the `setup()` of the Arduino ".ino" file. The font mode can be changed later with the [setFontMode](reference#setfontmode) command. However, using both methods will increase the code size of the library. If text output is not required at all, then using `UCG_FONT_MODE_NONE` will greatly reduce code size.
   * **Arguments:**
     * `fontmode`: `UCG_FONT_MODE_TRANSPARENT`, `UCG_FONT_MODE_SOLID` or `UCG_FONT_MODE_NONE`
   * **Returns:** 0, if the init procedure fails.
-  * **See also:** [setFontMode](reference#setFontMode.md)
+  * **See also:** [setFontMode](reference#setfontmode)
   * **Example:**
 ```
 Ucglib4WireSWSPI ucg(ucg_dev_ssd1351_18x128x128_ilsoft, ucg_ext_ssd1351_18, /*sclk=*/ 76, /*data=*/ 75, /*cd=*/ 9 , /*cs=*/ 10, /*reset=*/ 8);	/* Arduino Due, SW SPI via HW SPI Pins */
@@ -69,7 +69,7 @@ void Ucglib::clearScreen(void)
   * **Description:** Clear the screen and reset the clip range to maximum.
   * **Arguments:** None.
   * **Returns:** -
-  * **See also:** [begin](reference#begin.md)
+  * **See also:** [begin](reference#begin)
   * **Example:**
 ```
 Ucglib4WireSWSPI ucg(ucg_dev_ssd1351_18x128x128_ilsoft, ucg_ext_ssd1351_18, /*sclk=*/ 76, /*data=*/ 75, /*cd=*/ 9 , /*cs=*/ 10, /*reset=*/ 8);
@@ -98,7 +98,7 @@ void Ucglib::drawBox(ucg_int_t x, ucg_int_t y, ucg_int_t w, ucg_int_t h)
     * `x`, `y`: Top-left position of the box.
     * `w`, `h`: Width and height of the box.
   * **Returns:** -
-  * **See also:** [setColor](reference#setColor.md) [drawFrame](reference#drawFrame.md)
+  * **See also:** [setColor](reference#setcolor) [drawFrame](reference#drawframe)
   * **Example:**
 > ![http://wiki.ucglib.googlecode.com/hg/ref/draw_box.png](http://wiki.ucglib.googlecode.com/hg/ref/draw_box.png)
 ```
@@ -117,7 +117,7 @@ void Ucglib::drawCircle(ucg_int_t x0, ucg_int_t y0, ucg_int_t rad, uint8_t optio
     * `rad`: Radius of the circle.
     * `option`: One of the following constants: `UCG_DRAW_ALL`, `UCG_DRAW_UPPER_RIGHT`, `UCG_DRAW_UPPER_LEFT`, `UCG_DRAW_LOWER_LEFT`, `UCG_DRAW_LOWER_RIGHT`
   * **Returns:** -
-  * **See also:** [setColor](reference#setColor.md) [drawDisc](reference#drawDisc.md)
+  * **See also:** [setColor](reference#setcolor) [drawDisc](reference#drawdisc)
   * **Example:**
 > ![http://wiki.ucglib.googlecode.com/hg/ref/draw_circle.png](http://wiki.ucglib.googlecode.com/hg/ref/draw_circle.png)
 ```
@@ -136,7 +136,7 @@ void Ucglib::drawDisc(ucg_int_t x0, ucg_int_t y0, ucg_int_t rad, uint8_t option)
     * `rad`: Radius of the filled circle.
     * `option`: One of the following constants: `UCG_DRAW_ALL`, `UCG_DRAW_UPPER_RIGHT`, `UCG_DRAW_UPPER_LEFT`, `UCG_DRAW_LOWER_LEFT`, `UCG_DRAW_LOWER_RIGHT`
   * **Returns:** -
-  * **See also:** [setColor](reference#setColor.md) [drawCircle](reference#drawCircle.md)
+  * **See also:** [setColor](reference#setcolor) [drawCircle](reference#drawcircle)
   * **Example:**
 > ![http://wiki.ucglib.googlecode.com/hg/ref/draw_disc.png](http://wiki.ucglib.googlecode.com/hg/ref/draw_disc.png)
 ```
@@ -154,7 +154,7 @@ void Ucglib::drawFrame(ucg_int_t x, ucg_int_t y, ucg_int_t w, ucg_int_t h)
     * `x`, `y`: Top-left position of the rectangle.
     * `w`, `h`: Width and height of the rectangle.
   * **Returns:** -
-  * **See also:** [setColor](reference#setColor.md) [drawRFrame](reference#drawRFrame.md)
+  * **See also:** [setColor](reference#setcolor) [drawRFrame](reference#drawrframe)
   * **Example:**
 > ![http://wiki.ucglib.googlecode.com/hg/ref/draw_frame.png](http://wiki.ucglib.googlecode.com/hg/ref/draw_frame.png)
 ```
@@ -167,13 +167,13 @@ ucg.drawFrame(50, 30, 45, 20);
 ```
 ucg_int_t Ucglib::drawGlyph(ucg_int_t x, ucg_int_t y, uint8_t dir, uint8_t encoding)
 ```
-  * **Description:** Draw a single character. Use current color from index 0. If the [setFontMode](reference#setFontMode.md) is `UCG_FONT_MODE_SOLID`, then the background color is defined by color index 1 (`ucg.setColor(1, r, g, b)`).
+  * **Description:** Draw a single character. Use current color from index 0. If the [setFontMode](reference#setfontmode) is `UCG_FONT_MODE_SOLID`, then the background color is defined by color index 1 (`ucg.setColor(1, r, g, b)`).
   * **Arguments:**
     * `x`, `y`: Reference position of the character.
     * `dir`: One of the values 0 (left to right), 1 (top down), 2 (right left) or 3 (bottom up)
     * `encoding`: Code number of the character.
   * **Returns:** Width of the gylph.
-  * **See also:** [setColor](reference#setColor.md) [print](reference#print.md)
+  * **See also:** [setColor](reference#setcolor) [print](reference#print)
 
 ## drawGradientBox
   * **C++ Prototype:**
@@ -185,7 +185,7 @@ void Ucglib::drawGradientBox(ucg_int_t x, ucg_int_t y, ucg_int_t w, ucg_int_t h)
     * `x`, `y`: Start position of the line.
     * `w`, `h`: Width and height of the box.
   * **Returns:** -
-  * **See also:** [setColor](reference#setColor.md)
+  * **See also:** [setColor](reference#setcolor)
   * **Note**: This procedure is part of the Ucglib extension. It must be activated during library setup.
   * **Example:**
 > ![http://wiki.ucglib.googlecode.com/hg/ref/draw_gradient_box.png](http://wiki.ucglib.googlecode.com/hg/ref/draw_gradient_box.png)
@@ -208,7 +208,7 @@ void Ucglib::drawGradientLine(ucg_int_t x, ucg_int_t y, ucg_int_t len, ucg_int_t
     * `len`: Length of the line.
     * `dir`: One of the values 0 (left to right), 1 (top down), 2 (right left) or 3 (bottom up)
   * **Returns:** -
-  * **See also:** [setColor](reference#setColor.md)
+  * **See also:** [setColor](reference#setcolor)
   * **Note**: This procedure is part of the Ucglib extension. It must be activated during library setup.
   * **Example:**
 > ![http://wiki.ucglib.googlecode.com/hg/ref/draw_gradient_line.png](http://wiki.ucglib.googlecode.com/hg/ref/draw_gradient_line.png)
@@ -229,7 +229,7 @@ void Ucglib::drawHLine(ucg_int_t x, ucg_int_t y, ucg_int_t len)
     * `x`, `y`: Left position of the horizontal line.
     * `len`: Length of the line.
   * **Returns:** -
-  * **See also:** [setColor](reference#setColor.md) [drawVLine](reference#drawVLine.md)
+  * **See also:** [setColor](reference#setcolor) [drawVLine](reference#drawvline)
   * **Example:**
 > ![http://wiki.ucglib.googlecode.com/hg/ref/draw_hline.png](http://wiki.ucglib.googlecode.com/hg/ref/draw_hline.png)
 ```
@@ -247,7 +247,7 @@ void Ucglib::drawLine(ucg_int_t x1, ucg_int_t y1, ucg_int_t x2, ucg_int_t y2)
     * `x1`, `y1`: Start pixel of the line.
     * `x2`, `y2`: End pixel of the line.
   * **Returns:** -
-  * **See also:** [setColor](reference#setColor.md) [drawVLine](reference#drawVLine.md)
+  * **See also:** [setColor](reference#setcolor) [drawVLine](reference#drawvline)
 
 ## drawPixel
   * **C++ Prototype:**
@@ -258,7 +258,7 @@ void Ucglib::drawPixelucg_int_t x, ucg_int_t y)
   * **Arguments:**
     * `x`, `y`: Position of pixel.
   * **Returns:** -
-  * **See also:** [setColor](reference#setColor.md)
+  * **See also:** [setColor](reference#setcolor)
   * **Example:**
 > ![http://wiki.ucglib.googlecode.com/hg/ref/draw_pixel.png](http://wiki.ucglib.googlecode.com/hg/ref/draw_pixel.png)
 ```
@@ -280,7 +280,7 @@ void Ucglib::drawRFrame(ucg_int_t x, ucg_int_t y, ucg_int_t w, ucg_int_t h, ucg_
     * `h`:  Height of the box or frame.
     * `r`:  Radius for the four edges.
   * **Returns:** -
-  * **See also:** [setColor](reference#setColor.md) [drawBox](reference#drawBox.md) [drawFrame](reference#drawFrame.md)
+  * **See also:** [setColor](reference#setcolor) [drawBox](reference#drawbox) [drawFrame](reference#drawframe)
   * **Example:**
 > ![http://wiki.ucglib.googlecode.com/hg/ref/draw_rbox.png](http://wiki.ucglib.googlecode.com/hg/ref/draw_rbox.png)
 > ![http://wiki.ucglib.googlecode.com/hg/ref/draw_rframe.png](http://wiki.ucglib.googlecode.com/hg/ref/draw_rframe.png)
@@ -295,13 +295,13 @@ ucg.drawRFrame(50,30, 45,20, 8);  // right picture
 ```
 ucg_int_t drawString(ucg_int_t x, ucg_int_t y, uint8_t dir, const char *str)
 ```
-  * **Description:** Draw a string. Use current color from index 0. If the [setFontMode](reference#setFontMode.md) is `UCG_FONT_MODE_SOLID`, then the background color is defined by color index 1 (`ucg.setColor(1, r, g, b)`).
+  * **Description:** Draw a string. Use current color from index 0. If the [setFontMode](reference#setfontmode) is `UCG_FONT_MODE_SOLID`, then the background color is defined by color index 1 (`ucg.setColor(1, r, g, b)`).
   * **Arguments:**
     * `x`, `y`: Reference position of the string.
     * `dir`: One of the values 0 (left to right), 1 (top down), 2 (right left) or 3 (bottom up)
     * `str`: String, which will be printed on the screen.
   * **Returns:** The width of the string.
-  * **See also:** [setColor](reference#setColor.md) [print](reference#print.md)
+  * **See also:** [setColor](reference#setcolor) [print](reference#print)
 
 ## drawTetragon
   * **C++ Prototype:**
@@ -315,7 +315,7 @@ void Ucglib::drawTetragon(int16_t x0, int16_t y0, int16_t x1, int16_t y1, int16_
     * `x2`, `y2`: Point 2 of the tetragon.
     * `x3`, `y3`: Point 3 of the tetragon.
   * **Returns:** -
-  * **See also:** [setColor](reference#setColor.md)
+  * **See also:** [setColor](reference#setcolor)
   * **Note 1:** `int16_t` argument type might be changed to `ucg_int_t` in the future.
   * **Note 2:** This procedure will only draw "simple"/convex tetragons. The result will be undefined, if the tetragon is not convex.
 
@@ -330,7 +330,7 @@ void Ucglib::drawTriangle(int16_t x0, int16_t y0, int16_t x1, int16_t y1, int16_
     * `x1`, `y1`: Point 1 of the triangle.
     * `x2`, `y2`: Point 2 of the triangle.
   * **Returns:** -
-  * **See also:** [setColor](reference#setColor.md)
+  * **See also:** [setColor](reference#setcolor)
   * **Note:** `int16_t` argument type might be changed to `ucg_int_t` in the future.
   * **Example:**
 > ![http://wiki.ucglib.googlecode.com/hg/ref/draw_triangle.png](http://wiki.ucglib.googlecode.com/hg/ref/draw_triangle.png)
@@ -351,7 +351,7 @@ void Ucglib::drawVLine(ucg_int_t x, ucg_int_t y, ucg_int_t len)
     * `x`, `y`: Top position of the vertical line.
     * `len`: Length of the line.
   * **Returns:** -
-  * **See also:** [setColor](reference#setColor.md) [drawHLine](reference#drawHLine.md)
+  * **See also:** [setColor](reference#setcolor) [drawHLine](reference#drawhline)
   * **Example:**
 > ![http://wiki.ucglib.googlecode.com/hg/ref/draw_vline.png](http://wiki.ucglib.googlecode.com/hg/ref/draw_vline.png)
 ```
@@ -369,7 +369,7 @@ void Ucglib::getFontAscent(void)
   * **Description:** Returns the height of the character 'A' or the number '1' above the baseline. For the font in the example below, getFontAscent returns the value 24.
   * **Arguments:** None.
   * **Returns:** The height of the font.
-  * **See also:** [getFontDescent](reference#getFontDescent.md)
+  * **See also:** [getFontDescent](reference#getfontdescent)
   * **Example:**
 > ![http://wiki.ucglib.googlecode.com/hg/ref/draw_text_ascent_descent.png](http://wiki.ucglib.googlecode.com/hg/ref/draw_text_ascent_descent.png)
 
@@ -382,7 +382,7 @@ void Ucglib::getFontDescent(void)
   * **Description:** Some glphys of a font might are extended below the baseline ('g' or ')'). This procedure returns the extension of these characters above baseline. If the extension is below the baseline (which is usually the case) then a negative number is returned. In the example below, the returned descent value is "-7".
   * **Arguments:** None.
   * **Returns:** The extension of the characters below the baseline.
-  * **See also:** [getFontAscent](reference#getFontAscent.md)
+  * **See also:** [getFontAscent](reference#getfontascent)
   * **Example:**
 > ![http://wiki.ucglib.googlecode.com/hg/ref/draw_text_ascent_descent.png](http://wiki.ucglib.googlecode.com/hg/ref/draw_text_ascent_descent.png)
 
@@ -394,7 +394,7 @@ ucg_int_t Ucglib::getHeight(void)
   * **Description:** Returns the height of the display.
   * **Arguments:** None.
   * **Returns:** The height of the display.
-  * **See also:** [getWidth](reference#getWidth.md)
+  * **See also:** [getWidth](reference#getwidth)
 
 ## getStrWidth
   * **C++ Prototype:**
@@ -405,7 +405,7 @@ ucg_int_t getStrWidth(const char *s)
   * **Arguments:** None.
     * `s`: A pointer to a memory location with the text.
   * **Returns:** Width of the text in pixel.
-  * **See also:** [setFont](reference#setFont.md)
+  * **See also:** [setFont](reference#setfont)
 
 ## getUcg
   * **C++ Prototype:**
@@ -425,17 +425,17 @@ ucg_int_t Ucglib::getWidth(void)
   * **Description:** Returns the width of the display.
   * **Arguments:** None.
   * **Returns:** The width of the display.
-  * **See also:** [getHeight](reference#getHeight.md)
+  * **See also:** [getHeight](reference#getheight)
 
 ## print
   * **C++ Prototype:**
 ```
 size_t Ucglib::print()
 ```
-  * **Description:** Print text or values. The print function is identical to `Serial.print` from the Arduino Environment ([see Serial.print](http://arduino.cc/en/Serial/Print)). The position of the output is defined by `setPrintPos()`, the writing direction is defined by `setPrintDir()`. Values and text will have the current color from index 0. If the [setFontMode](reference#setFontMode.md) is `UCG_FONT_MODE_SOLID`, then the background color is defined by color index 1 (`ucg.setColor(1, r, g, b)`)
+  * **Description:** Print text or values. The print function is identical to `Serial.print` from the Arduino Environment ([see Serial.print](http://arduino.cc/en/Serial/Print)). The position of the output is defined by `setPrintPos()`, the writing direction is defined by `setPrintDir()`. Values and text will have the current color from index 0. If the [setFontMode](reference#setfontmode) is `UCG_FONT_MODE_SOLID`, then the background color is defined by color index 1 (`ucg.setColor(1, r, g, b)`)
   * **Arguments:** None.
   * **Returns:** Number of characters.
-  * **See also:** [setPrintDir](reference#setPrintDir.md) [setPrintPos](reference#setPrintPos.md) [Serial.print](http://arduino.cc/en/Serial/Print)
+  * **See also:** [setPrintDir](reference#setprintdir) [setPrintPos](reference#setprintpos) [Serial.print](http://arduino.cc/en/Serial/Print)
   * **Example:**
 > ![http://wiki.ucglib.googlecode.com/hg/ref/draw_text_baseline.png](http://wiki.ucglib.googlecode.com/hg/ref/draw_text_baseline.png)
 ```
@@ -452,12 +452,12 @@ ucg.print("Ucg");
 ```
 void Ucglib::setClipRange(ucg_int_t x, ucg_int_t y, ucg_int_t w, ucg_int_t h)
 ```
-  * **Description:** Defines the drawing area for all other commands. Graphics commands are "clipped" against this area. By default this is the complete visible area of the screen. The drawing area must not be larger than the physical display size. Some other commands reset the drawing area to the size of the display ([begin](reference#begin.md), [setRotate90](reference#setRotate90.md)).
+  * **Description:** Defines the drawing area for all other commands. Graphics commands are "clipped" against this area. By default this is the complete visible area of the screen. The drawing area must not be larger than the physical display size. Some other commands reset the drawing area to the size of the display ([begin](reference#begin), [setRotate90](reference#setrotate90)).
   * **Arguments:**
     * `x`, `y`: Upper left position of the drawing area.
     * `w`, `h`: Width and height of the drawing area. Behavior is undefined for `w=0` or `h=0`.
   * **Returns:** -
-  * **See also:** [undoClipRange](reference#undoClipRange.md)
+  * **See also:** [undoClipRange](reference#undocliprange)
   * **Example:**
 > ![http://wiki.ucglib.googlecode.com/hg/ref/set_clip_range.png](http://wiki.ucglib.googlecode.com/hg/ref/set_clip_range.png)
 ```
@@ -493,9 +493,9 @@ void Ucglib::setFont(const ucg_fntpgm_uint8_t *font)
 ```
   * **Description:** Set the current font for all text and print procedures.
   * **Arguments:**
-    * `font`: Pointer to the ucg font. Fonts, which are part of Ucglib start `ucg_font_`. A list of all available fonts is [here](fontsize.md).
+    * `font`: Pointer to the ucg font. Fonts, which are part of Ucglib start `ucg_font_`. A list of all available fonts is [here](fontsize).
   * **Returns:** 0, if the init procedure fails.
-  * **See also:** [List of all available Ucg fonts](fontsize.md) [print](reference#print.md)
+  * **See also:** [List of all available Ucg fonts](fontsize) [print](reference#print)
   * **Example:**
 > ![http://wiki.ucglib.googlecode.com/hg/ref/draw_text_baseline.png](http://wiki.ucglib.googlecode.com/hg/ref/draw_text_baseline.png)
 ```
@@ -513,7 +513,7 @@ void Ucglib::setFontMode(ucg_font_mode_fnptr fontmode)
   * **Arguments:**
     * `fontmode`: `UCG_FONT_MODE_TRANSPARENT`, `UCG_FONT_MODE_SOLID` or `UCG_FONT_MODE_NONE`
   * **Returns:** 0, if the init procedure fails.
-  * **See also:** [begin](reference#begin.md) [setFont](reference#setFont.md)
+  * **See also:** [begin](reference#begin) [setFont](reference#setfont)
   * **Example 1:** `UCG_FONT_MODE_TRANSPARENT`
 > ![http://wiki.ucglib.googlecode.com/hg/ref/set_font_mode_1.png](http://wiki.ucglib.googlecode.com/hg/ref/set_font_mode_1.png)
 ```
@@ -551,10 +551,10 @@ void Ucglib::setFontPosBottom(void)
 void Ucglib::setFontPosCenter(void)
 void Ucglib::setFontPosTop(void)
 ```
-  * **Description:** Change the reference position for the character output procedures [print](reference#print.md), [drawString](reference#drawString.md) and [drawGlyph](reference#drawGlyph.md).
+  * **Description:** Change the reference position for the character output procedures [print](reference#print), [drawString](reference#drawstring) and [drawGlyph](reference#drawglyph).
   * **Arguments:** -
   * **Returns:** -
-  * **See also:** [print](reference#print.md)
+  * **See also:** [print](reference#print)
   * **Examples:**
 > Pictures below demonstrate the position of the text "Ucg" with respect to the reference position.
 ```
@@ -579,10 +579,10 @@ void Ucglib::setFontPosTop(void)
 ```
 void Ucglib::setMaxClipRange(void)
 ```
-  * **Description:** This command will reset the clip area to the full display size. It will undo any settings from [setClipRange](reference#setClipRange.md).
+  * **Description:** This command will reset the clip area to the full display size. It will undo any settings from [setClipRange](reference#setcliprange).
   * **Arguments:** -
   * **Returns:** -
-  * **See also:** [setClipRange](reference#setClipRange.md)
+  * **See also:** [setClipRange](reference#setcliprange)
 
 ## setPrintDir
   * **C++ Prototype:**
@@ -593,7 +593,7 @@ void Ucglib::setPrintDir(uint8_t dir)
   * **Arguments:**
     * `dir`: One of the values 0 (left to right), 1 (top down), 2 (right left) or 3 (bottom up).
   * **Returns:** -
-  * **See also:** [print](reference#print.md) [setPrintPos](reference#setPrintPos.md) [setFont](reference#setFont.md)
+  * **See also:** [print](reference#print) [setPrintPos](reference#setprintpos) [setFont](reference#setfont)
   * **Example:**
 > ![http://wiki.ucglib.googlecode.com/hg/ref/draw_text_dir1.png](http://wiki.ucglib.googlecode.com/hg/ref/draw_text_dir1.png)
 ```
@@ -614,7 +614,7 @@ void Ucglib::setPrintPos(ucg_int_t x, ucg_int_t y)
   * **Arguments:**
     * `x`, `y`: Reference position for the characters of the next print command.
   * **Returns:** -
-  * **See also:** [print](reference#print.md)
+  * **See also:** [print](reference#print)
   * **Example:**
 > ![http://wiki.ucglib.googlecode.com/hg/ref/draw_text_baseline.png](http://wiki.ucglib.googlecode.com/hg/ref/draw_text_baseline.png)
 ```
@@ -636,7 +636,7 @@ void Ucglib::setRotate90(void)
   * **Description:** Rotate the screen by 90, 180 or 270 degree. Depending on the aspect ratio of the display, this will put the display in portrait or landscape mode.
   * **Arguments:** -
   * **Returns:** -
-  * **See also:** [undoRotate](reference#undoRotate.md)
+  * **See also:** [undoRotate](reference#undorotate)
   * **Example:**
 
 ## setScale2x2
@@ -647,8 +647,8 @@ void Ucglib::setScale2x2(void)
   * **Description:** Scale everything by 2. This includes position values, lines, fonts, circles, etc.
   * **Arguments:** -
   * **Returns:** -
-  * **Note**: As long as scaling is active, the [screen rotation](reference#setRotate90.md) commands must not be used.
-  * **See also:** [undoScale](reference#undoScale.md)
+  * **Note**: As long as scaling is active, the [screen rotation](reference#setrotate90) commands must not be used.
+  * **See also:** [undoScale](reference#undoscale)
   * **Example:**
 > ![http://wiki.ucglib.googlecode.com/hg/ref/set_scale2x2.png](http://wiki.ucglib.googlecode.com/hg/ref/set_scale2x2.png)
 ```
@@ -671,7 +671,7 @@ void Ucglib::undoClipRange(void)
   * **Description:** Removes the clip window. All graphics commands can now write to the entire screen.
   * **Arguments:** None.
   * **Returns:** None.
-  * **See also:** [setClipRange](reference#setClipRange.md)
+  * **See also:** [setClipRange](reference#setcliprange)
   * **Example:**
 
 ## undoRotate
@@ -682,7 +682,7 @@ void Ucglib::undoRotate(void)
   * **Description:** Restore the original display orientation.
   * **Arguments:** -
   * **Returns:** -
-  * **See also:** [setRotate90](reference#setRotate90.md)
+  * **See also:** [setRotate90](reference#setrotate90)
   * **Example:**
 
 ## undoScale
@@ -693,5 +693,5 @@ void Ucglib::undoScale(void)
   * **Description:** Return to none scaling mode.
   * **Arguments:** -
   * **Returns:** -
-  * **See also:** [setScale2x2](reference#setScale2x2.md)
+  * **See also:** [setScale2x2](reference#setscale2x2)
   * **Example:**

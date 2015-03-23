@@ -58,5 +58,5 @@ License: http://unifoundry.com/LICENSE.txt
 ![http://wiki.ucglib.googlecode.com/hg/font/ucg_font_unifont_86.png](http://wiki.ucglib.googlecode.com/hg/font/ucg_font_unifont_86.png)
 
 # Links
-  * [Ucglib Wiki](ucglib.md)
-  * [Fonts, overview by group](fontgroup.md)
+  * [Ucglib Wiki](ucglib)
+  * [Fonts, overview by group](fontgroup)

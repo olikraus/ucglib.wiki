@@ -6,7 +6,7 @@
 
 The Linksprinte Shield can be connected directly to the Arduino Uno. Level shifters and power supply are part of the shield.
 
-![http://wiki.ucglib.googlecode.com/hg/pic/pcf8833_linksprite_shield.jpg](http://wiki.ucglib.googlecode.com/hg/pic/pcf8833_linksprite_shield.jpg)
+![pic/pcf8833_linksprite_shield.jpg](pic/pcf8833_linksprite_shield.jpg)
 
 
 The wiring is fixed by the shield:
@@ -57,6 +57,6 @@ void loop(void) {
 
 # Links
 
-  * [Wiki Main Page](ucglib.md)
-  * [Reference Manual](reference.md)
-  * [Supported Displays](displays.md)
+  * [Wiki Main Page](ucglib)
+  * [Reference Manual](reference)
+  * [Supported Displays](displays)
