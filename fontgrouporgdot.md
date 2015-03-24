@@ -33,20 +33,20 @@ Font copyright statement: "© www.orgdot.com"
 # Font Details
 
 ## tpss
-![http://wiki.ucglib.googlecode.com/hg/font/ucg_font_tpss.png](http://wiki.ucglib.googlecode.com/hg/font/ucg_font_tpss.png)
-![http://wiki.ucglib.googlecode.com/hg/font/ucg_font_tpssr.png](http://wiki.ucglib.googlecode.com/hg/font/ucg_font_tpssr.png)
+![font/ucg_font_tpss.png](font/ucg_font_tpss.png)
+![font/ucg_font_tpssr.png](font/ucg_font_tpssr.png)
 
 ## tpssb
-![http://wiki.ucglib.googlecode.com/hg/font/ucg_font_tpssb.png](http://wiki.ucglib.googlecode.com/hg/font/ucg_font_tpssb.png)
-![http://wiki.ucglib.googlecode.com/hg/font/ucg_font_tpssbr.png](http://wiki.ucglib.googlecode.com/hg/font/ucg_font_tpssbr.png)
+![font/ucg_font_tpssb.png](font/ucg_font_tpssb.png)
+![font/ucg_font_tpssbr.png](font/ucg_font_tpssbr.png)
 
 ## orgv01
-![http://wiki.ucglib.googlecode.com/hg/font/ucg_font_orgv01.png](http://wiki.ucglib.googlecode.com/hg/font/ucg_font_orgv01.png)
-![http://wiki.ucglib.googlecode.com/hg/font/ucg_font_orgv01r.png](http://wiki.ucglib.googlecode.com/hg/font/ucg_font_orgv01r.png)
+![font/ucg_font_orgv01.png](font/ucg_font_orgv01.png)
+![font/ucg_font_orgv01r.png](font/ucg_font_orgv01r.png)
 
 ## fixed\_v0
-![http://wiki.ucglib.googlecode.com/hg/font/ucg_font_fixed_v0.png](http://wiki.ucglib.googlecode.com/hg/font/ucg_font_fixed_v0.png)
-![http://wiki.ucglib.googlecode.com/hg/font/ucg_font_fixed_v0r.png](http://wiki.ucglib.googlecode.com/hg/font/ucg_font_fixed_v0r.png)
+![font/ucg_font_fixed_v0.png](font/ucg_font_fixed_v0.png)
+![font/ucg_font_fixed_v0r.png](font/ucg_font_fixed_v0r.png)
 
 
 # Links

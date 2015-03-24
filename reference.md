@@ -101,7 +101,7 @@ void Ucglib::drawBox(ucg_int_t x, ucg_int_t y, ucg_int_t w, ucg_int_t h)
   * **See also:** [setColor](reference#setcolor) [drawFrame](reference#drawframe)
   * **Example:**
 
-![http://wiki.ucglib.googlecode.com/hg/ref/draw_box.png](http://wiki.ucglib.googlecode.com/hg/ref/draw_box.png)
+![ref/draw_box.png](ref/draw_box.png)
 ```
 ucg.setColor(255, 255, 255);
 ucg.drawBox(50, 30, 45, 20);
@@ -121,7 +121,7 @@ void Ucglib::drawCircle(ucg_int_t x0, ucg_int_t y0, ucg_int_t rad, uint8_t optio
   * **See also:** [setColor](reference#setcolor) [drawDisc](reference#drawdisc)
   * **Example:**
 
-![http://wiki.ucglib.googlecode.com/hg/ref/draw_circle.png](http://wiki.ucglib.googlecode.com/hg/ref/draw_circle.png)
+![ref/draw_circle.png](ref/draw_circle.png)
 ```
 ucg.setColor(255, 255, 255);
 ucg.drawCircle(50, 30, 20, UCG_DRAW_LOWER_RIGHT);
@@ -141,7 +141,7 @@ void Ucglib::drawDisc(ucg_int_t x0, ucg_int_t y0, ucg_int_t rad, uint8_t option)
   * **See also:** [setColor](reference#setcolor) [drawCircle](reference#drawcircle)
   * **Example:**
 
-![http://wiki.ucglib.googlecode.com/hg/ref/draw_disc.png](http://wiki.ucglib.googlecode.com/hg/ref/draw_disc.png)
+![ref/draw_disc.png](ref/draw_disc.png)
 ```
 ucg.setColor(255, 255, 255);
 ucg.drawDisc(50, 30, 20, UCG_DRAW_LOWER_RIGHT);
@@ -160,7 +160,7 @@ void Ucglib::drawFrame(ucg_int_t x, ucg_int_t y, ucg_int_t w, ucg_int_t h)
   * **See also:** [setColor](reference#setcolor) [drawRFrame](reference#drawrframe)
   * **Example:**
 
-![http://wiki.ucglib.googlecode.com/hg/ref/draw_frame.png](http://wiki.ucglib.googlecode.com/hg/ref/draw_frame.png)
+![ref/draw_frame.png](ref/draw_frame.png)
 ```
 ucg.setColor(255, 255, 255);
 ucg.drawFrame(50, 30, 45, 20);
@@ -193,7 +193,7 @@ void Ucglib::drawGradientBox(ucg_int_t x, ucg_int_t y, ucg_int_t w, ucg_int_t h)
   * **Note**: This procedure is part of the Ucglib extension. It must be activated during library setup.
   * **Example:**
 
-![http://wiki.ucglib.googlecode.com/hg/ref/draw_gradient_box.png](http://wiki.ucglib.googlecode.com/hg/ref/draw_gradient_box.png)
+![ref/draw_gradient_box.png](ref/draw_gradient_box.png)
 ```
 ucg.setColor(0, 255, 0, 0);
 ucg.setColor(1, 0, 255, 0);
@@ -217,7 +217,7 @@ void Ucglib::drawGradientLine(ucg_int_t x, ucg_int_t y, ucg_int_t len, ucg_int_t
   * **Note**: This procedure is part of the Ucglib extension. It must be activated during library setup.
   * **Example:**
 
-![http://wiki.ucglib.googlecode.com/hg/ref/draw_gradient_line.png](http://wiki.ucglib.googlecode.com/hg/ref/draw_gradient_line.png)
+![ref/draw_gradient_line.png](ref/draw_gradient_line.png)
 ```
 ucg.setColor(0, 0, 255, 255);
 ucg.setColor(1, 255, 255, 0);
@@ -238,7 +238,7 @@ void Ucglib::drawHLine(ucg_int_t x, ucg_int_t y, ucg_int_t len)
   * **See also:** [setColor](reference#setcolor) [drawVLine](reference#drawvline)
   * **Example:**
 
-![http://wiki.ucglib.googlecode.com/hg/ref/draw_hline.png](http://wiki.ucglib.googlecode.com/hg/ref/draw_hline.png)
+![ref/draw_hline.png](ref/draw_hline.png)
 ```
 ucg_SetColor(ucg, 0, 255, 255, 255);
 ucg_DrawHLine(ucg, 50, 40, 45);
@@ -268,7 +268,7 @@ void Ucglib::drawPixelucg_int_t x, ucg_int_t y)
   * **See also:** [setColor](reference#setcolor)
   * **Example:**
 
-![http://wiki.ucglib.googlecode.com/hg/ref/draw_pixel.png](http://wiki.ucglib.googlecode.com/hg/ref/draw_pixel.png)
+![ref/draw_pixel.png](ref/draw_pixel.png)
 ```
 ucg_SetColor(ucg, 0, 255, 255, 255);
 ucg_DrawPixel(ucg, 50, 20);
@@ -291,8 +291,8 @@ void Ucglib::drawRFrame(ucg_int_t x, ucg_int_t y, ucg_int_t w, ucg_int_t h, ucg_
   * **See also:** [setColor](reference#setcolor) [drawBox](reference#drawbox) [drawFrame](reference#drawframe)
   * **Example:**
 
-![http://wiki.ucglib.googlecode.com/hg/ref/draw_rbox.png](http://wiki.ucglib.googlecode.com/hg/ref/draw_rbox.png)
-![http://wiki.ucglib.googlecode.com/hg/ref/draw_rframe.png](http://wiki.ucglib.googlecode.com/hg/ref/draw_rframe.png)
+![ref/draw_rbox.png](ref/draw_rbox.png)
+![ref/draw_rframe.png](ref/draw_rframe.png)
 ```
 ucg.setColor(255, 255, 255);  
 ucg.drawRBox(50,30, 45,20, 8);  // left picture
@@ -343,7 +343,7 @@ void Ucglib::drawTriangle(int16_t x0, int16_t y0, int16_t x1, int16_t y1, int16_
   * **Note:** `int16_t` argument type might be changed to `ucg_int_t` in the future.
   * **Example:**
 
-![http://wiki.ucglib.googlecode.com/hg/ref/draw_triangle.png](http://wiki.ucglib.googlecode.com/hg/ref/draw_triangle.png)
+![ref/draw_triangle.png](ref/draw_triangle.png)
 ```
 ucg.setColor(0, 255, 255, 255);
 ucg.drawTriangle(52, 9, 83,32,   47,42);
@@ -364,7 +364,7 @@ void Ucglib::drawVLine(ucg_int_t x, ucg_int_t y, ucg_int_t len)
   * **See also:** [setColor](reference#setcolor) [drawHLine](reference#drawhline)
   * **Example:**
 
-![http://wiki.ucglib.googlecode.com/hg/ref/draw_vline.png](http://wiki.ucglib.googlecode.com/hg/ref/draw_vline.png)
+![ref/draw_vline.png](ref/draw_vline.png)
 ```
 ucg_SetColor(ucg, 0, 255, 255, 255);
 ucg_DrawVLine(ucg, 50, 20, 25);
@@ -383,7 +383,7 @@ void Ucglib::getFontAscent(void)
   * **See also:** [getFontDescent](reference#getfontdescent)
   * **Example:**
 
-![http://wiki.ucglib.googlecode.com/hg/ref/draw_text_ascent_descent.png](http://wiki.ucglib.googlecode.com/hg/ref/draw_text_ascent_descent.png)
+![ref/draw_text_ascent_descent.png](ref/draw_text_ascent_descent.png)
 
 
 ## getFontDescent
@@ -397,7 +397,7 @@ void Ucglib::getFontDescent(void)
   * **See also:** [getFontAscent](reference#getfontascent)
   * **Example:**
 
-![http://wiki.ucglib.googlecode.com/hg/ref/draw_text_ascent_descent.png](http://wiki.ucglib.googlecode.com/hg/ref/draw_text_ascent_descent.png)
+![ref/draw_text_ascent_descent.png](ref/draw_text_ascent_descent.png)
 
 ## getHeight
   * **C++ Prototype:**
@@ -451,7 +451,7 @@ size_t Ucglib::print()
   * **See also:** [setPrintDir](reference#setprintdir) [setPrintPos](reference#setprintpos) [Serial.print](http://arduino.cc/en/Serial/Print)
   * **Example:**
 
-![http://wiki.ucglib.googlecode.com/hg/ref/draw_text_baseline.png](http://wiki.ucglib.googlecode.com/hg/ref/draw_text_baseline.png)
+![ref/draw_text_baseline.png](ref/draw_text_baseline.png)
 ```
 ucg.setFontPosBaseline();
 ucg.setFont(ucg_font_ncenB18);
@@ -474,7 +474,7 @@ void Ucglib::setClipRange(ucg_int_t x, ucg_int_t y, ucg_int_t w, ucg_int_t h)
   * **See also:** [undoClipRange](reference#undocliprange)
   * **Example:**
 
-![http://wiki.ucglib.googlecode.com/hg/ref/set_clip_range.png](http://wiki.ucglib.googlecode.com/hg/ref/set_clip_range.png)
+![ref/set_clip_range.png](ref/set_clip_range.png)
 ```
 ucg_SetFontPosBaseline(ucg);
 ucg_SetFont(ucg, ucg_font_ncenB18);
@@ -513,7 +513,7 @@ void Ucglib::setFont(const ucg_fntpgm_uint8_t *font)
   * **See also:** [List of all available Ucg fonts](fontsize) [print](reference#print)
   * **Example:**
 
-![http://wiki.ucglib.googlecode.com/hg/ref/draw_text_baseline.png](http://wiki.ucglib.googlecode.com/hg/ref/draw_text_baseline.png)
+![ref/draw_text_baseline.png](ref/draw_text_baseline.png)
 ```
 ucg.setFont(ucg_font_ncenB18);
 ucg.setPrintPos(45,10);
@@ -532,7 +532,7 @@ void Ucglib::setFontMode(ucg_font_mode_fnptr fontmode)
   * **See also:** [begin](reference#begin) [setFont](reference#setfont)
   * **Example 1:** `UCG_FONT_MODE_TRANSPARENT`
 
-![http://wiki.ucglib.googlecode.com/hg/ref/set_font_mode_1.png](http://wiki.ucglib.googlecode.com/hg/ref/set_font_mode_1.png)
+![ref/set_font_mode_1.png](ref/set_font_mode_1.png)
 ```
   ucg.setFont(ucg_font_ncenB18);
   ucg.setFontMode(UCG_FONT_MODE_TRANSPARENT);
@@ -542,7 +542,7 @@ void Ucglib::setFontMode(ucg_font_mode_fnptr fontmode)
 ```
   * **Example 2:** `UCG_FONT_MODE_SOLID`
 
-![http://wiki.ucglib.googlecode.com/hg/ref/set_font_mode_2.png](http://wiki.ucglib.googlecode.com/hg/ref/set_font_mode_2.png)
+![ref/set_font_mode_2.png](ref/set_font_mode_2.png)
 ```
   ucg.setFont(ucg_font_ncenB18);
   ucg.setFontMode(UCG_FONT_MODE_SOLID);
@@ -579,19 +579,19 @@ Pictures below demonstrate the position of the text "Ucg" with respect to the re
 ```
  ucg.setFontPosBaseline();
 ```
-![http://wiki.ucglib.googlecode.com/hg/ref/draw_text_baseline.png](http://wiki.ucglib.googlecode.com/hg/ref/draw_text_baseline.png)
+![ref/draw_text_baseline.png](ref/draw_text_baseline.png)
 ```
  ucg.setFontPosBottom();
 ```
-![http://wiki.ucglib.googlecode.com/hg/ref/draw_text_bottom.png](http://wiki.ucglib.googlecode.com/hg/ref/draw_text_bottom.png)
+![ref/draw_text_bottom.png](ref/draw_text_bottom.png)
 ```
  ucg.setFontPosCenter();
 ```
-![http://wiki.ucglib.googlecode.com/hg/ref/draw_text_center.png](http://wiki.ucglib.googlecode.com/hg/ref/draw_text_center.png)
+![ref/draw_text_center.png](ref/draw_text_center.png)
 ```
  ucg.setFontPosTop();
 ```
-![http://wiki.ucglib.googlecode.com/hg/ref/draw_text_top.png](http://wiki.ucglib.googlecode.com/hg/ref/draw_text_top.png)
+![ref/draw_text_top.png](ref/draw_text_top.png)
 
 ## setMaxClipRange
   * **C++ Prototype:**
@@ -615,7 +615,7 @@ void Ucglib::setPrintDir(uint8_t dir)
   * **See also:** [print](reference#print) [setPrintPos](reference#setprintpos) [setFont](reference#setfont)
   * **Example:**
 
-![http://wiki.ucglib.googlecode.com/hg/ref/draw_text_dir1.png](http://wiki.ucglib.googlecode.com/hg/ref/draw_text_dir1.png)
+![ref/draw_text_dir1.png](ref/draw_text_dir1.png)
 ```
 ucg.setFontPosBaseline();
 ucg.setFont(ucg_font_ncenB18);
@@ -637,7 +637,7 @@ void Ucglib::setPrintPos(ucg_int_t x, ucg_int_t y)
   * **See also:** [print](reference#print)
   * **Example:**
 
-![http://wiki.ucglib.googlecode.com/hg/ref/draw_text_baseline.png](http://wiki.ucglib.googlecode.com/hg/ref/draw_text_baseline.png)
+![ref/draw_text_baseline.png](ref/draw_text_baseline.png)
 ```
 ucg.setFontPosBaseline();
 ucg.setFont(ucg_font_ncenB18);
@@ -672,7 +672,7 @@ void Ucglib::setScale2x2(void)
   * **See also:** [undoScale](reference#undoscale)
   * **Example:**
 
-![http://wiki.ucglib.googlecode.com/hg/ref/set_scale2x2.png](http://wiki.ucglib.googlecode.com/hg/ref/set_scale2x2.png)
+![ref/set_scale2x2.png](ref/set_scale2x2.png)
 ```
 ucg.setFontPosBaseline();
 ucg.setFont(ucg_font_ncenB18);

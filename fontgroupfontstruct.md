@@ -17,9 +17,9 @@ licensed under a Creative Commons Attribution Share Alike license
 
 ## Font Details
 
-![http://wiki.ucglib.googlecode.com/hg/font/ucg_font_baby.png](http://wiki.ucglib.googlecode.com/hg/font/ucg_font_baby.png)
-![http://wiki.ucglib.googlecode.com/hg/font/ucg_font_babyr.png](http://wiki.ucglib.googlecode.com/hg/font/ucg_font_babyr.png)
-![http://wiki.ucglib.googlecode.com/hg/font/ucg_font_babyn.png](http://wiki.ucglib.googlecode.com/hg/font/ucg_font_babyn.png)
+![font/ucg_font_baby.png](font/ucg_font_baby.png)
+![font/ucg_font_babyr.png](font/ucg_font_babyr.png)
+![font/ucg_font_babyn.png](font/ucg_font_babyn.png)
 
 # Blipfest 07
 
@@ -36,9 +36,9 @@ under a Creative Commons Attribution Share Alike license
 
 ## Font Details
 
-![http://wiki.ucglib.googlecode.com/hg/font/ucg_font_blipfest_07.png](http://wiki.ucglib.googlecode.com/hg/font/ucg_font_blipfest_07.png)
-![http://wiki.ucglib.googlecode.com/hg/font/ucg_font_blipfest_07r.png](http://wiki.ucglib.googlecode.com/hg/font/ucg_font_blipfest_07r.png)
-![http://wiki.ucglib.googlecode.com/hg/font/ucg_font_blipfest_07n.png](http://wiki.ucglib.googlecode.com/hg/font/ucg_font_blipfest_07n.png)
+![font/ucg_font_blipfest_07.png](font/ucg_font_blipfest_07.png)
+![font/ucg_font_blipfest_07r.png](font/ucg_font_blipfest_07r.png)
+![font/ucg_font_blipfest_07n.png](font/ucg_font_blipfest_07n.png)
 
 # Chikita
 
@@ -59,9 +59,9 @@ Chiu, which is licensed under a Creative Commons Attribution Share Alike license
 
 ## Font Details
 
-![http://wiki.ucglib.googlecode.com/hg/font/ucg_font_chikita.png](http://wiki.ucglib.googlecode.com/hg/font/ucg_font_chikita.png)
-![http://wiki.ucglib.googlecode.com/hg/font/ucg_font_chikitar.png](http://wiki.ucglib.googlecode.com/hg/font/ucg_font_chikitar.png)
-![http://wiki.ucglib.googlecode.com/hg/font/ucg_font_chikitan.png](http://wiki.ucglib.googlecode.com/hg/font/ucg_font_chikitan.png)
+![font/ucg_font_chikita.png](font/ucg_font_chikita.png)
+![font/ucg_font_chikitar.png](font/ucg_font_chikitar.png)
+![font/ucg_font_chikitan.png](font/ucg_font_chikitan.png)
 
 
 # Lucasfont Alternate
@@ -83,9 +83,9 @@ Lauke, which is licensed under a Creative Commons Attribution license
 
 ## Font Details
 
-![http://wiki.ucglib.googlecode.com/hg/font/ucg_font_lucasfont_alternate.png](http://wiki.ucglib.googlecode.com/hg/font/ucg_font_lucasfont_alternate.png)
-![http://wiki.ucglib.googlecode.com/hg/font/ucg_font_lucasfont_alternater.png](http://wiki.ucglib.googlecode.com/hg/font/ucg_font_lucasfont_alternater.png)
-![http://wiki.ucglib.googlecode.com/hg/font/ucg_font_lucasfont_alternaten.png](http://wiki.ucglib.googlecode.com/hg/font/ucg_font_lucasfont_alternaten.png)
+![font/ucg_font_lucasfont_alternate.png](font/ucg_font_lucasfont_alternate.png)
+![font/ucg_font_lucasfont_alternater.png](font/ucg_font_lucasfont_alternater.png)
+![font/ucg_font_lucasfont_alternaten.png](font/ucg_font_lucasfont_alternaten.png)
 
 # P01type
 
@@ -102,9 +102,9 @@ under a Creative Commons Attribution license
 
 ## Font Details
 
-![http://wiki.ucglib.googlecode.com/hg/font/ucg_font_p01type.png](http://wiki.ucglib.googlecode.com/hg/font/ucg_font_p01type.png)
-![http://wiki.ucglib.googlecode.com/hg/font/ucg_font_p01typer.png](http://wiki.ucglib.googlecode.com/hg/font/ucg_font_p01typer.png)
-![http://wiki.ucglib.googlecode.com/hg/font/ucg_font_p01typen.png](http://wiki.ucglib.googlecode.com/hg/font/ucg_font_p01typen.png)
+![font/ucg_font_p01type.png](font/ucg_font_p01type.png)
+![font/ucg_font_p01typer.png](font/ucg_font_p01typer.png)
+![font/ucg_font_p01typen.png](font/ucg_font_p01typen.png)
 
 
 # Pixelle (Micro)
@@ -122,9 +122,9 @@ under a Creative Commons Attribution Share Alike license
 
 ## Font Details
 
-![http://wiki.ucglib.googlecode.com/hg/font/ucg_font_pixelle_micro.png](http://wiki.ucglib.googlecode.com/hg/font/ucg_font_pixelle_micro.png)
-![http://wiki.ucglib.googlecode.com/hg/font/ucg_font_pixelle_micror.png](http://wiki.ucglib.googlecode.com/hg/font/ucg_font_pixelle_micror.png)
-![http://wiki.ucglib.googlecode.com/hg/font/ucg_font_pixelle_micron.png](http://wiki.ucglib.googlecode.com/hg/font/ucg_font_pixelle_micron.png)
+![font/ucg_font_pixelle_micro.png](font/ucg_font_pixelle_micro.png)
+![font/ucg_font_pixelle_micror.png](font/ucg_font_pixelle_micror.png)
+![font/ucg_font_pixelle_micron.png](font/ucg_font_pixelle_micron.png)
 
 
 # Robot de Niro
@@ -142,9 +142,9 @@ under a Creative Commons Attribution Share Alike license
 
 ## Font Details
 
-![http://wiki.ucglib.googlecode.com/hg/font/ucg_font_robot_de_niro.png](http://wiki.ucglib.googlecode.com/hg/font/ucg_font_robot_de_niro.png)
-![http://wiki.ucglib.googlecode.com/hg/font/ucg_font_robot_de_niror.png](http://wiki.ucglib.googlecode.com/hg/font/ucg_font_robot_de_niror.png)
-![http://wiki.ucglib.googlecode.com/hg/font/ucg_font_robot_de_niron.png](http://wiki.ucglib.googlecode.com/hg/font/ucg_font_robot_de_niron.png)
+![font/ucg_font_robot_de_niro.png](font/ucg_font_robot_de_niro.png)
+![font/ucg_font_robot_de_niror.png](font/ucg_font_robot_de_niror.png)
+![font/ucg_font_robot_de_niron.png](font/ucg_font_robot_de_niron.png)
 
 
 # Trixel Square
@@ -162,9 +162,9 @@ under a Creative Commons Attribution Share Alike license
 
 ## Font Details
 
-![http://wiki.ucglib.googlecode.com/hg/font/ucg_font_trixel_square.png](http://wiki.ucglib.googlecode.com/hg/font/ucg_font_trixel_square.png)
-![http://wiki.ucglib.googlecode.com/hg/font/ucg_font_trixel_squarer.png](http://wiki.ucglib.googlecode.com/hg/font/ucg_font_trixel_squarer.png)
-![http://wiki.ucglib.googlecode.com/hg/font/ucg_font_trixel_squaren.png](http://wiki.ucglib.googlecode.com/hg/font/ucg_font_trixel_squaren.png)
+![font/ucg_font_trixel_square.png](font/ucg_font_trixel_square.png)
+![font/ucg_font_trixel_squarer.png](font/ucg_font_trixel_squarer.png)
+![font/ucg_font_trixel_squaren.png](font/ucg_font_trixel_squaren.png)
 
 
 

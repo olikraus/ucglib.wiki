@@ -37,11 +37,11 @@ SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 # Font Details
 
-![http://wiki.ucglib.googlecode.com/hg/font/ucg_font_cu12.png](http://wiki.ucglib.googlecode.com/hg/font/ucg_font_cu12.png)
+![font/ucg_font_cu12.png](font/ucg_font_cu12.png)
 
-![http://wiki.ucglib.googlecode.com/hg/font/ucg_font_cu12_67_75.png](http://wiki.ucglib.googlecode.com/hg/font/ucg_font_cu12_67_75.png)
+![font/ucg_font_cu12_67_75.png](font/ucg_font_cu12_67_75.png)
 
-![http://wiki.ucglib.googlecode.com/hg/font/ucg_font_cu12_75r.png](http://wiki.ucglib.googlecode.com/hg/font/ucg_font_cu12_75r.png)
+![font/ucg_font_cu12_75r.png](font/ucg_font_cu12_75r.png)
 
 
 

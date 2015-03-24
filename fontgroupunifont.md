@@ -27,35 +27,35 @@ License: http://unifoundry.com/LICENSE.txt
 
 # Font Details
 
-![http://wiki.ucglib.googlecode.com/hg/font/ucg_font_unifont.png](http://wiki.ucglib.googlecode.com/hg/font/ucg_font_unifont.png)
+![font/ucg_font_unifont.png](font/ucg_font_unifont.png)
 
-![http://wiki.ucglib.googlecode.com/hg/font/ucg_font_unifontr.png](http://wiki.ucglib.googlecode.com/hg/font/ucg_font_unifontr.png)
+![font/ucg_font_unifontr.png](font/ucg_font_unifontr.png)
 
-![http://wiki.ucglib.googlecode.com/hg/font/ucg_font_unifont_2_3.png](http://wiki.ucglib.googlecode.com/hg/font/ucg_font_unifont_2_3.png)
+![font/ucg_font_unifont_2_3.png](font/ucg_font_unifont_2_3.png)
 
-![http://wiki.ucglib.googlecode.com/hg/font/ucg_font_unifont_4_5.png](http://wiki.ucglib.googlecode.com/hg/font/ucg_font_unifont_4_5.png)
+![font/ucg_font_unifont_4_5.png](font/ucg_font_unifont_4_5.png)
 
-![http://wiki.ucglib.googlecode.com/hg/font/ucg_font_unifont_0_8.png](http://wiki.ucglib.googlecode.com/hg/font/ucg_font_unifont_0_8.png)
+![font/ucg_font_unifont_0_8.png](font/ucg_font_unifont_0_8.png)
 
-![http://wiki.ucglib.googlecode.com/hg/font/ucg_font_unifont_8_9.png](http://wiki.ucglib.googlecode.com/hg/font/ucg_font_unifont_8_9.png)
+![font/ucg_font_unifont_8_9.png](font/ucg_font_unifont_8_9.png)
 
-![http://wiki.ucglib.googlecode.com/hg/font/ucg_font_unifont_12_13.png](http://wiki.ucglib.googlecode.com/hg/font/ucg_font_unifont_12_13.png)
+![font/ucg_font_unifont_12_13.png](font/ucg_font_unifont_12_13.png)
 
-![http://wiki.ucglib.googlecode.com/hg/font/ucg_font_unifont_18_19.png](http://wiki.ucglib.googlecode.com/hg/font/ucg_font_unifont_18_19.png)
+![font/ucg_font_unifont_18_19.png](font/ucg_font_unifont_18_19.png)
 
-![http://wiki.ucglib.googlecode.com/hg/font/ucg_font_unifont_67_75.png](http://wiki.ucglib.googlecode.com/hg/font/ucg_font_unifont_67_75.png)
+![font/ucg_font_unifont_67_75.png](font/ucg_font_unifont_67_75.png)
 
-![http://wiki.ucglib.googlecode.com/hg/font/ucg_font_unifont_75r.png](http://wiki.ucglib.googlecode.com/hg/font/ucg_font_unifont_75r.png)
+![font/ucg_font_unifont_75r.png](font/ucg_font_unifont_75r.png)
 
-![http://wiki.ucglib.googlecode.com/hg/font/ucg_font_unifont_72_73.png](http://wiki.ucglib.googlecode.com/hg/font/ucg_font_unifont_72_73.png)
+![font/ucg_font_unifont_72_73.png](font/ucg_font_unifont_72_73.png)
 
-![http://wiki.ucglib.googlecode.com/hg/font/ucg_font_unifont_76.png](http://wiki.ucglib.googlecode.com/hg/font/ucg_font_unifont_76.png)
+![font/ucg_font_unifont_76.png](font/ucg_font_unifont_76.png)
 
-![http://wiki.ucglib.googlecode.com/hg/font/ucg_font_unifont_77.png](http://wiki.ucglib.googlecode.com/hg/font/ucg_font_unifont_77.png)
+![font/ucg_font_unifont_77.png](font/ucg_font_unifont_77.png)
 
-![http://wiki.ucglib.googlecode.com/hg/font/ucg_font_unifont_78_79.png](http://wiki.ucglib.googlecode.com/hg/font/ucg_font_unifont_78_79.png)
+![font/ucg_font_unifont_78_79.png](font/ucg_font_unifont_78_79.png)
 
-![http://wiki.ucglib.googlecode.com/hg/font/ucg_font_unifont_86.png](http://wiki.ucglib.googlecode.com/hg/font/ucg_font_unifont_86.png)
+![font/ucg_font_unifont_86.png](font/ucg_font_unifont_86.png)
 
 # Links
   * [Ucglib Wiki](ucglib)

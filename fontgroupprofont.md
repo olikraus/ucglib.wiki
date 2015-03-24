@@ -34,32 +34,32 @@ THE SOFTWARE.
 # Font Details
 
 ## 6
-![http://wiki.ucglib.googlecode.com/hg/font/ucg_font_profont10.png](http://wiki.ucglib.googlecode.com/hg/font/ucg_font_profont10.png)
-![http://wiki.ucglib.googlecode.com/hg/font/ucg_font_profont10r.png](http://wiki.ucglib.googlecode.com/hg/font/ucg_font_profont10r.png)
+![font/ucg_font_profont10.png](font/ucg_font_profont10.png)
+![font/ucg_font_profont10r.png](font/ucg_font_profont10r.png)
 
 ## 7
-![http://wiki.ucglib.googlecode.com/hg/font/ucg_font_profont11.png](http://wiki.ucglib.googlecode.com/hg/font/ucg_font_profont11.png)
-![http://wiki.ucglib.googlecode.com/hg/font/ucg_font_profont11r.png](http://wiki.ucglib.googlecode.com/hg/font/ucg_font_profont11r.png)
+![font/ucg_font_profont11.png](font/ucg_font_profont11.png)
+![font/ucg_font_profont11r.png](font/ucg_font_profont11r.png)
 
 ## 8
-![http://wiki.ucglib.googlecode.com/hg/font/ucg_font_profont12.png](http://wiki.ucglib.googlecode.com/hg/font/ucg_font_profont12.png)
-![http://wiki.ucglib.googlecode.com/hg/font/ucg_font_profont12r.png](http://wiki.ucglib.googlecode.com/hg/font/ucg_font_profont12r.png)
+![font/ucg_font_profont12.png](font/ucg_font_profont12.png)
+![font/ucg_font_profont12r.png](font/ucg_font_profont12r.png)
 
 ## 9
-![http://wiki.ucglib.googlecode.com/hg/font/ucg_font_profont15.png](http://wiki.ucglib.googlecode.com/hg/font/ucg_font_profont15.png)
-![http://wiki.ucglib.googlecode.com/hg/font/ucg_font_profont15r.png](http://wiki.ucglib.googlecode.com/hg/font/ucg_font_profont15r.png)
+![font/ucg_font_profont15.png](font/ucg_font_profont15.png)
+![font/ucg_font_profont15r.png](font/ucg_font_profont15r.png)
 
 ## 11
-![http://wiki.ucglib.googlecode.com/hg/font/ucg_font_profont17.png](http://wiki.ucglib.googlecode.com/hg/font/ucg_font_profont17.png)
-![http://wiki.ucglib.googlecode.com/hg/font/ucg_font_profont17r.png](http://wiki.ucglib.googlecode.com/hg/font/ucg_font_profont17r.png)
+![font/ucg_font_profont17.png](font/ucg_font_profont17.png)
+![font/ucg_font_profont17r.png](font/ucg_font_profont17r.png)
 
 ## 14
-![http://wiki.ucglib.googlecode.com/hg/font/ucg_font_profont22.png](http://wiki.ucglib.googlecode.com/hg/font/ucg_font_profont22.png)
-![http://wiki.ucglib.googlecode.com/hg/font/ucg_font_profont22r.png](http://wiki.ucglib.googlecode.com/hg/font/ucg_font_profont22r.png)
+![font/ucg_font_profont22.png](font/ucg_font_profont22.png)
+![font/ucg_font_profont22r.png](font/ucg_font_profont22r.png)
 
 ## 19
-![http://wiki.ucglib.googlecode.com/hg/font/ucg_font_profont29.png](http://wiki.ucglib.googlecode.com/hg/font/ucg_font_profont29.png)
-![http://wiki.ucglib.googlecode.com/hg/font/ucg_font_profont29r.png](http://wiki.ucglib.googlecode.com/hg/font/ucg_font_profont29r.png)
+![font/ucg_font_profont29.png](font/ucg_font_profont29.png)
+![font/ucg_font_profont29r.png](font/ucg_font_profont29r.png)
 
 # Links
   * [Ucglib Wiki](ucglib)
