@@ -100,7 +100,7 @@ void Ucglib::drawBox(ucg_int_t x, ucg_int_t y, ucg_int_t w, ucg_int_t h)
   * **Returns:** -
   * **See also:** [setColor](reference#setcolor) [drawFrame](reference#drawframe)
   * **Example:**
-> ![http://wiki.ucglib.googlecode.com/hg/ref/draw_box.png](http://wiki.ucglib.googlecode.com/hg/ref/draw_box.png)
+![http://wiki.ucglib.googlecode.com/hg/ref/draw_box.png](http://wiki.ucglib.googlecode.com/hg/ref/draw_box.png)
 ```
 ucg.setColor(255, 255, 255);
 ucg.drawBox(50, 30, 45, 20);
