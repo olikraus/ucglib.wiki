@@ -120,7 +120,8 @@ void Ucglib::drawCircle(ucg_int_t x0, ucg_int_t y0, ucg_int_t rad, uint8_t optio
   * **Returns:** -
   * **See also:** [setColor](reference#setcolor) [drawDisc](reference#drawdisc)
   * **Example:**
-> ![http://wiki.ucglib.googlecode.com/hg/ref/draw_circle.png](http://wiki.ucglib.googlecode.com/hg/ref/draw_circle.png)
+
+![http://wiki.ucglib.googlecode.com/hg/ref/draw_circle.png](http://wiki.ucglib.googlecode.com/hg/ref/draw_circle.png)
 ```
 ucg.setColor(255, 255, 255);
 ucg.drawCircle(50, 30, 20, UCG_DRAW_LOWER_RIGHT);
@@ -139,7 +140,8 @@ void Ucglib::drawDisc(ucg_int_t x0, ucg_int_t y0, ucg_int_t rad, uint8_t option)
   * **Returns:** -
   * **See also:** [setColor](reference#setcolor) [drawCircle](reference#drawcircle)
   * **Example:**
-> ![http://wiki.ucglib.googlecode.com/hg/ref/draw_disc.png](http://wiki.ucglib.googlecode.com/hg/ref/draw_disc.png)
+
+![http://wiki.ucglib.googlecode.com/hg/ref/draw_disc.png](http://wiki.ucglib.googlecode.com/hg/ref/draw_disc.png)
 ```
 ucg.setColor(255, 255, 255);
 ucg.drawDisc(50, 30, 20, UCG_DRAW_LOWER_RIGHT);
@@ -157,7 +159,8 @@ void Ucglib::drawFrame(ucg_int_t x, ucg_int_t y, ucg_int_t w, ucg_int_t h)
   * **Returns:** -
   * **See also:** [setColor](reference#setcolor) [drawRFrame](reference#drawrframe)
   * **Example:**
-> ![http://wiki.ucglib.googlecode.com/hg/ref/draw_frame.png](http://wiki.ucglib.googlecode.com/hg/ref/draw_frame.png)
+
+![http://wiki.ucglib.googlecode.com/hg/ref/draw_frame.png](http://wiki.ucglib.googlecode.com/hg/ref/draw_frame.png)
 ```
 ucg.setColor(255, 255, 255);
 ucg.drawFrame(50, 30, 45, 20);
@@ -189,7 +192,8 @@ void Ucglib::drawGradientBox(ucg_int_t x, ucg_int_t y, ucg_int_t w, ucg_int_t h)
   * **See also:** [setColor](reference#setcolor)
   * **Note**: This procedure is part of the Ucglib extension. It must be activated during library setup.
   * **Example:**
-> ![http://wiki.ucglib.googlecode.com/hg/ref/draw_gradient_box.png](http://wiki.ucglib.googlecode.com/hg/ref/draw_gradient_box.png)
+
+![http://wiki.ucglib.googlecode.com/hg/ref/draw_gradient_box.png](http://wiki.ucglib.googlecode.com/hg/ref/draw_gradient_box.png)
 ```
 ucg.setColor(0, 255, 0, 0);
 ucg.setColor(1, 0, 255, 0);
@@ -212,7 +216,8 @@ void Ucglib::drawGradientLine(ucg_int_t x, ucg_int_t y, ucg_int_t len, ucg_int_t
   * **See also:** [setColor](reference#setcolor)
   * **Note**: This procedure is part of the Ucglib extension. It must be activated during library setup.
   * **Example:**
-> ![http://wiki.ucglib.googlecode.com/hg/ref/draw_gradient_line.png](http://wiki.ucglib.googlecode.com/hg/ref/draw_gradient_line.png)
+
+![http://wiki.ucglib.googlecode.com/hg/ref/draw_gradient_line.png](http://wiki.ucglib.googlecode.com/hg/ref/draw_gradient_line.png)
 ```
 ucg.setColor(0, 0, 255, 255);
 ucg.setColor(1, 255, 255, 0);
@@ -232,7 +237,8 @@ void Ucglib::drawHLine(ucg_int_t x, ucg_int_t y, ucg_int_t len)
   * **Returns:** -
   * **See also:** [setColor](reference#setcolor) [drawVLine](reference#drawvline)
   * **Example:**
-> ![http://wiki.ucglib.googlecode.com/hg/ref/draw_hline.png](http://wiki.ucglib.googlecode.com/hg/ref/draw_hline.png)
+
+![http://wiki.ucglib.googlecode.com/hg/ref/draw_hline.png](http://wiki.ucglib.googlecode.com/hg/ref/draw_hline.png)
 ```
 ucg_SetColor(ucg, 0, 255, 255, 255);
 ucg_DrawHLine(ucg, 50, 40, 45);
@@ -261,7 +267,8 @@ void Ucglib::drawPixelucg_int_t x, ucg_int_t y)
   * **Returns:** -
   * **See also:** [setColor](reference#setcolor)
   * **Example:**
-> ![http://wiki.ucglib.googlecode.com/hg/ref/draw_pixel.png](http://wiki.ucglib.googlecode.com/hg/ref/draw_pixel.png)
+
+![http://wiki.ucglib.googlecode.com/hg/ref/draw_pixel.png](http://wiki.ucglib.googlecode.com/hg/ref/draw_pixel.png)
 ```
 ucg_SetColor(ucg, 0, 255, 255, 255);
 ucg_DrawPixel(ucg, 50, 20);
@@ -283,8 +290,9 @@ void Ucglib::drawRFrame(ucg_int_t x, ucg_int_t y, ucg_int_t w, ucg_int_t h, ucg_
   * **Returns:** -
   * **See also:** [setColor](reference#setcolor) [drawBox](reference#drawbox) [drawFrame](reference#drawframe)
   * **Example:**
-> ![http://wiki.ucglib.googlecode.com/hg/ref/draw_rbox.png](http://wiki.ucglib.googlecode.com/hg/ref/draw_rbox.png)
-> ![http://wiki.ucglib.googlecode.com/hg/ref/draw_rframe.png](http://wiki.ucglib.googlecode.com/hg/ref/draw_rframe.png)
+
+![http://wiki.ucglib.googlecode.com/hg/ref/draw_rbox.png](http://wiki.ucglib.googlecode.com/hg/ref/draw_rbox.png)
+![http://wiki.ucglib.googlecode.com/hg/ref/draw_rframe.png](http://wiki.ucglib.googlecode.com/hg/ref/draw_rframe.png)
 ```
 ucg.setColor(255, 255, 255);  
 ucg.drawRBox(50,30, 45,20, 8);  // left picture
