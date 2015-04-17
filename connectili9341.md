@@ -55,7 +55,7 @@ Ucglib_ILI9341_18x240x320_SWSPI ucg(/*sclk=*/ 7, /*data=*/ 6, /*cd=*/ 5 , /*cs=*
 
 void setup(void) {
   delay(1000);
-  ucg.begin();
+  ucg.begin(UCG_FONT_MODE_TRANSPARENT);
   ucg.clearScreen();
 }
 
