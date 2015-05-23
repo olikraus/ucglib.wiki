@@ -5,24 +5,19 @@
 
 Name: **GNU Unifont**
 
-The Font on this page has been downloaded from http://unifoundry.com/unifont.html.
+Unifont has been updated for Ucglib v1.02.
 
-The Unifont project page is here: https://savannah.gnu.org/projects/unifont.
+Download location: ftp://ftp.gnu.org/gnu/unifont/unifont-7.0.06/
+
+The Unifont project page is here: https://savannah.gnu.org/projects/unifont. 
 
 # Copyright
 
-Font Copyright Statement:
-Roman released his font and software as freeware: "All of my works you find here
-are freeware. You may freely copy, use, quote, modify or redistribute them as long
-as you properly attribute my contribution and have given a quick thought about
-whether Roman might perhaps be interested to read what you did with his stuff.
-Horizontal rules don't apply."
-
-The current version of Unifont is licensed under GNU GPL 2+ with the GNU Font Embedding Exception. The GPL license applies to the versions of the font released on http://unifoundry.com and [ftp://ftp.gnu.org/gnu/unifont/](ftp://ftp.gnu.org/gnu/unifont/).
+Font Copyright Statement: "Copyright (C) 2014 Roman Czyborra, Paul Hardy, Qianqian Fang, Andrew Miller, et al. Licensed under the GNU General Public License; either version 2, or (at your option) a later version, with the GNU Font Embedding Exception."
 
 License: http://unifoundry.com/LICENSE.txt
 
-
+GNU Font Embedding Exception: http://www.gnu.org/licenses/gpl-faq.html#FontException 
 
 
 # Font Details
