@@ -55,8 +55,3 @@ void loop(void) {
 
 
 
-# Links
-
-  * [Wiki Main Page](ucglib)
-  * [Reference Manual](reference)
-  * [Supported Displays](displays)

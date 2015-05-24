@@ -159,6 +159,3 @@ Font Copyright Statement: "Copyright (c) 1984, 1987 Adobe Systems Incorporated. 
 ![font/ucg_font_symb24.png](font/ucg_font_symb24.png)![font/ucg_font_symb24r.png](font/ucg_font_symb24r.png)
 
 
-# Links
-  * [Ucglib Wiki](ucglib)
-  * [Fonts, overview by group](fontgroup)

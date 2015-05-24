@@ -82,9 +82,3 @@ This page describes supported displays. Ucglib only supports color displays with
 
 
 
-
-
-# Links
-
-  * [Wiki Main Page](ucglib)
-  * [Reference Manual](reference)

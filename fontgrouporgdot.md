@@ -49,6 +49,3 @@ Font copyright statement: "© www.orgdot.com"
 ![font/ucg_font_fixed_v0r.png](font/ucg_font_fixed_v0r.png)
 
 
-# Links
-  * [Ucglib Wiki](ucglib)
-  * [Fonts, overview by group](fontgroup)

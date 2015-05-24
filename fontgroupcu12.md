@@ -45,6 +45,3 @@ SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
 
 
 
-# Links
-  * [Ucglib Wiki](ucglib)
-  * [Fonts, overview by group](fontgroup)

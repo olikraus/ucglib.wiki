@@ -21,6 +21,3 @@ Public domain, created by the author of u8glib and ucglib.
 ![font/ucg_font_u8glib_4.png](font/ucg_font_u8glib_4.png)
 ![font/ucg_font_u8glib_4r.png](font/ucg_font_u8glib_4r.png)
 
-# Links
-  * [Ucglib Wiki](ucglib)
-  * [Fonts, overview by group](fontgroup)

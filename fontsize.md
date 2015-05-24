@@ -1038,6 +1038,3 @@
 ![font/ucg_font_logisoso62n_short.png](font/ucg_font_logisoso62n_short.png)
 [fontgrouplogisoso](fontgrouplogisoso)
 
-# Links
-  * [Ucglib Wiki](ucglib)
-  * [Fonts, overview by group](fontgroup)

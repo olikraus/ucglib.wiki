@@ -127,6 +127,3 @@ As a special exception, if you create a document which uses this font, and embed
 ![font/ucg_font_logisoso62n.png](font/ucg_font_logisoso62n.png)
 
 
-# Links
-  * [Ucglib Wiki](ucglib)
-  * [Fonts, overview by group](fontgroup)

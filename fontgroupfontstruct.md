@@ -167,7 +167,3 @@ under a Creative Commons Attribution Share Alike license
 ![font/ucg_font_trixel_squaren.png](font/ucg_font_trixel_squaren.png)
 
 
-
-# Links
-  * [Ucglib Wiki](ucglib)
-  * [Fonts, overview by group](fontgroup)

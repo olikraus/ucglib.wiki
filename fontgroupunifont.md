@@ -52,6 +52,3 @@ GNU Font Embedding Exception: http://www.gnu.org/licenses/gpl-faq.html#FontExcep
 
 ![font/ucg_font_unifont_86.png](font/ucg_font_unifont_86.png)
 
-# Links
-  * [Ucglib Wiki](ucglib)
-  * [Fonts, overview by group](fontgroup)

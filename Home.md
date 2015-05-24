@@ -6,13 +6,14 @@ True color TFT and OLED graphics library for embedded systems.
 
 Download ucglib from Bintray: [![](https://api.bintray.com/packages/olikraus/Ucglib/Arduino/images/download.png)](https://bintray.com/olikraus/Ucglib/Arduino/_latestVersion)
 
+[//]: # ([Download Ucglib Arduino Library](https://github.com/olikraus/Ucglib_Arduino/releases/latest))
+
 ## Tutorials
 
   * [How to connect a ST7735 display](connectst7735)
   * [How to connect a ILI9341 display](connectili9341)
   * [How to connect a PCF8833 display](connectpcf8833)
   * [How to connect a SSD1351 display](connectssd1351)
-
 
 ## Reference
 

@@ -99,6 +99,3 @@ Font Copyright Statement:Copyright (C) 2006-2008 Alexey Kryukov
 
 ![font/ucg_font_osb35n.png](font/ucg_font_osb35n.png)
 
-# Links
-  * [Ucglib Wiki](ucglib)
-  * [Fonts, overview by group](fontgroup)

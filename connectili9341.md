@@ -92,8 +92,3 @@ Together with this information, the constructor will look like this:
 Ucglib_ILI9341_18x240x320_SWSPI ucg(/*sclk=*/ 4, /*data=*/ 3, /*cd=*/ 6 , /*cs=*/ 7, /*reset=*/ 5);
 ```
 
-# Links
-
-  * [Wiki Main Page](ucglib)
-  * [Reference Manual](reference)
-  * [Supported Displays](displays)

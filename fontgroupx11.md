@@ -103,8 +103,3 @@ Copyright string from the font file: "Public domain font.  Share and enjoy." or 
 
 ![font/ucg_font_10x20_75r.png](font/ucg_font_10x20_75r.png)
 
-
-
-# Links
-  * [Ucglib Wiki](ucglib)
-  * [Fonts, overview by group](fontgroup)

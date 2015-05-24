@@ -39,5 +39,3 @@
 ![font/ucg_font_freedoomr25n_short.png](font/ucg_font_freedoomr25n_short.png)
 
 
-# Links
-  * [Ucglib Wiki](ucglib)

@@ -24,7 +24,3 @@ Font Copyright Statement: "19992003 / yuji oshimo?o / 04@dsg4.com / www.04.jp.o
 ![font/ucg_font_04b_24.png](font/ucg_font_04b_24.png)
 ![font/ucg_font_04b_24r.png](font/ucg_font_04b_24r.png)
 
-
-# Links
-  * [Ucglib Wiki](ucglib)
-  * [Fonts, overview by group](fontgroup)

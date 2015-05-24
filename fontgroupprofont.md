@@ -61,6 +61,3 @@ THE SOFTWARE.
 ![font/ucg_font_profont29.png](font/ucg_font_profont29.png)
 ![font/ucg_font_profont29r.png](font/ucg_font_profont29r.png)
 
-# Links
-  * [Ucglib Wiki](ucglib)
-  * [Fonts, overview by group](fontgroup)
