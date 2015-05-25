@@ -65,7 +65,7 @@ void setup(void){
 
 void loop(void){
   ucg.setRotate90();
-  ucg.setFont(ucg_font_ncenR14r);
+  ucg.setFont(ucg_font_ncenR14_tr);
   ucg.setPrintPos(0,25);
   ucg.setColor(255, 255, 255);
   ucg.print("Hello World!");
@@ -80,7 +80,7 @@ Ucglib_ST7735_18x128x160_SWSPI ucg(/*sclk=*/ 13, /*data=*/ 11, /*cd=*/ 9 , /*cs=
 ```
 will setup Ucglib for a display with ST7735 controller. A complete list of available constructors is [here](displays).
 
-# Migration to v1.02
+# Migration from v1.01 to v1.02
 
 ## Rename Fonts
 
@@ -95,11 +95,11 @@ This mode is still supported, however, this mode requires special fonts.
 `_tf`, `_tr` and `_tn` will not look very nicely, use `_hf`, `_hr`, `_hn` or 
 `_mf`, `_mr` and `_mn` (whatever is avialable).
 
+![ref/solid_font_variants.png](ref/solid_font_variants.png)
+
 ## Functions `setFontMode` and `begin` 
 `UCG_FONT_MODE_NONE` is not supported any more. It is still there, but behaves like 
 `UCG_FONT_MODE_TRANSPARENT`
-
-![ref/solid_font_variants.png](ref/solid_font_variants.png)
 
 
 # User Reference Manual
@@ -114,6 +114,7 @@ uint8_t Ucglib::begin(ucg_font_mode_fnptr fontmode)
     * `fontmode`: `UCG_FONT_MODE_TRANSPARENT`, `UCG_FONT_MODE_SOLID` or `UCG_FONT_MODE_NONE`
   * **Returns:** 0, if the init procedure fails.
   * **See also:** [setFontMode](reference#setfontmode)
+  * **Note:** `UCG_FONT_MODE_NONE` is obsolete in v1.02
   * **Example:**
 ```
 Ucglib4WireSWSPI ucg(ucg_dev_ssd1351_18x128x128_ilsoft, ucg_ext_ssd1351_18, /*sclk=*/ 76, /*data=*/ 75, /*cd=*/ 9 , /*cs=*/ 10, /*reset=*/ 8);	/* Arduino Due, SW SPI via HW SPI Pins */
@@ -122,7 +123,7 @@ void setup(void) {
   ucg.clearScreen();
 }
 void loop(void) {
-  ucg.setFont(ucg_font_ncenR14r);
+  ucg.setFont(ucg_font_ncenR14_tr);
   ucg.setPrintPos(0,25);
   ucg.setColor(255, 255, 255);
   ucg.print("Hello World!");
@@ -147,7 +148,7 @@ void setup(void) {
   ucg.clearScreen();
 }
 void loop(void) {
-  ucg.setFont(ucg_font_ncenR14r);
+  ucg.setFont(ucg_font_ncenR14_tr);
   ucg.setPrintPos(0,25);
   ucg.setColor(255, 255, 255);
   ucg.print("Hello World!");
@@ -507,7 +508,7 @@ size_t Ucglib::print()
   * **Example:**
 ```
 ucg.setFontPosBaseline();
-ucg.setFont(ucg_font_ncenB18);
+ucg.setFont(ucg_font_ncenB18_tf);
 ucg.setColor(255, 255, 255);
 ucg.setPrintPos(45,30);
 ucg.setPrintDir(0);
@@ -529,7 +530,7 @@ void Ucglib::setClipRange(ucg_int_t x, ucg_int_t y, ucg_int_t w, ucg_int_t h)
   * **Example:**
 ```
 ucg_SetFontPosBaseline(ucg);
-ucg_SetFont(ucg, ucg_font_ncenB18);
+ucg_SetFont(ucg, ucg_font_ncenB18_tf);
 ucg_SetColor(ucg, 0, 255, 255, 255);		/* draw white A */
 ucg_DrawGlyph(ucg, 50, 40, 0, 'A');
 ucg_SetClipRange(ucg, 57, 20, 30, 15);		/* restrict area */
@@ -560,17 +561,22 @@ void Ucglib::setColor(uint8_t r, uint8_t g, uint8_t b)
 void Ucglib::setFont(const ucg_fntpgm_uint8_t *font)
 ```
   * **Description:** Set the current font for all text and print procedures.
+All fonts will start with `ucg_font_` and have a two character postfix (since v1.02). 
+These two characters 
+indicate (1) the purpose of the font (`t` transparent, `m` monospace, see below for 
+a complete list) and (2) the number of glyphs in the font (`f` full, `r` reduced, see below).  
   * **Arguments:**
     * `font`: Pointer to the ucg font. Fonts, which are part of Ucglib start `ucg_font_`. A list of all available fonts is [here](fontsize_old).
   * **Returns:** 0, if the init procedure fails.
   * **See also:** [List of all available Ucg fonts](fontsize) [print](reference#print)
   * **Example:**
 ```
-ucg.setFont(ucg_font_ncenB18);
+ucg.setFont(ucg_font_ncenB18_tf);
 ucg.setPrintPos(45,10);
 ucg.print("Ucg");
 ```
 ![ref/draw_text_baseline.png](ref/draw_text_baseline.png)
+
 
 ## setFontMode
   * **C++ Prototype:**
@@ -582,9 +588,10 @@ void Ucglib::setFontMode(ucg_font_mode_fnptr fontmode)
     * `fontmode`: `UCG_FONT_MODE_TRANSPARENT`, `UCG_FONT_MODE_SOLID` or `UCG_FONT_MODE_NONE`
   * **Returns:** 0, if the init procedure fails.
   * **See also:** [begin](reference#begin) [setFont](reference#setfont)
+  * **Note:** `UCG_FONT_MODE_NONE` is obsolete in v1.02
   * **Example 1:** `UCG_FONT_MODE_TRANSPARENT`
 ```
-  ucg.setFont(ucg_font_ncenB18);
+  ucg.setFont(ucg_font_ncenB18_tf);
   ucg.setFontMode(UCG_FONT_MODE_TRANSPARENT);
   ucg.setPrintPos(42, 40);
   ucg.setColor(0, 0, 0, 0);       // black color for the text
@@ -594,7 +601,7 @@ void Ucglib::setFontMode(ucg_font_mode_fnptr fontmode)
 
   * **Example 2:** `UCG_FONT_MODE_SOLID`
 ```
-  ucg.setFont(ucg_font_ncenB18);
+  ucg.setFont(ucg_font_ncenB18_tf);
   ucg.setFontMode(UCG_FONT_MODE_SOLID);
   ucg.setPrintPos(42, 40);
   ucg.setColor(0, 0, 0, 0);       // black color for the text
@@ -670,7 +677,7 @@ void Ucglib::setPrintDir(uint8_t dir)
   * **Example:**
 ```
 ucg.setFontPosBaseline();
-ucg.setFont(ucg_font_ncenB18);
+ucg.setFont(ucg_font_ncenB18_tf);
 ucg.setColor(255, 255, 255);
 ucg.setPrintPos(45,10);
 ucg.setPrintDir(1);
@@ -691,7 +698,7 @@ void Ucglib::setPrintPos(ucg_int_t x, ucg_int_t y)
   * **Example:**
 ```
 ucg.setFontPosBaseline();
-ucg.setFont(ucg_font_ncenB18);
+ucg.setFont(ucg_font_ncenB18_tf);
 ucg.setColor(255, 255, 255);
 ucg.setPrintPos(45,30);
 ucg.setPrintDir(0);
@@ -725,7 +732,7 @@ void Ucglib::setScale2x2(void)
   * **Example:**
 ```
 ucg.setFontPosBaseline();
-ucg.setFont(ucg_font_ncenB18);
+ucg.setFont(ucg_font_ncenB18_tf);
 ucg.setColor(255, 255, 255);
 ucg.setScale2x2();
 ucg.setPrintPos(20,20);  // This is position (40,40) on the screen
@@ -768,3 +775,4 @@ void Ucglib::undoScale(void)
   * **Returns:** -
   * **See also:** [setScale2x2](reference#setscale2x2)
   * **Example:**
+  
