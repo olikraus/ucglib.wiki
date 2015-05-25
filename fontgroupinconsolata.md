@@ -9,7 +9,7 @@ Download location at openfontlibrary.org: http://openfontlibrary.org/en/font/inc
 
 License (according to openfontlibrary.org): [OFL (SIL Open Font License)](http://scripts.sil.org/OFL)
 
-Font Copyright Statement
+Font Copyright Statement:
 
 Original Roman version created by Raph Levien using his own tools and FontForge. Copyright 2006 Raph Levien. Hellenisation of the Roman font, by Dimosthenis Kaponis, using FontForge. Hellenic glyphs Copyright 2010-2012 Dimosthenis Kaponis. Released under the SIL Open Font License, http://scripts.sil.org/OFL.    Cyrillic glyphs added by MihailJP, using FontForge. Cyrillic glyphs Copyright 2012 MihailJP. Released under the SIL Open Font License, http://scripts.sil.org/OFL.    Some glyphs modified by Greg Omelaenko, using FontForge.
 
