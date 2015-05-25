@@ -577,13 +577,23 @@ ucg.print("Ucg");
 ```
 ![ref/draw_text_baseline.png](ref/draw_text_baseline.png)
 
+Version v1.02 has a new font naming convention. Second to last character of the font
+name is the "Font Purpose" and the last character indicates the "Font Char Set". 
+
 | Font Purpose | Description |
 |---------------------|-----------------|
-| `t` | Transparent font, use together with `UCG_FONT_MODE_TRANSPARENT`. |
+| `t` | Transparent font, use together with `UCG_FONT_MODE_TRANSPARENT`. `t` is identical to `h` but font size is smaller. |
 | `h` | All glyphs have common height, use together with `UCG_FONT_MODE_TRANSPARENT` and `UCG_FONT_MODE_SOLID`. |
 | `m` | All glyphs have common height and width, use together with `UCG_FONT_MODE_TRANSPARENT` and `UCG_FONT_MODE_SOLID`. |
-| `8` | All glyphs have common height and width, use together with `UCG_FONT_MODE_TRANSPARENT` and `UCG_FONT_MODE_SOLID`. Height and width are devidable by 8. |
+| `8` | All glyphs have common height and width, use together with `UCG_FONT_MODE_TRANSPARENT` and `UCG_FONT_MODE_SOLID`. Height and width are devisible by 8. |
 
+| Font Char Set | Description |
+|---------------------|-----------------|
+| `f` | The font includes all glyphs of the original font (up to 256). |
+| `r` | Only glyphs on the range of the ASCII codes 32 to 127 are included in the font. |
+| `n` | Only numbers and extra glyphs to write date and time strings are included in the font. |
+
+| Example | Description |
 
 
 ## setFontMode
