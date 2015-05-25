@@ -1,10 +1,11 @@
 
+# Inconsolata LGC
 
-# Reference
+## Reference
 
 Download location at openfontlibrary.org: http://openfontlibrary.org/en/font/inconsolata-lgc
 
-# Copyright
+## Copyright
 
 License (according to openfontlibrary.org): [OFL (SIL Open Font License)](http://scripts.sil.org/OFL)
 
