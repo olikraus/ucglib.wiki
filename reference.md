@@ -604,9 +604,11 @@ name is the "Font Purpose" and the last character indicates the "Font Char Set".
 ```
 void Ucglib::setFontMode(ucg_font_mode_fnptr fontmode) 
 ```
-  * **Description:** Define the text output mode. With `UCG_FONT_MODE_NONE` all printing of text will be ignored. See examples below for the difference between `UCG_FONT_MODE_TRANSPARENT` and `UCG_FONT_MODE_SOLID`
+  * **Description:** Define the text output mode.  
+See examples below for the difference between `UCG_FONT_MODE_TRANSPARENT` and `UCG_FONT_MODE_SOLID`.
+Do not use transparent fonts with `UCG_FONT_MODE_SOLID`.
   * **Arguments:**
-    * `fontmode`: `UCG_FONT_MODE_TRANSPARENT`, `UCG_FONT_MODE_SOLID` or `UCG_FONT_MODE_NONE`
+    * `fontmode`: `UCG_FONT_MODE_TRANSPARENT`, `UCG_FONT_MODE_SOLID` or `UCG_FONT_MODE_NONE` (obsolete since v1.02)
   * **Returns:** 0, if the init procedure fails.
   * **See also:** [begin](reference#begin) [setFont](reference#setfont)
   * **Note:** `UCG_FONT_MODE_NONE` is obsolete in v1.02
@@ -625,7 +627,7 @@ void Ucglib::setFontMode(ucg_font_mode_fnptr fontmode)
   * **Example 2:** `UCG_FONT_MODE_SOLID`
 
 ```
-  ucg.setFont(ucg_font_ncenB18_tf);
+  ucg.setFont(ucg_font_ncenB18_hf);	// do not use _tf for UCG_FONT_MODE_SOLID
   ucg.setFontMode(UCG_FONT_MODE_SOLID);
   ucg.setPrintPos(42, 40);
   ucg.setColor(0, 0, 0, 0);       // black color for the text
@@ -635,11 +637,13 @@ void Ucglib::setFontMode(ucg_font_mode_fnptr fontmode)
 
 ![ref/set_font_mode_2.png](ref/set_font_mode_2.png)
 
+  * **Example 3:** The following picture shows, that transparent (`_tf`) fonts will not look good 
+with the `UCG_FONT_MODE_SOLID` mode. Also note, that the common height of the glyphs depend 
+on the number of glyphs in the font (lower left vs. lower right).
+  
+![ref/solid_font_variants.png](ref/solid_font_variants.png)
+  
 
-> void setFontPosBaseline(void) 	{ ucg\_SetFontPosBaseline(&ucg); }
-> void setFontPosBottom(void) 	{ ucg\_SetFontPosBottom(&ucg); }
-> void setFontPosTop(void) 		{ ucg\_SetFontPosTop(&ucg); }
-> void setFontPosCenter(void) 	{ ucg\_SetFontPosCenter(&ucg); }
 
 ## setFontPosBaseline
 ## setFontPosBottom
