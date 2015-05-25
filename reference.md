@@ -611,6 +611,7 @@ void Ucglib::setFontMode(ucg_font_mode_fnptr fontmode)
   * **See also:** [begin](reference#begin) [setFont](reference#setfont)
   * **Note:** `UCG_FONT_MODE_NONE` is obsolete in v1.02
   * **Example 1:** `UCG_FONT_MODE_TRANSPARENT`
+
 ```
   ucg.setFont(ucg_font_ncenB18_tf);
   ucg.setFontMode(UCG_FONT_MODE_TRANSPARENT);
@@ -622,6 +623,7 @@ void Ucglib::setFontMode(ucg_font_mode_fnptr fontmode)
 ![ref/set_font_mode_1.png](ref/set_font_mode_1.png)
 
   * **Example 2:** `UCG_FONT_MODE_SOLID`
+
 ```
   ucg.setFont(ucg_font_ncenB18_tf);
   ucg.setFontMode(UCG_FONT_MODE_SOLID);
