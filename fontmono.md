@@ -291,13 +291,13 @@
 [fontgroupinconsolata](fontgroupinconsolata)
 
 ![font/ucg_font_inr16_mf_short.png](font/ucg_font_inr16_mf_short.png)
-[fontgroupoldstandard](fontgroupoldstandard)
+[fontgroupinconsolata](fontgroupinconsolata)
 
 ![font/ucg_font_inr16_mn_short.png](font/ucg_font_inr16_mn_short.png)
-[fontgroupoldstandard](fontgroupoldstandard)
+[fontgroupinconsolata](fontgroupinconsolata)
 
 ![font/ucg_font_inr16_mr_short.png](font/ucg_font_inr16_mr_short.png)
-[fontgroupoldstandard](fontgroupoldstandard)
+[fontgroupinconsolata](fontgroupinconsolata)
 
 ## 19 Pixel Height
 ![font/ucg_font_courR24_mf_short.png](font/ucg_font_courR24_mf_short.png)
@@ -337,13 +337,13 @@
 [fontgroupinconsolata](fontgroupinconsolata)
 
 ![font/ucg_font_inr19_mf_short.png](font/ucg_font_inr19_mf_short.png)
-[fontgroupoldstandard](fontgroupoldstandard)
+[fontgroupinconsolata](fontgroupinconsolata)
 
 ![font/ucg_font_inr19_mn_short.png](font/ucg_font_inr19_mn_short.png)
-[fontgroupoldstandard](fontgroupoldstandard)
+[fontgroupinconsolata](fontgroupinconsolata)
 
 ![font/ucg_font_inr19_mr_short.png](font/ucg_font_inr19_mr_short.png)
-[fontgroupoldstandard](fontgroupoldstandard)
+[fontgroupinconsolata](fontgroupinconsolata)
 
 ## 20 Pixel Height
 ![font/ucg_font_courB24_mf_short.png](font/ucg_font_courB24_mf_short.png)
@@ -366,13 +366,13 @@
 [fontgroupinconsolata](fontgroupinconsolata)
 
 ![font/ucg_font_inr21_mf_short.png](font/ucg_font_inr21_mf_short.png)
-[fontgroupoldstandard](fontgroupoldstandard)
+[fontgroupinconsolata](fontgroupinconsolata)
 
 ![font/ucg_font_inr21_mn_short.png](font/ucg_font_inr21_mn_short.png)
-[fontgroupoldstandard](fontgroupoldstandard)
+[fontgroupinconsolata](fontgroupinconsolata)
 
 ![font/ucg_font_inr21_mr_short.png](font/ucg_font_inr21_mr_short.png)
-[fontgroupoldstandard](fontgroupoldstandard)
+[fontgroupinconsolata](fontgroupinconsolata)
 
 ## 24 Pixel Height
 ![font/ucg_font_inb24_mf_short.png](font/ucg_font_inb24_mf_short.png)
@@ -385,13 +385,13 @@
 [fontgroupinconsolata](fontgroupinconsolata)
 
 ![font/ucg_font_inr24_mf_short.png](font/ucg_font_inr24_mf_short.png)
-[fontgroupoldstandard](fontgroupoldstandard)
+[fontgroupinconsolata](fontgroupinconsolata)
 
 ![font/ucg_font_inr24_mn_short.png](font/ucg_font_inr24_mn_short.png)
-[fontgroupoldstandard](fontgroupoldstandard)
+[fontgroupinconsolata](fontgroupinconsolata)
 
 ![font/ucg_font_inr24_mr_short.png](font/ucg_font_inr24_mr_short.png)
-[fontgroupoldstandard](fontgroupoldstandard)
+[fontgroupinconsolata](fontgroupinconsolata)
 
 ## 27 Pixel Height
 ![font/ucg_font_inb27_mf_short.png](font/ucg_font_inb27_mf_short.png)
@@ -404,13 +404,13 @@
 [fontgroupinconsolata](fontgroupinconsolata)
 
 ![font/ucg_font_inr27_mf_short.png](font/ucg_font_inr27_mf_short.png)
-[fontgroupoldstandard](fontgroupoldstandard)
+[fontgroupinconsolata](fontgroupinconsolata)
 
 ![font/ucg_font_inr27_mn_short.png](font/ucg_font_inr27_mn_short.png)
-[fontgroupoldstandard](fontgroupoldstandard)
+[fontgroupinconsolata](fontgroupinconsolata)
 
 ![font/ucg_font_inr27_mr_short.png](font/ucg_font_inr27_mr_short.png)
-[fontgroupoldstandard](fontgroupoldstandard)
+[fontgroupinconsolata](fontgroupinconsolata)
 
 ## 30 Pixel Height
 ![font/ucg_font_inb30_mf_short.png](font/ucg_font_inb30_mf_short.png)
@@ -423,13 +423,13 @@
 [fontgroupinconsolata](fontgroupinconsolata)
 
 ![font/ucg_font_inr30_mf_short.png](font/ucg_font_inr30_mf_short.png)
-[fontgroupoldstandard](fontgroupoldstandard)
+[fontgroupinconsolata](fontgroupinconsolata)
 
 ![font/ucg_font_inr30_mn_short.png](font/ucg_font_inr30_mn_short.png)
-[fontgroupoldstandard](fontgroupoldstandard)
+[fontgroupinconsolata](fontgroupinconsolata)
 
 ![font/ucg_font_inr30_mr_short.png](font/ucg_font_inr30_mr_short.png)
-[fontgroupoldstandard](fontgroupoldstandard)
+[fontgroupinconsolata](fontgroupinconsolata)
 
 ## 33 Pixel Height
 ![font/ucg_font_inb33_mf_short.png](font/ucg_font_inb33_mf_short.png)
@@ -442,13 +442,13 @@
 [fontgroupinconsolata](fontgroupinconsolata)
 
 ![font/ucg_font_inr33_mf_short.png](font/ucg_font_inr33_mf_short.png)
-[fontgroupoldstandard](fontgroupoldstandard)
+[fontgroupinconsolata](fontgroupinconsolata)
 
 ![font/ucg_font_inr33_mn_short.png](font/ucg_font_inr33_mn_short.png)
-[fontgroupoldstandard](fontgroupoldstandard)
+[fontgroupinconsolata](fontgroupinconsolata)
 
 ![font/ucg_font_inr33_mr_short.png](font/ucg_font_inr33_mr_short.png)
-[fontgroupoldstandard](fontgroupoldstandard)
+[fontgroupinconsolata](fontgroupinconsolata)
 
 ## 38 Pixel Height
 ![font/ucg_font_inb38_mf_short.png](font/ucg_font_inb38_mf_short.png)
@@ -461,13 +461,13 @@
 [fontgroupinconsolata](fontgroupinconsolata)
 
 ![font/ucg_font_inr38_mf_short.png](font/ucg_font_inr38_mf_short.png)
-[fontgroupoldstandard](fontgroupoldstandard)
+[fontgroupinconsolata](fontgroupinconsolata)
 
 ![font/ucg_font_inr38_mn_short.png](font/ucg_font_inr38_mn_short.png)
-[fontgroupoldstandard](fontgroupoldstandard)
+[fontgroupinconsolata](fontgroupinconsolata)
 
 ![font/ucg_font_inr38_mr_short.png](font/ucg_font_inr38_mr_short.png)
-[fontgroupoldstandard](fontgroupoldstandard)
+[fontgroupinconsolata](fontgroupinconsolata)
 
 ## 42 Pixel Height
 ![font/ucg_font_inb42_mf_short.png](font/ucg_font_inb42_mf_short.png)
@@ -480,13 +480,13 @@
 [fontgroupinconsolata](fontgroupinconsolata)
 
 ![font/ucg_font_inr42_mf_short.png](font/ucg_font_inr42_mf_short.png)
-[fontgroupoldstandard](fontgroupoldstandard)
+[fontgroupinconsolata](fontgroupinconsolata)
 
 ![font/ucg_font_inr42_mn_short.png](font/ucg_font_inr42_mn_short.png)
-[fontgroupoldstandard](fontgroupoldstandard)
+[fontgroupinconsolata](fontgroupinconsolata)
 
 ![font/ucg_font_inr42_mr_short.png](font/ucg_font_inr42_mr_short.png)
-[fontgroupoldstandard](fontgroupoldstandard)
+[fontgroupinconsolata](fontgroupinconsolata)
 
 ## 46 Pixel Height
 ![font/ucg_font_inb46_mf_short.png](font/ucg_font_inb46_mf_short.png)
@@ -499,13 +499,13 @@
 [fontgroupinconsolata](fontgroupinconsolata)
 
 ![font/ucg_font_inr46_mf_short.png](font/ucg_font_inr46_mf_short.png)
-[fontgroupoldstandard](fontgroupoldstandard)
+[fontgroupinconsolata](fontgroupinconsolata)
 
 ![font/ucg_font_inr46_mn_short.png](font/ucg_font_inr46_mn_short.png)
-[fontgroupoldstandard](fontgroupoldstandard)
+[fontgroupinconsolata](fontgroupinconsolata)
 
 ![font/ucg_font_inr46_mr_short.png](font/ucg_font_inr46_mr_short.png)
-[fontgroupoldstandard](fontgroupoldstandard)
+[fontgroupinconsolata](fontgroupinconsolata)
 
 ## 49 Pixel Height
 ![font/ucg_font_inb49_mf_short.png](font/ucg_font_inb49_mf_short.png)
@@ -518,13 +518,13 @@
 [fontgroupinconsolata](fontgroupinconsolata)
 
 ![font/ucg_font_inr49_mf_short.png](font/ucg_font_inr49_mf_short.png)
-[fontgroupoldstandard](fontgroupoldstandard)
+[fontgroupinconsolata](fontgroupinconsolata)
 
 ![font/ucg_font_inr49_mn_short.png](font/ucg_font_inr49_mn_short.png)
-[fontgroupoldstandard](fontgroupoldstandard)
+[fontgroupinconsolata](fontgroupinconsolata)
 
 ![font/ucg_font_inr49_mr_short.png](font/ucg_font_inr49_mr_short.png)
-[fontgroupoldstandard](fontgroupoldstandard)
+[fontgroupinconsolata](fontgroupinconsolata)
 
 ## 53 Pixel Height
 ![font/ucg_font_inb53_mf_short.png](font/ucg_font_inb53_mf_short.png)
@@ -537,13 +537,13 @@
 [fontgroupinconsolata](fontgroupinconsolata)
 
 ![font/ucg_font_inr53_mf_short.png](font/ucg_font_inr53_mf_short.png)
-[fontgroupoldstandard](fontgroupoldstandard)
+[fontgroupinconsolata](fontgroupinconsolata)
 
 ![font/ucg_font_inr53_mn_short.png](font/ucg_font_inr53_mn_short.png)
-[fontgroupoldstandard](fontgroupoldstandard)
+[fontgroupinconsolata](fontgroupinconsolata)
 
 ![font/ucg_font_inr53_mr_short.png](font/ucg_font_inr53_mr_short.png)
-[fontgroupoldstandard](fontgroupoldstandard)
+[fontgroupinconsolata](fontgroupinconsolata)
 
 ## 57 Pixel Height
 ![font/ucg_font_inb57_mf_short.png](font/ucg_font_inb57_mf_short.png)
@@ -556,11 +556,11 @@
 [fontgroupinconsolata](fontgroupinconsolata)
 
 ![font/ucg_font_inr57_mn_short.png](font/ucg_font_inr57_mn_short.png)
-[fontgroupoldstandard](fontgroupoldstandard)
+[fontgroupinconsolata](fontgroupinconsolata)
 
 ## 62 Pixel Height
 ![font/ucg_font_inr62_mn_short.png](font/ucg_font_inr62_mn_short.png)
-[fontgroupoldstandard](fontgroupoldstandard)
+[fontgroupinconsolata](fontgroupinconsolata)
 
 ## 63 Pixel Height
 ![font/ucg_font_inb63_mn_short.png](font/ucg_font_inb63_mn_short.png)
