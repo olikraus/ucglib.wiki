@@ -584,7 +584,7 @@ name is the "Font Purpose" and the last character indicates the "Font Char Set".
 |---------------------|-----------------|
 | `t` | Transparent font, use together with `UCG_FONT_MODE_TRANSPARENT`. `t` is identical to `h` but font size is smaller. |
 | `h` | All glyphs have common height, use together with `UCG_FONT_MODE_TRANSPARENT` and `UCG_FONT_MODE_SOLID`. |
-| `m` | All glyphs have common height and width, use together with `UCG_FONT_MODE_TRANSPARENT` and `UCG_FONT_MODE_SOLID`. |
+| `m` | All glyphs have common height and width (monospace), use together with `UCG_FONT_MODE_TRANSPARENT` and `UCG_FONT_MODE_SOLID`. |
 | `8` | All glyphs have common height and width, use together with `UCG_FONT_MODE_TRANSPARENT` and `UCG_FONT_MODE_SOLID`. Height and width are devisible by 8. |
 
 | Font Char Set | Description |
@@ -594,7 +594,10 @@ name is the "Font Purpose" and the last character indicates the "Font Char Set".
 | `n` | Only numbers and extra glyphs to write date and time strings are included in the font. |
 
 | Example | Description |
-
+|------------|-----------------|
+| `ucg_font_helvB08_tf` | Helvetica bold font for `UCG_FONT_MODE_TRANSPARENT` which includes ASCII codes from 32 to 255 |
+| `ucg_font_inr53_mr` | Monospace font rendered from Inconsolata true type font with restricted glyph set (32-127) |
+| `ucg_font_amstrad_cpc_8f` | A monospace font, where glyphs fit into 8x8 pixel block |
 
 ## setFontMode
   * **C++ Prototype:**
