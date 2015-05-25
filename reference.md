@@ -561,7 +561,7 @@ void Ucglib::setColor(uint8_t r, uint8_t g, uint8_t b)
 void Ucglib::setFont(const ucg_fntpgm_uint8_t *font)
 ```
   * **Description:** Set the current font for all text and print procedures.
-All fonts will start with `ucg_font_` and have a two character postfix (since v1.02). 
+All fonts will start with `ucg_font_` and will have a two character postfix (since v1.02). 
 These two characters 
 indicate (1) the purpose of the font (`t` transparent, `m` monospace, see below for 
 a complete list) and (2) the number of glyphs in the font (`f` full, `r` reduced, see below).  
@@ -576,6 +576,14 @@ ucg.setPrintPos(45,10);
 ucg.print("Ucg");
 ```
 ![ref/draw_text_baseline.png](ref/draw_text_baseline.png)
+
+| Font Purpose | Description |
+|---------------------|-----------------|
+| `t` | Transparent font, use together with `UCG_FONT_MODE_TRANSPARENT`. |
+| `h` | All glyphs have common height, use together with `UCG_FONT_MODE_TRANSPARENT` and `UCG_FONT_MODE_SOLID`. |
+| `m` | All glyphs have common height and width, use together with `UCG_FONT_MODE_TRANSPARENT` and `UCG_FONT_MODE_SOLID`. |
+| `8` | All glyphs have common height and width, use together with `UCG_FONT_MODE_TRANSPARENT` and `UCG_FONT_MODE_SOLID`. Height and width are devidable by 8. |
+
 
 
 ## setFontMode
