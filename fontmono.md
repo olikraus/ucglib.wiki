@@ -88,6 +88,9 @@
 ![font/ucg_font_amstrad_cpc_8f_short.png](font/ucg_font_amstrad_cpc_8f_short.png)
 [fontgroupfontstruct](fontgroupfontstruct)
 
+![font/ucg_font_amstrad_cpc_8r_short.png](font/ucg_font_amstrad_cpc_8r_short.png)
+[fontgroupfontstruct](fontgroupfontstruct)
+
 ![font/ucg_font_profont12_8f_short.png](font/ucg_font_profont12_8f_short.png)
 [fontgroupprofont](fontgroupprofont)
 
