@@ -166,4 +166,23 @@ under a Creative Commons Attribution Share Alike license
 ![font/ucg_font_trixel_squarer.png](font/ucg_font_trixel_squarer.png)
 ![font/ucg_font_trixel_squaren.png](font/ucg_font_trixel_squaren.png)
 
+# Amstrad CPC extended
+
+New for Ucglib v1.02
+
+## Reference
+
+Link: http://fontstruct.com/fontstructions/show/25590
+
+## Copyright
+
+The FontStruction "Amstrad CPC extended"
+(http://fontstruct.com/fontstructions/show/25590) by "ruboku" is licensed
+under a Creative Commons Attribution license
+(http://creativecommons.org/licenses/by/3.0/).
+
+## Font Details
+
+![font/ucg_font_amstrad_cpc_8f.png](font/ucg_font_amstrad_cpc_8f.png)
+
 
