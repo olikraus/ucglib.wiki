@@ -573,7 +573,8 @@ a complete list) and (2) the number of glyphs in the font (`f` full, `r` reduced
   * **Arguments:**
     * `font`: Pointer to the ucg font. Fonts, which are part of Ucglib start `ucg_font_`. A list of all available fonts is [here](fontsize_old).
   * **Returns:** 0, if the init procedure fails.
-  * **See also:** [List of all available Ucg fonts](fontsize) [print](reference#print)
+  * **See also:** [List of all available Ucg fonts](fontsize) [print](reference#print) 
+  * **Note:** See also Arduino example "HowToUseFonts"
   * **Example:**
 ```
 ucg.setFont(ucg_font_ncenB18_tf);
