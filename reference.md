@@ -1,7 +1,12 @@
 
 # Table of Contents
 
+  * [Table of Contents](#table-of-contents)
   * [Introduction](#introduction)
+  * [Migration from v1.01 to v1.02](#migration-from-v101-to-v102)
+    * [Rename Fonts](#rename-fonts)
+    * [Font Mode ucg_font_mode_solid](#font-mode-ucg_font_mode_solid)
+    * [Functions setfontmode and begin](#functions-setfontmode-and-begin)
   * [User Reference Manual](#user-reference-manual)
     * [begin](#begin)
     * [clearScreen](#clearscreen)
@@ -591,7 +596,7 @@ name is the "Font Purpose" and the last character indicates the "Font Char Set".
 |---------------------|-----------------|
 | `f` | The font includes all glyphs of the original font (up to 256). |
 | `r` | Only glyphs on the range of the ASCII codes 32 to 127 are included in the font. |
-| `n` | Only numbers and extra glyphs to write date and time strings are included in the font. |
+| `n` | Only numbers and extra glyphs for writing date and time strings are included in the font. |
 
 | Example | Description |
 |------------|-----------------|
@@ -638,7 +643,7 @@ Do not use transparent fonts with `UCG_FONT_MODE_SOLID`.
 ![ref/set_font_mode_2.png](ref/set_font_mode_2.png)
 
   * **Example 3:** The following picture shows, that transparent (`_tf`) fonts will not look good 
-with the `UCG_FONT_MODE_SOLID` mode. Also note, that the common height of the glyphs depend 
+with the `UCG_FONT_MODE_SOLID` mode (upper left). Also note, that the common height of the glyphs depend 
 on the number of glyphs in the font (lower left vs. lower right).
   
 ![ref/solid_font_variants.png](ref/solid_font_variants.png)
