@@ -539,7 +539,7 @@ void Ucglib::setFont(const ucg_fntpgm_uint8_t *font)
 ```
   * **Description:** Set the current font for all text and print procedures.
   * **Arguments:**
-    * `font`: Pointer to the ucg font. Fonts, which are part of Ucglib start `ucg_font_`. A list of all available fonts is [here](fontsize).
+    * `font`: Pointer to the ucg font. Fonts, which are part of Ucglib start `ucg_font_`. A list of all available fonts is [here](fontsize_old).
   * **Returns:** 0, if the init procedure fails.
   * **See also:** [List of all available Ucg fonts](fontsize) [print](reference#print)
   * **Example:**

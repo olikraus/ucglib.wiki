@@ -19,7 +19,7 @@ Download ucglib from Bintray: [![](https://api.bintray.com/packages/olikraus/Ucg
 
   * [Reference Manual](reference)
   * [Supported Displays](displays)
-  * [Fonts, sorted by size](fontsize)
+  * [Fonts, sorted by size](fontsize_old)
   * [Fonts, sorted by group](fontgroup)
 
 ## Library Information
