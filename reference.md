@@ -618,6 +618,7 @@ void Ucglib::setFontMode(ucg_font_mode_fnptr fontmode)
   ucg.setColor(0, 0, 0, 0);       // black color for the text
   ucg.print("Ucg");
 ```
+
 ![ref/set_font_mode_1.png](ref/set_font_mode_1.png)
 
   * **Example 2:** `UCG_FONT_MODE_SOLID`
@@ -629,6 +630,7 @@ void Ucglib::setFontMode(ucg_font_mode_fnptr fontmode)
   ucg.setColor(1, 150, 220, 255); // light blue for the background
   ucg.print("Ucg");
 ```
+
 ![ref/set_font_mode_2.png](ref/set_font_mode_2.png)
 
 
