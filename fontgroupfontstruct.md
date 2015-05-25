@@ -184,5 +184,6 @@ under a Creative Commons Attribution license
 ## Font Details
 
 ![font/ucg_font_amstrad_cpc_8f.png](font/ucg_font_amstrad_cpc_8f.png)
+![font/ucg_font_amstrad_cpc_8r.png](font/ucg_font_amstrad_cpc_8r.png)
 
 
