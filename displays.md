@@ -40,6 +40,24 @@ This page describes supported displays. Ucglib only supports color displays with
   * Controller Device: `ucg_dev_ili9341_18x240x320`
   * Extensions: `ucg_ext_ili9341_18`, `ucg_ext_none`
 
+# ILI9163
+
+  * Type: Color TFT
+  * Dimension: 128x128
+  * Color Depth: 18 Bit
+  * Interfaces: HW SPI, SW SPI
+  * Tutorial: Not yet available
+
+## Arduino Constructor
+| **Constructor** | **Description** |
+|:----------------|:----------------|
+| Ucglib\_ILI9163\_18x128x128\_SWSPI ucg(`sclk`, `data`, `cd`, `cs`, `[reset]`) | Software SPI    |
+| Ucglib\_ILI9163\_18x128x128\_HWSPI ucg(`cd`, `cs`, `[reset]`) | Hardware SPI    |
+
+## Device Procedures
+  * Controller Device: `ucg_dev_ILI9163_18x128x160`
+  * Extensions: `ucg_ext_ILI9163_18`, `ucg_ext_none`
+
 
 # PCF8833
 
