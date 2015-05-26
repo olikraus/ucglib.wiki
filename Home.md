@@ -2,6 +2,8 @@
 
 True color TFT and OLED graphics library for embedded systems.
 
+Supported controller: ST7735, ILI9163, ILI9341, PCF8833, SSD1351, LD50T6160.
+
 ## Download
 
 Download ucglib from Bintray: [![](https://api.bintray.com/packages/olikraus/Ucglib/Arduino/images/download.png)](https://bintray.com/olikraus/Ucglib/Arduino/_latestVersion)
