@@ -102,7 +102,8 @@ This mode is still supported, however, this mode requires special fonts.
 
 ![ref/solid_font_variants.png](ref/solid_font_variants.png)
 
-## Functions `setFontMode` and `begin` 
+## Functions setFontMode() and begin() 
+
 `UCG_FONT_MODE_NONE` is not supported any more. It is still there, but behaves like 
 `UCG_FONT_MODE_TRANSPARENT`
 
@@ -363,6 +364,7 @@ ucg.drawRFrame(50,30, 45,20, 8);  // right picture
 ![ref/draw_rbox.png](ref/draw_rbox.png)
 
 ![ref/draw_rframe.png](ref/draw_rframe.png)
+
 
 ## drawString
   * **C++ Prototype:**
