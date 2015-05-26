@@ -94,7 +94,7 @@ All existing fonts have to be renamed:
   * If font ends in `n`, replace `n` with `_tn`
   * For all other fonts: add `_tf`
 
-## Font Mode `UCG_FONT_MODE_SOLID`
+## Font Mode UCG_FONT_MODE_SOLID
 
 This mode is still supported, however, this mode requires special fonts. 
 `_tf`, `_tr` and `_tn` will not look very nicely, use `_hf`, `_hr`, `_hn` or 
