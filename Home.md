@@ -12,6 +12,8 @@ Download stable ucglib from Bintray: [![](https://api.bintray.com/packages/olikr
 
 [Download Ucglib Arduino Library v1.02 Prerelase](https://github.com/olikraus/Ucglib_Arduino/releases/latest)
 
+[Install Instructions for Libraries](http://www.arduino.cc/en/Guide/Libraries)
+
 ## Tutorials
 
   * [How to connect a ST7735 display](connectst7735)
