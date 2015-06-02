@@ -38,6 +38,6 @@ Public domain, created by the author of u8glib and ucglib.
 
 | Font Char Set | Description |
 |---------------------|-----------------|
-| `f` | The font includes all glyphs of the original font (up to 256). |
+| `f` | The font includes up to 256 glyphs. |
 | `r` | Only glyphs on the range of the ASCII codes 32 to 127 are included in the font. |
 | `n` | Only numbers and extra glyphs for writing date and time strings are included in the font. |
