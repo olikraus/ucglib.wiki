@@ -58,121 +58,233 @@ Font Copyright Statement: "Copyright (c) 1984, 1987 Adobe Systems Incorporated. 
 
 ![font/ucg_font_courB14_mf.png](font/ucg_font_courB14_mf.png)![font/ucg_font_courB14_mr.png](font/ucg_font_courB14_mr.png)
 
-![font/ucg_font_courB18_mf.png](font/ucg_font_courB18_mf.png)![font/ucg_font_courB18_mr.png](font/ucg_font_courB18_mr.png)![font/ucg_font_courB18n.png](font/ucg_font_courB18_mn.png)
+![font/ucg_font_courB18_mf.png](font/ucg_font_courB18_mf.png)![font/ucg_font_courB18_mr.png](font/ucg_font_courB18_mr.png)![font/ucg_font_courB18_mn.png](font/ucg_font_courB18_mn.png)
 
-![font/ucg_font_courB24_mf.png](font/ucg_font_courB24_mf.png)![font/ucg_font_courB24_mr.png](font/ucg_font_courB24_mr.png)![font/ucg_font_courB24n.png](font/ucg_font_courB24_mn.png)
+![font/ucg_font_courB24_mf.png](font/ucg_font_courB24_mf.png)![font/ucg_font_courB24_mr.png](font/ucg_font_courB24_mr.png)![font/ucg_font_courB24_mn.png](font/ucg_font_courB24_mn.png)
 
 ## courR
 
-![font/ucg_font_courR08.png](font/ucg_font_courR08.png)![font/ucg_font_courR08r.png](font/ucg_font_courR08r.png)
+### Transparent
 
-![font/ucg_font_courR10.png](font/ucg_font_courR10.png)![font/ucg_font_courR10r.png](font/ucg_font_courR10r.png)
+![font/ucg_font_courR08_tf.png](font/ucg_font_courR08_tf.png)![font/ucg_font_courR08_tr.png](font/ucg_font_courR08_tr.png)
 
-![font/ucg_font_courR12.png](font/ucg_font_courR12.png)![font/ucg_font_courR12r.png](font/ucg_font_courR12r.png)
+![font/ucg_font_courR10_tf.png](font/ucg_font_courR10_tf.png)![font/ucg_font_courR10_tr.png](font/ucg_font_courR10_tr.png)
 
-![font/ucg_font_courR14.png](font/ucg_font_courR14.png)![font/ucg_font_courR14r.png](font/ucg_font_courR14r.png)
+![font/ucg_font_courR12_tf.png](font/ucg_font_courR12_tf.png)![font/ucg_font_courR12_tr.png](font/ucg_font_courR12_tr.png)
 
-![font/ucg_font_courR18.png](font/ucg_font_courR18.png)![font/ucg_font_courR18r.png](font/ucg_font_courR18r.png)
+![font/ucg_font_courR14_tf.png](font/ucg_font_courR14_tf.png)![font/ucg_font_courR14_tr.png](font/ucg_font_courR14_tr.png)
 
-![font/ucg_font_courR24.png](font/ucg_font_courR24.png)![font/ucg_font_courR24r.png](font/ucg_font_courR24r.png)![font/ucg_font_courR24n.png](font/ucg_font_courR24n.png)
+![font/ucg_font_courR18_tf.png](font/ucg_font_courR18_tf.png)![font/ucg_font_courR18_tr.png](font/ucg_font_courR18_tr.png)
+
+![font/ucg_font_courR24_tf.png](font/ucg_font_courR24_tf.png)![font/ucg_font_courR24_tr.png](font/ucg_font_courR24_tr.png)![font/ucg_font_courR24_tn.png](font/ucg_font_courR24_tn.png)
+
+### Monospace
+
+![font/ucg_font_courR08_mf.png](font/ucg_font_courR08_mf.png)![font/ucg_font_courR08_mr.png](font/ucg_font_courR08_mr.png)
+
+![font/ucg_font_courR10_mf.png](font/ucg_font_courR10_mf.png)![font/ucg_font_courR10_mr.png](font/ucg_font_courR10_mr.png)
+
+![font/ucg_font_courR12_mf.png](font/ucg_font_courR12_mf.png)![font/ucg_font_courR12_mr.png](font/ucg_font_courR12_mr.png)
+
+![font/ucg_font_courR14_mf.png](font/ucg_font_courR14_mf.png)![font/ucg_font_courR14_mr.png](font/ucg_font_courR14_mr.png)
+
+![font/ucg_font_courR18_mf.png](font/ucg_font_courR18_mf.png)![font/ucg_font_courR18_mr.png](font/ucg_font_courR18_mr.png)
+
+![font/ucg_font_courR24_mf.png](font/ucg_font_courR24_mf.png)![font/ucg_font_courR24_mr.png](font/ucg_font_courR24_mr.png)![font/ucg_font_courR24_mn.png](font/ucg_font_courR24_mn.png)
 
 ## helvB
 
-![font/ucg_font_helvB08.png](font/ucg_font_helvB08.png)![font/ucg_font_helvB08r.png](font/ucg_font_helvB08r.png)
+### Transparent
 
-![font/ucg_font_helvB10.png](font/ucg_font_helvB10.png)![font/ucg_font_helvB10r.png](font/ucg_font_helvB10r.png)
+![font/ucg_font_helvB08_tf.png](font/ucg_font_helvB08_tf.png)![font/ucg_font_helvB08_tr.png](font/ucg_font_helvB08_tr.png)
 
-![font/ucg_font_helvB12.png](font/ucg_font_helvB12.png)![font/ucg_font_helvB12r.png](font/ucg_font_helvB12r.png)
+![font/ucg_font_helvB10_tf.png](font/ucg_font_helvB10_tf.png)![font/ucg_font_helvB10_tr.png](font/ucg_font_helvB10_tr.png)
 
-![font/ucg_font_helvB14.png](font/ucg_font_helvB14.png)![font/ucg_font_helvB14r.png](font/ucg_font_helvB14r.png)
+![font/ucg_font_helvB12_tf.png](font/ucg_font_helvB12_tf.png)![font/ucg_font_helvB12_tr.png](font/ucg_font_helvB12_tr.png)
 
-![font/ucg_font_helvB18.png](font/ucg_font_helvB18.png)![font/ucg_font_helvB18r.png](font/ucg_font_helvB18r.png)
+![font/ucg_font_helvB14_tf.png](font/ucg_font_helvB14_tf.png)![font/ucg_font_helvB14_tr.png](font/ucg_font_helvB14_tr.png)
 
-![font/ucg_font_helvB24.png](font/ucg_font_helvB24.png)![font/ucg_font_helvB24r.png](font/ucg_font_helvB24r.png)![font/ucg_font_helvB24n.png](font/ucg_font_helvB24n.png)
+![font/ucg_font_helvB18_tf.png](font/ucg_font_helvB18_tf.png)![font/ucg_font_helvB18_tr.png](font/ucg_font_helvB18_tr.png)
+
+![font/ucg_font_helvB24_tf.png](font/ucg_font_helvB24_tf.png)![font/ucg_font_helvB24_tr.png](font/ucg_font_helvB24_tr.png)![font/ucg_font_helvB24_tn.png](font/ucg_font_helvB24_tn.png)
+
+### Common Height
+
+![font/ucg_font_helvB08_hf.png](font/ucg_font_helvB08_hf.png)![font/ucg_font_helvB08_hr.png](font/ucg_font_helvB08_hr.png)
+
+![font/ucg_font_helvB10_hf.png](font/ucg_font_helvB10_hf.png)![font/ucg_font_helvB10_hr.png](font/ucg_font_helvB10_hr.png)
+
+![font/ucg_font_helvB12_hf.png](font/ucg_font_helvB12_hf.png)![font/ucg_font_helvB12_hr.png](font/ucg_font_helvB12_hr.png)
+
+![font/ucg_font_helvB14_hf.png](font/ucg_font_helvB14_hf.png)![font/ucg_font_helvB14_hr.png](font/ucg_font_helvB14_hr.png)
+
+![font/ucg_font_helvB18_hf.png](font/ucg_font_helvB18_hf.png)![font/ucg_font_helvB18_hr.png](font/ucg_font_helvB18_hr.png)
+
+![font/ucg_font_helvB24_hf.png](font/ucg_font_helvB24_hf.png)![font/ucg_font_helvB24_hr.png](font/ucg_font_helvB24_hr.png)![font/ucg_font_helvB24_hn.png](font/ucg_font_helvB24_hn.png)
 
 ## helvR
 
-![font/ucg_font_helvR08.png](font/ucg_font_helvR08.png)![font/ucg_font_helvR08r.png](font/ucg_font_helvR08r.png)
+### Transparent
 
-![font/ucg_font_helvR10.png](font/ucg_font_helvR10.png)![font/ucg_font_helvR10r.png](font/ucg_font_helvR10r.png)
+![font/ucg_font_helvR08_tf.png](font/ucg_font_helvR08_tf.png)![font/ucg_font_helvR08_tr.png](font/ucg_font_helvR08_tr.png)
 
-![font/ucg_font_helvR12.png](font/ucg_font_helvR12.png)![font/ucg_font_helvR12r.png](font/ucg_font_helvR12r.png)
+![font/ucg_font_helvR10_tf.png](font/ucg_font_helvR10_tf.png)![font/ucg_font_helvR10_tr.png](font/ucg_font_helvR10_tr.png)
 
-![font/ucg_font_helvR14.png](font/ucg_font_helvR14.png)![font/ucg_font_helvR14r.png](font/ucg_font_helvR14r.png)
+![font/ucg_font_helvR12_tf.png](font/ucg_font_helvR12_tf.png)![font/ucg_font_helvR12_tr.png](font/ucg_font_helvR12_tr.png)
 
-![font/ucg_font_helvR18.png](font/ucg_font_helvR18.png)![font/ucg_font_helvR18r.png](font/ucg_font_helvR18r.png)
+![font/ucg_font_helvR14_tf.png](font/ucg_font_helvR14_tf.png)![font/ucg_font_helvR14_tr.png](font/ucg_font_helvR14_tr.png)
 
-![font/ucg_font_helvR24.png](font/ucg_font_helvR24.png)![font/ucg_font_helvR24r.png](font/ucg_font_helvR24r.png)![font/ucg_font_helvR24n.png](font/ucg_font_helvR24n.png)
+![font/ucg_font_helvR18_tf.png](font/ucg_font_helvR18_tf.png)![font/ucg_font_helvR18_tr.png](font/ucg_font_helvR18_tr.png)
+
+![font/ucg_font_helvR24_tf.png](font/ucg_font_helvR24_tf.png)![font/ucg_font_helvR24_tr.png](font/ucg_font_helvR24_tr.png)![font/ucg_font_helvR24_tn.png](font/ucg_font_helvR24_tn.png)
+
+### Common Height
+
+![font/ucg_font_helvR08_hf.png](font/ucg_font_helvR08_hf.png)![font/ucg_font_helvR08_hr.png](font/ucg_font_helvR08_hr.png)
+
+![font/ucg_font_helvR10_hf.png](font/ucg_font_helvR10_hf.png)![font/ucg_font_helvR10_hr.png](font/ucg_font_helvR10_hr.png)
+
+![font/ucg_font_helvR12_hf.png](font/ucg_font_helvR12_hf.png)![font/ucg_font_helvR12_hr.png](font/ucg_font_helvR12_hr.png)
+
+![font/ucg_font_helvR14_hf.png](font/ucg_font_helvR14_hf.png)![font/ucg_font_helvR14_hr.png](font/ucg_font_helvR14_hr.png)
+
+![font/ucg_font_helvR18_hf.png](font/ucg_font_helvR18_hf.png)![font/ucg_font_helvR18_hr.png](font/ucg_font_helvR18_hr.png)
+
+![font/ucg_font_helvR24_hf.png](font/ucg_font_helvR24_hf.png)![font/ucg_font_helvR24_hr.png](font/ucg_font_helvR24_hr.png)![font/ucg_font_helvR24_hn.png](font/ucg_font_helvR24_hn.png)
 
 ## ncenB
 
-![font/ucg_font_ncenB08.png](font/ucg_font_ncenB08.png)![font/ucg_font_ncenB08r.png](font/ucg_font_ncenB08r.png)
+### Transparent
 
-![font/ucg_font_ncenB10.png](font/ucg_font_ncenB10.png)![font/ucg_font_ncenB10r.png](font/ucg_font_ncenB10r.png)
+![font/ucg_font_ncenB08_tf.png](font/ucg_font_ncenB08_tf.png)![font/ucg_font_ncenB08_tr.png](font/ucg_font_ncenB08_tr.png)
 
-![font/ucg_font_ncenB12.png](font/ucg_font_ncenB12.png)![font/ucg_font_ncenB12r.png](font/ucg_font_ncenB12r.png)
+![font/ucg_font_ncenB10_tf.png](font/ucg_font_ncenB10_tf.png)![font/ucg_font_ncenB10_tr.png](font/ucg_font_ncenB10_tr.png)
 
-![font/ucg_font_ncenB14.png](font/ucg_font_ncenB14.png)![font/ucg_font_ncenB14r.png](font/ucg_font_ncenB14r.png)
+![font/ucg_font_ncenB12_tf.png](font/ucg_font_ncenB12_tf.png)![font/ucg_font_ncenB12_tr.png](font/ucg_font_ncenB12_tr.png)
 
-![font/ucg_font_ncenB18.png](font/ucg_font_ncenB18.png)![font/ucg_font_ncenB18r.png](font/ucg_font_ncenB18r.png)
+![font/ucg_font_ncenB14_tf.png](font/ucg_font_ncenB14_tf.png)![font/ucg_font_ncenB14_tr.png](font/ucg_font_ncenB14_tr.png)
 
-![font/ucg_font_ncenB24.png](font/ucg_font_ncenB24.png)![font/ucg_font_ncenB24r.png](font/ucg_font_ncenB24r.png)![font/ucg_font_ncenB24n.png](font/ucg_font_ncenB24n.png)
+![font/ucg_font_ncenB18_tf.png](font/ucg_font_ncenB18_tf.png)![font/ucg_font_ncenB18_tr.png](font/ucg_font_ncenB18_tr.png)
+
+![font/ucg_font_ncenB24_tf.png](font/ucg_font_ncenB24_tf.png)![font/ucg_font_ncenB24_tr.png](font/ucg_font_ncenB24_tr.png)![font/ucg_font_ncenB24_tn.png](font/ucg_font_ncenB24_tn.png)
+
+### Common Height
+
+![font/ucg_font_ncenB08_hf.png](font/ucg_font_ncenB08_hf.png)![font/ucg_font_ncenB08_hr.png](font/ucg_font_ncenB08_hr.png)
+
+![font/ucg_font_ncenB10_hf.png](font/ucg_font_ncenB10_hf.png)![font/ucg_font_ncenB10_hr.png](font/ucg_font_ncenB10_hr.png)
+
+![font/ucg_font_ncenB12_hf.png](font/ucg_font_ncenB12_hf.png)![font/ucg_font_ncenB12_hr.png](font/ucg_font_ncenB12_hr.png)
+
+![font/ucg_font_ncenB14_hf.png](font/ucg_font_ncenB14_hf.png)![font/ucg_font_ncenB14_hr.png](font/ucg_font_ncenB14_hr.png)
+
+![font/ucg_font_ncenB18_hf.png](font/ucg_font_ncenB18_hf.png)![font/ucg_font_ncenB18_hr.png](font/ucg_font_ncenB18_hr.png)
+
+![font/ucg_font_ncenB24_hf.png](font/ucg_font_ncenB24_hf.png)![font/ucg_font_ncenB24_hr.png](font/ucg_font_ncenB24_hr.png)![font/ucg_font_ncenB24_hn.png](font/ucg_font_ncenB24_hn.png)
 
 ## ncenR
 
-![font/ucg_font_ncenR08.png](font/ucg_font_ncenR08.png)![font/ucg_font_ncenR08r.png](font/ucg_font_ncenR08r.png)
+### Transparent
 
-![font/ucg_font_ncenR10.png](font/ucg_font_ncenR10.png)![font/ucg_font_ncenR10r.png](font/ucg_font_ncenR10r.png)
+![font/ucg_font_ncenR08_tf.png](font/ucg_font_ncenR08_tf.png)![font/ucg_font_ncenR08_tr.png](font/ucg_font_ncenR08_tr.png)
 
-![font/ucg_font_ncenR12.png](font/ucg_font_ncenR12.png)![font/ucg_font_ncenR12r.png](font/ucg_font_ncenR12r.png)
+![font/ucg_font_ncenR10_tf.png](font/ucg_font_ncenR10_tf.png)![font/ucg_font_ncenR10_tr.png](font/ucg_font_ncenR10_tr.png)
 
-![font/ucg_font_ncenR14.png](font/ucg_font_ncenR14.png)![font/ucg_font_ncenR14r.png](font/ucg_font_ncenR14r.png)
+![font/ucg_font_ncenR12_tf.png](font/ucg_font_ncenR12_tf.png)![font/ucg_font_ncenR12_tr.png](font/ucg_font_ncenR12_tr.png)
 
-![font/ucg_font_ncenR18.png](font/ucg_font_ncenR18.png)![font/ucg_font_ncenR18r.png](font/ucg_font_ncenR18r.png)
+![font/ucg_font_ncenR14_tf.png](font/ucg_font_ncenR14_tf.png)![font/ucg_font_ncenR14_tr.png](font/ucg_font_ncenR14_tr.png)
 
-![font/ucg_font_ncenR24.png](font/ucg_font_ncenR24.png)![font/ucg_font_ncenR24r.png](font/ucg_font_ncenR24r.png)![font/ucg_font_ncenR24n.png](font/ucg_font_ncenR24n.png)
+![font/ucg_font_ncenR18_tf.png](font/ucg_font_ncenR18_tf.png)![font/ucg_font_ncenR18_tr.png](font/ucg_font_ncenR18_tr.png)
+
+![font/ucg_font_ncenR24_tf.png](font/ucg_font_ncenR24_tf.png)![font/ucg_font_ncenR24_tr.png](font/ucg_font_ncenR24_tr.png)![font/ucg_font_ncenR24_tn.png](font/ucg_font_ncenR24_tn.png)
+
+### Common Height
+
+![font/ucg_font_ncenR08_hf.png](font/ucg_font_ncenR08_hf.png)![font/ucg_font_ncenR08_hr.png](font/ucg_font_ncenR08_hr.png)
+
+![font/ucg_font_ncenR10_hf.png](font/ucg_font_ncenR10_hf.png)![font/ucg_font_ncenR10_hr.png](font/ucg_font_ncenR10_hr.png)
+
+![font/ucg_font_ncenR12_hf.png](font/ucg_font_ncenR12_hf.png)![font/ucg_font_ncenR12_hr.png](font/ucg_font_ncenR12_hr.png)
+
+![font/ucg_font_ncenR14_hf.png](font/ucg_font_ncenR14_hf.png)![font/ucg_font_ncenR14_hr.png](font/ucg_font_ncenR14_hr.png)
+
+![font/ucg_font_ncenR18_hf.png](font/ucg_font_ncenR18_hf.png)![font/ucg_font_ncenR18_hr.png](font/ucg_font_ncenR18_hr.png)
+
+![font/ucg_font_ncenR24_hf.png](font/ucg_font_ncenR24_hf.png)![font/ucg_font_ncenR24_hr.png](font/ucg_font_ncenR24_hr.png)![font/ucg_font_ncenR24_hn.png](font/ucg_font_ncenR24_hn.png)
 
 ## timB
 
-![font/ucg_font_timB08.png](font/ucg_font_timB08.png)![font/ucg_font_timB08r.png](font/ucg_font_timB08r.png)
+### Transparent
 
-![font/ucg_font_timB10.png](font/ucg_font_timB10.png)![font/ucg_font_timB10r.png](font/ucg_font_timB10r.png)
+![font/ucg_font_timB08_tf.png](font/ucg_font_timB08_tf.png)![font/ucg_font_timB08_tr.png](font/ucg_font_timB08_tr.png)
 
-![font/ucg_font_timB12.png](font/ucg_font_timB12.png)![font/ucg_font_timB12r.png](font/ucg_font_timB12r.png)
+![font/ucg_font_timB10_tf.png](font/ucg_font_timB10_tf.png)![font/ucg_font_timB10_tr.png](font/ucg_font_timB10_tr.png)
 
-![font/ucg_font_timB14.png](font/ucg_font_timB14.png)![font/ucg_font_timB14r.png](font/ucg_font_timB14r.png)
+![font/ucg_font_timB12_tf.png](font/ucg_font_timB12_tf.png)![font/ucg_font_timB12_tr.png](font/ucg_font_timB12_tr.png)
 
-![font/ucg_font_timB18.png](font/ucg_font_timB18.png)![font/ucg_font_timB18r.png](font/ucg_font_timB18r.png)
+![font/ucg_font_timB14_tf.png](font/ucg_font_timB14_tf.png)![font/ucg_font_timB14_tr.png](font/ucg_font_timB14_tr.png)
 
-![font/ucg_font_timB24.png](font/ucg_font_timB24.png)![font/ucg_font_timB24r.png](font/ucg_font_timB24r.png)![font/ucg_font_timB24n.png](font/ucg_font_timB24n.png)
+![font/ucg_font_timB18_tf.png](font/ucg_font_timB18_tf.png)![font/ucg_font_timB18_tr.png](font/ucg_font_timB18_tr.png)
+
+![font/ucg_font_timB24_tf.png](font/ucg_font_timB24_tf.png)![font/ucg_font_timB24_tr.png](font/ucg_font_timB24_tr.png)![font/ucg_font_timB24_tn.png](font/ucg_font_timB24_tn.png)
+
+### Common Height
+
+![font/ucg_font_timB08_hf.png](font/ucg_font_timB08_hf.png)![font/ucg_font_timB08_hr.png](font/ucg_font_timB08_hr.png)
+
+![font/ucg_font_timB10_hf.png](font/ucg_font_timB10_hf.png)![font/ucg_font_timB10_hr.png](font/ucg_font_timB10_hr.png)
+
+![font/ucg_font_timB12_hf.png](font/ucg_font_timB12_hf.png)![font/ucg_font_timB12_hr.png](font/ucg_font_timB12_hr.png)
+
+![font/ucg_font_timB14_hf.png](font/ucg_font_timB14_hf.png)![font/ucg_font_timB14_hr.png](font/ucg_font_timB14_hr.png)
+
+![font/ucg_font_timB18_hf.png](font/ucg_font_timB18_hf.png)![font/ucg_font_timB18_hr.png](font/ucg_font_timB18_hr.png)
+
+![font/ucg_font_timB24_hf.png](font/ucg_font_timB24_hf.png)![font/ucg_font_timB24_hr.png](font/ucg_font_timB24_hr.png)![font/ucg_font_timB24_hn.png](font/ucg_font_timB24_hn.png)
 
 ## timR
 
-![font/ucg_font_timR08.png](font/ucg_font_timR08.png)![font/ucg_font_timR08r.png](font/ucg_font_timR08r.png)
+### Transparent
 
-![font/ucg_font_timR10.png](font/ucg_font_timR10.png)![font/ucg_font_timR10r.png](font/ucg_font_timR10r.png)
+![font/ucg_font_timR08_tf.png](font/ucg_font_timR08_tf.png)![font/ucg_font_timR08_tr.png](font/ucg_font_timR08_tr.png)
 
-![font/ucg_font_timR12.png](font/ucg_font_timR12.png)![font/ucg_font_timR12r.png](font/ucg_font_timR12r.png)
+![font/ucg_font_timR10_tf.png](font/ucg_font_timR10_tf.png)![font/ucg_font_timR10_tr.png](font/ucg_font_timR10_tr.png)
 
-![font/ucg_font_timR14.png](font/ucg_font_timR14.png)![font/ucg_font_timR14r.png](font/ucg_font_timR14r.png)
+![font/ucg_font_timR12_tf.png](font/ucg_font_timR12_tf.png)![font/ucg_font_timR12_tr.png](font/ucg_font_timR12_tr.png)
 
-![font/ucg_font_timR18.png](font/ucg_font_timR18.png)![font/ucg_font_timR18r.png](font/ucg_font_timR18r.png)
+![font/ucg_font_timR14_tf.png](font/ucg_font_timR14_tf.png)![font/ucg_font_timR14_tr.png](font/ucg_font_timR14_tr.png)
 
-![font/ucg_font_timR24.png](font/ucg_font_timR24.png)![font/ucg_font_timR24r.png](font/ucg_font_timR24r.png)![font/ucg_font_timR24n.png](font/ucg_font_timR24n.png)
+![font/ucg_font_timR18_tf.png](font/ucg_font_timR18_tf.png)![font/ucg_font_timR18_tr.png](font/ucg_font_timR18_tr.png)
+
+![font/ucg_font_timR24_tf.png](font/ucg_font_timR24_tf.png)![font/ucg_font_timR24_tr.png](font/ucg_font_timR24_tr.png)![font/ucg_font_timR24_tn.png](font/ucg_font_timR24_tn.png)
+
+### Common Height
+
+![font/ucg_font_timR08_hf.png](font/ucg_font_timR08_hf.png)![font/ucg_font_timR08_hr.png](font/ucg_font_timR08_hr.png)
+
+![font/ucg_font_timR10_hf.png](font/ucg_font_timR10_hf.png)![font/ucg_font_timR10_hr.png](font/ucg_font_timR10_hr.png)
+
+![font/ucg_font_timR12_hf.png](font/ucg_font_timR12_hf.png)![font/ucg_font_timR12_hr.png](font/ucg_font_timR12_hr.png)
+
+![font/ucg_font_timR14_hf.png](font/ucg_font_timR14_hf.png)![font/ucg_font_timR14_hr.png](font/ucg_font_timR14_hr.png)
+
+![font/ucg_font_timR18_hf.png](font/ucg_font_timR18_hf.png)![font/ucg_font_timR18_hr.png](font/ucg_font_timR18_hr.png)
+
+![font/ucg_font_timR24_hf.png](font/ucg_font_timR24_hf.png)![font/ucg_font_timR24_hr.png](font/ucg_font_timR24_hr.png)![font/ucg_font_timR24_hn.png](font/ucg_font_timR24_hn.png)
 
 ## symb
 
-![font/ucg_font_symb08.png](font/ucg_font_symb08.png)![font/ucg_font_symb08r.png](font/ucg_font_symb08r.png)
+![font/ucg_font_symb08_tf.png](font/ucg_font_symb08_tf.png)![font/ucg_font_symb08_tr.png](font/ucg_font_symb08_tr.png)
 
-![font/ucg_font_symb10.png](font/ucg_font_symb10.png)![font/ucg_font_symb10r.png](font/ucg_font_symb10r.png)
+![font/ucg_font_symb10_tf.png](font/ucg_font_symb10_tf.png)![font/ucg_font_symb10_tr.png](font/ucg_font_symb10_tr.png)
 
-![font/ucg_font_symb12.png](font/ucg_font_symb12.png)![font/ucg_font_symb12r.png](font/ucg_font_symb12r.png)
+![font/ucg_font_symb12_tf.png](font/ucg_font_symb12_tf.png)![font/ucg_font_symb12_tr.png](font/ucg_font_symb12_tr.png)
 
-![font/ucg_font_symb14.png](font/ucg_font_symb14.png)![font/ucg_font_symb14r.png](font/ucg_font_symb14r.png)
+![font/ucg_font_symb14_tf.png](font/ucg_font_symb14_tf.png)![font/ucg_font_symb14_tr.png](font/ucg_font_symb14_tr.png)
 
-![font/ucg_font_symb18.png](font/ucg_font_symb18.png)![font/ucg_font_symb18r.png](font/ucg_font_symb18r.png)
+![font/ucg_font_symb18_tf.png](font/ucg_font_symb18_tf.png)![font/ucg_font_symb18_tr.png](font/ucg_font_symb18_tr.png)
 
-![font/ucg_font_symb24.png](font/ucg_font_symb24.png)![font/ucg_font_symb24r.png](font/ucg_font_symb24r.png)
+![font/ucg_font_symb24_tf.png](font/ucg_font_symb24_tf.png)![font/ucg_font_symb24_tr.png](font/ucg_font_symb24_tr.png)
 
 
 # Notes
