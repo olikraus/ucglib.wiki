@@ -44,7 +44,7 @@ Font Copyright Statement: "Copyright (c) 1984, 1987 Adobe Systems Incorporated. 
 
 ![font/ucg_font_courB14_tf.png](font/ucg_font_courB14_tf.png)![font/ucg_font_courB14_tr.png](font/ucg_font_courB14_tr.png)
 
-![font/ucg_font_courB18_tf.png](font/ucg_font_courB18_tf.png)![font/ucg_font_courB18_tr.png](font/ucg_font_courB18_tr.png)
+![font/ucg_font_courB18_tf.png](font/ucg_font_courB18_tf.png|width=100%)![font/ucg_font_courB18_tr.png|width=100%](font/ucg_font_courB18_tr.png|width=100%)
 
 ![font/ucg_font_courB24_tf.png](font/ucg_font_courB24_tf.png)![font/ucg_font_courB24_tr.png](font/ucg_font_courB24_tr.png)![font/ucg_font_courB24_tn.png](font/ucg_font_courB24_tn.png)
 
