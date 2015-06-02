@@ -6,7 +6,7 @@
 ![font/ucg_font_7x13_mf_short.png](font/ucg_font_7x13_mf_short.png)
 
 [fontgroupadobex11](fontgroupadobex11)
-![font/ucg_font_helvB14_hf_short.png](font/ucg_font_helvb14_mf_short.png)
+![font/ucg_font_helvB14_hf_short.png](font/ucg_font_helvB14_hf_short.png)
 
 [fontgrouporgdot](fontgrouporgdot)
 ![font/ucg_font_tpss_hf_short.png](font/ucg_font_tpss_hf_short.png)
