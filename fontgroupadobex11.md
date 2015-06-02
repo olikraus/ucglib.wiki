@@ -34,17 +34,33 @@ Font Copyright Statement: "Copyright (c) 1984, 1987 Adobe Systems Incorporated. 
 
 ## courB
 
-![font/ucg_font_courB08.png](font/ucg_font_courB08.png)![font/ucg_font_courB08r.png](font/ucg_font_courB08r.png)
+### Transparent
 
-![font/ucg_font_courB10.png](font/ucg_font_courB10.png)![font/ucg_font_courB10r.png](font/ucg_font_courB10r.png)
+![font/ucg_font_courB08_tf.png](font/ucg_font_courB08_tf.png)![font/ucg_font_courB08_tr.png](font/ucg_font_courB08_tr.png)
 
-![font/ucg_font_courB12.png](font/ucg_font_courB12.png)![font/ucg_font_courB12r.png](font/ucg_font_courB12r.png)
+![font/ucg_font_courB10_tf.png](font/ucg_font_courB10_tf.png)![font/ucg_font_courB10_tr.png](font/ucg_font_courB10_tr.png)
 
-![font/ucg_font_courB14.png](font/ucg_font_courB14.png)![font/ucg_font_courB14r.png](font/ucg_font_courB14r.png)
+![font/ucg_font_courB12_tf.png](font/ucg_font_courB12_tf.png)![font/ucg_font_courB12_tr.png](font/ucg_font_courB12_tr.png)
 
-![font/ucg_font_courB18.png](font/ucg_font_courB18.png)![font/ucg_font_courB18r.png](font/ucg_font_courB18r.png)
+![font/ucg_font_courB14_tf.png](font/ucg_font_courB14_tf.png)![font/ucg_font_courB14_tr.png](font/ucg_font_courB14_tr.png)
 
-![font/ucg_font_courB24.png](font/ucg_font_courB24.png)![font/ucg_font_courB24r.png](font/ucg_font_courB24r.png)![font/ucg_font_courB24n.png](font/ucg_font_courB24n.png)
+![font/ucg_font_courB18_tf.png](font/ucg_font_courB18_tf.png)![font/ucg_font_courB18_tr.png](font/ucg_font_courB18_tr.png)
+
+![font/ucg_font_courB24_tf.png](font/ucg_font_courB24_tf.png)![font/ucg_font_courB24_tr.png](font/ucg_font_courB24_tr.png)![font/ucg_font_courB24_tn.png](font/ucg_font_courB24_tn.png)
+
+### Monospace
+
+![font/ucg_font_courB08_mf.png](font/ucg_font_courB08_mf.png)![font/ucg_font_courB08_mr.png](font/ucg_font_courB08_mr.png)
+
+![font/ucg_font_courB10_mf.png](font/ucg_font_courB10_mf.png)![font/ucg_font_courB10_mr.png](font/ucg_font_courB10_mr.png)
+
+![font/ucg_font_courB12_mf.png](font/ucg_font_courB12_mf.png)![font/ucg_font_courB12_mr.png](font/ucg_font_courB12_mr.png)
+
+![font/ucg_font_courB14_mf.png](font/ucg_font_courB14_mf.png)![font/ucg_font_courB14_mr.png](font/ucg_font_courB14_mr.png)
+
+![font/ucg_font_courB18_mf.png](font/ucg_font_courB18_mf.png)![font/ucg_font_courB18_mr.png](font/ucg_font_courB18_mr.png)![font/ucg_font_courB18n.png](font/ucg_font_courB18_mn.png)
+
+![font/ucg_font_courB24_mf.png](font/ucg_font_courB24_mf.png)![font/ucg_font_courB24_mr.png](font/ucg_font_courB24_mr.png)![font/ucg_font_courB24n.png](font/ucg_font_courB24_mn.png)
 
 ## courR
 
@@ -159,3 +175,17 @@ Font Copyright Statement: "Copyright (c) 1984, 1987 Adobe Systems Incorporated. 
 ![font/ucg_font_symb24.png](font/ucg_font_symb24.png)![font/ucg_font_symb24r.png](font/ucg_font_symb24r.png)
 
 
+# Notes
+
+| Build Mode | Font Purpose | Description |
+|---------------------|---------------------|-----------------|
+| 0 | `t` | Transparent font, use together with `UCG_FONT_MODE_TRANSPARENT`. |
+| 1 | `h` | All glyphs have common height, use together with `UCG_FONT_MODE_TRANSPARENT` and `UCG_FONT_MODE_SOLID`. |
+| 2 | `m` | All glyphs have common height and width (monospace), use together with `UCG_FONT_MODE_TRANSPARENT` and `UCG_FONT_MODE_SOLID`. |
+| 3 | `8` | All glyphs have common height and width, use together with `UCG_FONT_MODE_TRANSPARENT` and `UCG_FONT_MODE_SOLID`. Height and width are devisible by 8. |
+
+| Font Char Set | Description |
+|---------------------|-----------------|
+| `f` | The font includes up to 256 glyphs. |
+| `r` | Only glyphs on the range of the ASCII codes 32 to 127 are included in the font. |
+| `n` | Only numbers and extra glyphs for writing date and time strings are included in the font. |
