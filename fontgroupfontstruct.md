@@ -17,8 +17,20 @@ licensed under a Creative Commons Attribution Share Alike license
 
 ## Font Details
 
+### Transparent
+
+![font/ucg_font_baby_tf.png](font/ucg_font_baby_tf.png)
+
+![font/ucg_font_baby_tr.png](font/ucg_font_baby_tr.png)
+
+![font/ucg_font_baby_tn.png](font/ucg_font_baby_tn.png)
+
+### Common Height
+
 ![font/ucg_font_baby_hf.png](font/ucg_font_baby_hf.png)
+
 ![font/ucg_font_baby_hr.png](font/ucg_font_baby_hr.png)
+
 ![font/ucg_font_baby_hn.png](font/ucg_font_baby_hn.png)
 
 # Blipfest 07
