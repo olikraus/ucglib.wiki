@@ -241,8 +241,20 @@ under a Creative Commons Attribution Share Alike license
 
 ## Font Details
 
+### Transparent
+
+![font/ucg_font_trixel_square_tf.png](font/ucg_font_trixel_square_tf.png)
+
+![font/ucg_font_trixel_square_tr.png](font/ucg_font_trixel_square_tr.png)
+
+![font/ucg_font_trixel_square_tn.png](font/ucg_font_trixel_square_tn.png)
+
+### Common Height
+
 ![font/ucg_font_trixel_square_hf.png](font/ucg_font_trixel_square_hf.png)
+
 ![font/ucg_font_trixel_square_hr.png](font/ucg_font_trixel_square_hr.png)
+
 ![font/ucg_font_trixel_square_hn.png](font/ucg_font_trixel_square_hn.png)
 
 # Amstrad CPC extended
@@ -263,6 +275,7 @@ under a Creative Commons Attribution license
 ## Font Details
 
 ![font/ucg_font_amstrad_cpc_8f.png](font/ucg_font_amstrad_cpc_8f.png)
+
 ![font/ucg_font_amstrad_cpc_8r.png](font/ucg_font_amstrad_cpc_8r.png)
 
 
