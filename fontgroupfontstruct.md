@@ -48,8 +48,16 @@ under a Creative Commons Attribution Share Alike license
 
 ## Font Details
 
-![font/ucg_font_blipfest_07_hf.png](font/ucg_font_blipfest_07_hf.png)
+### Transparent
+
+![font/ucg_font_blipfest_07_tr.png](font/ucg_font_blipfest_07_tr.png)
+
+![font/ucg_font_blipfest_07_tn.png](font/ucg_font_blipfest_07_tn.png)
+
+### Common Height
+
 ![font/ucg_font_blipfest_07_hr.png](font/ucg_font_blipfest_07_hr.png)
+
 ![font/ucg_font_blipfest_07_hn.png](font/ucg_font_blipfest_07_hn.png)
 
 # Chikita
@@ -71,8 +79,20 @@ Chiu, which is licensed under a Creative Commons Attribution Share Alike license
 
 ## Font Details
 
+### Transparent
+
+![font/ucg_font_chikita_tf.png](font/ucg_font_chikita_tf.png)
+
+![font/ucg_font_chikita_tr.png](font/ucg_font_chikita_tr.png)
+
+![font/ucg_font_chikita_tn.png](font/ucg_font_chikita_tn.png)
+
+### Common Height
+
 ![font/ucg_font_chikita_hf.png](font/ucg_font_chikita_hf.png)
+
 ![font/ucg_font_chikita_hr.png](font/ucg_font_chikita_hr.png)
+
 ![font/ucg_font_chikita_hn.png](font/ucg_font_chikita_hn.png)
 
 
@@ -95,8 +115,20 @@ Lauke, which is licensed under a Creative Commons Attribution license
 
 ## Font Details
 
+### Transparent
+
+![font/ucg_font_lucasfont_alternate_tf.png](font/ucg_font_lucasfont_alternate_tf.png)
+
+![font/ucg_font_lucasfont_alternate_tr.png](font/ucg_font_lucasfont_alternate_tr.png)
+
+![font/ucg_font_lucasfont_alternate_tn.png](font/ucg_font_lucasfont_alternate_tn.png)
+
+### Common Height
+
 ![font/ucg_font_lucasfont_alternate_hf.png](font/ucg_font_lucasfont_alternate_hf.png)
+
 ![font/ucg_font_lucasfont_alternate_hr.png](font/ucg_font_lucasfont_alternate_hr.png)
+
 ![font/ucg_font_lucasfont_alternate_hn.png](font/ucg_font_lucasfont_alternate_hn.png)
 
 # P01type
@@ -114,10 +146,21 @@ under a Creative Commons Attribution license
 
 ## Font Details
 
-![font/ucg_font_p01type_hf.png](font/ucg_font_p01type_hf.png)
-![font/ucg_font_p01type_hr.png](font/ucg_font_p01type_hr.png)
-![font/ucg_font_p01type_hn.png](font/ucg_font_p01type_hn.png)
+### Transparent
 
+![font/ucg_font_p01type_tf.png](font/ucg_font_p01type_tf.png)
+
+![font/ucg_font_p01type_tr.png](font/ucg_font_p01type_tr.png)
+
+![font/ucg_font_p01type_tn.png](font/ucg_font_p01type_tn.png)
+
+### Common Height
+
+![font/ucg_font_p01type_hf.png](font/ucg_font_p01type_hf.png)
+
+![font/ucg_font_p01type_hr.png](font/ucg_font_p01type_hr.png)
+
+![font/ucg_font_p01type_hn.png](font/ucg_font_p01type_hn.png)
 
 # Pixelle (Micro)
 
@@ -134,8 +177,20 @@ under a Creative Commons Attribution Share Alike license
 
 ## Font Details
 
+### Transparent
+
+![font/ucg_font_pixelle_micro_tf.png](font/ucg_font_pixelle_micro_tf.png)
+
+![font/ucg_font_pixelle_micro_tr.png](font/ucg_font_pixelle_micro_tr.png)
+
+![font/ucg_font_pixelle_micro_tn.png](font/ucg_font_pixelle_micro_tn.png)
+
+### Common Height
+
 ![font/ucg_font_pixelle_micro_hf.png](font/ucg_font_pixelle_micro_hf.png)
+
 ![font/ucg_font_pixelle_micro_hr.png](font/ucg_font_pixelle_micro_hr.png)
+
 ![font/ucg_font_pixelle_micro_hn.png](font/ucg_font_pixelle_micro_hn.png)
 
 
@@ -154,8 +209,20 @@ under a Creative Commons Attribution Share Alike license
 
 ## Font Details
 
+### Transparent
+
+![font/ucg_font_robot_de_niro_tf.png](font/ucg_font_robot_de_niro_tf.png)
+
+![font/ucg_font_robot_de_niro_tr.png](font/ucg_font_robot_de_niro_tr.png)
+
+![font/ucg_font_robot_de_niro_tn.png](font/ucg_font_robot_de_niro_tn.png)
+
+### Common Height
+
 ![font/ucg_font_robot_de_niro_hf.png](font/ucg_font_robot_de_niro_hf.png)
+
 ![font/ucg_font_robot_de_niro_hr.png](font/ucg_font_robot_de_niro_hr.png)
+
 ![font/ucg_font_robot_de_niro_hn.png](font/ucg_font_robot_de_niro_hn.png)
 
 
