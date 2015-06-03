@@ -24,106 +24,243 @@ As a special exception, if you create a document which uses this font, and embed
 # Font Details
 
 ## 16
-![font/ucg_font_logisoso16.png](font/ucg_font_logisoso16.png)
 
-![font/ucg_font_logisoso16r.png](font/ucg_font_logisoso16r.png)
+### Transparent
 
-![font/ucg_font_logisoso16n.png](font/ucg_font_logisoso16n.png)
+![font/ucg_font_logisoso16_tf.png](font/ucg_font_logisoso16_tf.png)
+
+![font/ucg_font_logisoso16_tr.png](font/ucg_font_logisoso16_tr.png)
+
+![font/ucg_font_logisoso16_tn.png](font/ucg_font_logisoso16_tn.png)
+
+
+### Common Height
+
+![font/ucg_font_logisoso16_hf.png](font/ucg_font_logisoso16_hf.png)
+
+![font/ucg_font_logisoso16_hr.png](font/ucg_font_logisoso16_hr.png)
+
+![font/ucg_font_logisoso16_hn.png](font/ucg_font_logisoso16_hn.png)
 
 ## 18
-![font/ucg_font_logisoso18.png](font/ucg_font_logisoso18.png)
 
-![font/ucg_font_logisoso18r.png](font/ucg_font_logisoso18r.png)
+### Transparent
 
-![font/ucg_font_logisoso18n.png](font/ucg_font_logisoso18n.png)
+![font/ucg_font_logisoso18_tf.png](font/ucg_font_logisoso18_tf.png)
+
+![font/ucg_font_logisoso18_tr.png](font/ucg_font_logisoso18_tr.png)
+
+![font/ucg_font_logisoso18_tn.png](font/ucg_font_logisoso18_tn.png)
+
+### Common Height
+
+![font/ucg_font_logisoso18_hf.png](font/ucg_font_logisoso18_hf.png)
+
+![font/ucg_font_logisoso18_hr.png](font/ucg_font_logisoso18_hr.png)
+
+![font/ucg_font_logisoso18_hn.png](font/ucg_font_logisoso18_hn.png)
 
 ## 21
-![font/ucg_font_logisoso20.png](font/ucg_font_logisoso20.png)
 
-![font/ucg_font_logisoso20r.png](font/ucg_font_logisoso20r.png)
+### Transparent
 
-![font/ucg_font_logisoso20n.png](font/ucg_font_logisoso20n.png)
+![font/ucg_font_logisoso20_tf.png](font/ucg_font_logisoso20_tf.png)
+
+![font/ucg_font_logisoso20_tr.png](font/ucg_font_logisoso20_tr.png)
+
+![font/ucg_font_logisoso20_tn.png](font/ucg_font_logisoso20_tn.png)
+
+### Common Height
+
+![font/ucg_font_logisoso20_hf.png](font/ucg_font_logisoso20_hf.png)
+
+![font/ucg_font_logisoso20_hr.png](font/ucg_font_logisoso20_hr.png)
+
+![font/ucg_font_logisoso20_hn.png](font/ucg_font_logisoso20_hn.png)
 
 ## 22
-![font/ucg_font_logisoso22.png](font/ucg_font_logisoso22.png)
 
-![font/ucg_font_logisoso22r.png](font/ucg_font_logisoso22r.png)
+### Transparent
 
-![font/ucg_font_logisoso22n.png](font/ucg_font_logisoso22n.png)
+![font/ucg_font_logisoso22_tf.png](font/ucg_font_logisoso22_tf.png)
+
+![font/ucg_font_logisoso22_tr.png](font/ucg_font_logisoso22_tr.png)
+
+![font/ucg_font_logisoso22_tn.png](font/ucg_font_logisoso22_tn.png)
+
+### Common Height
+
+![font/ucg_font_logisoso22_hf.png](font/ucg_font_logisoso22_hf.png)
+
+![font/ucg_font_logisoso22_hr.png](font/ucg_font_logisoso22_hr.png)
+
+![font/ucg_font_logisoso22_hn.png](font/ucg_font_logisoso22_hn.png)
 
 ## 24
-![font/ucg_font_logisoso24.png](font/ucg_font_logisoso24.png)
 
-![font/ucg_font_logisoso24r.png](font/ucg_font_logisoso24r.png)
+### Transparent
 
-![font/ucg_font_logisoso24n.png](font/ucg_font_logisoso24n.png)
+![font/ucg_font_logisoso24_tf.png](font/ucg_font_logisoso24_tf.png)
+
+![font/ucg_font_logisoso24_tr.png](font/ucg_font_logisoso24_tr.png)
+
+![font/ucg_font_logisoso24_tn.png](font/ucg_font_logisoso24_tn.png)
+
+### Common Height
+
+![font/ucg_font_logisoso24_hf.png](font/ucg_font_logisoso24_hf.png)
+
+![font/ucg_font_logisoso24_hr.png](font/ucg_font_logisoso24_hr.png)
+
+![font/ucg_font_logisoso24_hn.png](font/ucg_font_logisoso24_hn.png)
 
 ## 26
-![font/ucg_font_logisoso26.png](font/ucg_font_logisoso26.png)
 
-![font/ucg_font_logisoso26r.png](font/ucg_font_logisoso26r.png)
+### Transparent
 
-![font/ucg_font_logisoso26n.png](font/ucg_font_logisoso26n.png)
+![font/ucg_font_logisoso26_tf.png](font/ucg_font_logisoso26_tf.png)
+
+![font/ucg_font_logisoso26_tr.png](font/ucg_font_logisoso26_tr.png)
+
+![font/ucg_font_logisoso26_tn.png](font/ucg_font_logisoso26_tn.png)
+
+### Common Height
+
+![font/ucg_font_logisoso26_hf.png](font/ucg_font_logisoso26_hf.png)
+
+![font/ucg_font_logisoso26_hr.png](font/ucg_font_logisoso26_hr.png)
+
+![font/ucg_font_logisoso26_hn.png](font/ucg_font_logisoso26_hn.png)
 
 ## 28
-![font/ucg_font_logisoso28.png](font/ucg_font_logisoso28.png)
 
-![font/ucg_font_logisoso28r.png](font/ucg_font_logisoso28r.png)
+### Transparent
 
-![font/ucg_font_logisoso28n.png](font/ucg_font_logisoso28n.png)
+![font/ucg_font_logisoso28_tf.png](font/ucg_font_logisoso28_tf.png)
+
+![font/ucg_font_logisoso28_tr.png](font/ucg_font_logisoso28_tr.png)
+
+![font/ucg_font_logisoso28_tn.png](font/ucg_font_logisoso28_tn.png)
+
+### Common Height
+
+![font/ucg_font_logisoso28_hf.png](font/ucg_font_logisoso28_hf.png)
+
+![font/ucg_font_logisoso28_hr.png](font/ucg_font_logisoso28_hr.png)
+
+![font/ucg_font_logisoso28_hn.png](font/ucg_font_logisoso28_hn.png)
 
 ## 30
-![font/ucg_font_logisoso30.png](font/ucg_font_logisoso30.png)
 
-![font/ucg_font_logisoso30r.png](font/ucg_font_logisoso30r.png)
+### Transparent
 
-![font/ucg_font_logisoso30n.png](font/ucg_font_logisoso30n.png)
+![font/ucg_font_logisoso30_tf.png](font/ucg_font_logisoso30_tf.png)
+
+![font/ucg_font_logisoso30_tr.png](font/ucg_font_logisoso30_tr.png)
+
+![font/ucg_font_logisoso30_tn.png](font/ucg_font_logisoso30_tn.png)
 
 ## 32
-![font/ucg_font_logisoso32.png](font/ucg_font_logisoso32.png)
 
-![font/ucg_font_logisoso32r.png](font/ucg_font_logisoso32r.png)
+### Transparent
 
-![font/ucg_font_logisoso32n.png](font/ucg_font_logisoso32n.png)
+![font/ucg_font_logisoso32_tf.png](font/ucg_font_logisoso32_tf.png)
+
+![font/ucg_font_logisoso32_tr.png](font/ucg_font_logisoso32_tr.png)
+
+![font/ucg_font_logisoso32_tn.png](font/ucg_font_logisoso32_tn.png)
 
 ## 34
-![font/ucg_font_logisoso34.png](font/ucg_font_logisoso34.png)
 
-![font/ucg_font_logisoso34r.png](font/ucg_font_logisoso34r.png)
+### Transparent
 
-![font/ucg_font_logisoso34n.png](font/ucg_font_logisoso34n.png)
+![font/ucg_font_logisoso34_tf.png](font/ucg_font_logisoso34_tf.png)
+
+![font/ucg_font_logisoso34_tr.png](font/ucg_font_logisoso34_tr.png)
+
+![font/ucg_font_logisoso34_tn.png](font/ucg_font_logisoso34_tn.png)
 
 ## 38
-![font/ucg_font_logisoso38.png](font/ucg_font_logisoso38.png)
 
-![font/ucg_font_logisoso38r.png](font/ucg_font_logisoso38r.png)
+### Transparent
 
-![font/ucg_font_logisoso38n.png](font/ucg_font_logisoso38n.png)
+![font/ucg_font_logisoso38_tf.png](font/ucg_font_logisoso38_tf.png)
+
+![font/ucg_font_logisoso38_tr.png](font/ucg_font_logisoso38_tr.png)
+
+![font/ucg_font_logisoso38_tn.png](font/ucg_font_logisoso38_tn.png)
 
 ## 42
-![font/ucg_font_logisoso42.png](font/ucg_font_logisoso42.png)
 
-![font/ucg_font_logisoso42r.png](font/ucg_font_logisoso42r.png)
+### Transparent
 
-![font/ucg_font_logisoso42n.png](font/ucg_font_logisoso42n.png)
+![font/ucg_font_logisoso42_tf.png](font/ucg_font_logisoso42_tf.png)
+
+![font/ucg_font_logisoso42_tr.png](font/ucg_font_logisoso42_tr.png)
+
+![font/ucg_font_logisoso42_tn.png](font/ucg_font_logisoso42_tn.png)
 
 ## 46
-![font/ucg_font_logisoso46r.png](font/ucg_font_logisoso46r.png)
 
-![font/ucg_font_logisoso46n.png](font/ucg_font_logisoso46n.png)
+### Transparent
+
+![font/ucg_font_logisoso46_tf.png](font/ucg_font_logisoso46_tf.png)
+
+![font/ucg_font_logisoso46_tr.png](font/ucg_font_logisoso46_tr.png)
+
+![font/ucg_font_logisoso46_tn.png](font/ucg_font_logisoso46_tn.png)
 
 ## 50
-![font/ucg_font_logisoso50r.png](font/ucg_font_logisoso50r.png)
 
-![font/ucg_font_logisoso50n.png](font/ucg_font_logisoso50n.png)
+### Transparent
+
+![font/ucg_font_logisoso50_tf.png](font/ucg_font_logisoso50_tf.png)
+
+![font/ucg_font_logisoso50_tr.png](font/ucg_font_logisoso50_tr.png)
+
+![font/ucg_font_logisoso50_tn.png](font/ucg_font_logisoso50_tn.png)
 
 ## 54
-![font/ucg_font_logisoso54n.png](font/ucg_font_logisoso54n.png)
+
+### Transparent
+
+![font/ucg_font_logisoso54_tf.png](font/ucg_font_logisoso54_tf.png)
+
+![font/ucg_font_logisoso54_tr.png](font/ucg_font_logisoso54_tr.png)
+
+![font/ucg_font_logisoso54_tn.png](font/ucg_font_logisoso54_tn.png)
 
 ## 58
-![font/ucg_font_logisoso58n.png](font/ucg_font_logisoso58n.png)
+
+### Transparent
+
+![font/ucg_font_logisoso58_tf.png](font/ucg_font_logisoso58_tf.png)
+
+![font/ucg_font_logisoso58_tr.png](font/ucg_font_logisoso58_tr.png)
+
+![font/ucg_font_logisoso58_tn.png](font/ucg_font_logisoso58_tn.png)
 
 ## 62
-![font/ucg_font_logisoso62n.png](font/ucg_font_logisoso62n.png)
+
+### Transparent
+
+### Common Height
+
+![font/ucg_font_logisoso62_tn.png](font/ucg_font_logisoso62_tn.png)
 
 
+
+# Notes
+
+| Build Mode | Font Purpose | Description |
+|---------------------|---------------------|-----------------|
+| 0 | `t` | Transparent font, use together with `UCG_FONT_MODE_TRANSPARENT`. |
+| 1 | `h` | All glyphs have common height, use together with `UCG_FONT_MODE_TRANSPARENT` and `UCG_FONT_MODE_SOLID`. |
+| 2 | `m` | All glyphs have common height and width (monospace), use together with `UCG_FONT_MODE_TRANSPARENT` and `UCG_FONT_MODE_SOLID`. |
+| 3 | `8` | All glyphs have common height and width, use together with `UCG_FONT_MODE_TRANSPARENT` and `UCG_FONT_MODE_SOLID`. Height and width are devisible by 8. |
+
+| Font Char Set | Description |
+|---------------------|-----------------|
+| `f` | The font includes up to 256 glyphs. |
+| `r` | Only glyphs on the range of the ASCII codes 32 to 127 are included in the font. |
+| `n` | Only numbers and extra glyphs for writing date and time strings are included in the font. |
