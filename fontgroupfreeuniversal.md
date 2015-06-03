@@ -18,104 +18,256 @@ Font Copyright Statement: FreeUniveral (c) Stephen Wilson 2009    Original Font 
 
 ## 11
 
-![font/ucg_font_fur11.png](font/ucg_font_fur11.png)
+### Transparent
 
-![font/ucg_font_fur11r.png](font/ucg_font_fur11r.png)
+![font/ucg_font_fur11_tf.png](font/ucg_font_fur11_tf.png)
 
-![font/ucg_font_fur11n.png](font/ucg_font_fur11n.png)
+![font/ucg_font_fur11_tr.png](font/ucg_font_fur11_tr.png)
 
-![font/ucg_font_fub11.png](font/ucg_font_fub11.png)
+![font/ucg_font_fur11_tn.png](font/ucg_font_fur11_tn.png)
 
-![font/ucg_font_fub11r.png](font/ucg_font_fub11r.png)
+![font/ucg_font_fub11_tf.png](font/ucg_font_fub11_tf.png)
 
-![font/ucg_font_fub11n.png](font/ucg_font_fub11n.png)
+![font/ucg_font_fub11_tr.png](font/ucg_font_fub11_tr.png)
+
+![font/ucg_font_fub11_tn.png](font/ucg_font_fub11_tn.png)
+
+### Common Height
+
+![font/ucg_font_fur11_hf.png](font/ucg_font_fur11_hf.png)
+
+![font/ucg_font_fur11_hr.png](font/ucg_font_fur11_hr.png)
+
+![font/ucg_font_fur11_hn.png](font/ucg_font_fur11_hn.png)
+
+![font/ucg_font_fub11_hf.png](font/ucg_font_fub11_hf.png)
+
+![font/ucg_font_fub11_hr.png](font/ucg_font_fub11_hr.png)
+
+![font/ucg_font_fub11_hn.png](font/ucg_font_fub11_hn.png)
 
 
 ## 14
 
-![font/ucg_font_fur14.png](font/ucg_font_fur14.png)
+### Transparent
 
-![font/ucg_font_fur14r.png](font/ucg_font_fur14r.png)
+![font/ucg_font_fur14_tf.png](font/ucg_font_fur14_tf.png)
 
-![font/ucg_font_fur14n.png](font/ucg_font_fur14n.png)
+![font/ucg_font_fur14_tr.png](font/ucg_font_fur14_tr.png)
 
-![font/ucg_font_fub14.png](font/ucg_font_fub14.png)
+![font/ucg_font_fur14_tn.png](font/ucg_font_fur14_tn.png)
 
-![font/ucg_font_fub14r.png](font/ucg_font_fub14r.png)
+![font/ucg_font_fub14_tf.png](font/ucg_font_fub14_tf.png)
 
-![font/ucg_font_fub14n.png](font/ucg_font_fub14n.png)
+![font/ucg_font_fub14_tr.png](font/ucg_font_fub14_tr.png)
+
+![font/ucg_font_fub14_tn.png](font/ucg_font_fub14_tn.png)
+
+### Common Height
+
+![font/ucg_font_fur14_hf.png](font/ucg_font_fur14_hf.png)
+
+![font/ucg_font_fur14_hr.png](font/ucg_font_fur14_hr.png)
+
+![font/ucg_font_fur14_hn.png](font/ucg_font_fur14_hn.png)
+
+![font/ucg_font_fub14_hf.png](font/ucg_font_fub14_hf.png)
+
+![font/ucg_font_fub14_hr.png](font/ucg_font_fub14_hr.png)
+
+![font/ucg_font_fub14_hn.png](font/ucg_font_fub14_hn.png)
 
 ## 17
 
-![font/ucg_font_fur17.png](font/ucg_font_fur17.png)
+### Transparent
 
-![font/ucg_font_fur17r.png](font/ucg_font_fur17r.png)
+![font/ucg_font_fur17_tf.png](font/ucg_font_fur17_tf.png)
 
-![font/ucg_font_fur17n.png](font/ucg_font_fur17n.png)
+![font/ucg_font_fur17_tr.png](font/ucg_font_fur17_tr.png)
 
-![font/ucg_font_fub17.png](font/ucg_font_fub17.png)
+![font/ucg_font_fur17_tn.png](font/ucg_font_fur17_tn.png)
 
-![font/ucg_font_fub17r.png](font/ucg_font_fub17r.png)
+![font/ucg_font_fub17_tf.png](font/ucg_font_fub17_tf.png)
 
-![font/ucg_font_fub17n.png](font/ucg_font_fub17n.png)
+![font/ucg_font_fub17_tr.png](font/ucg_font_fub17_tr.png)
+
+![font/ucg_font_fub17_tn.png](font/ucg_font_fub17_tn.png)
+
+### Common Height
+
+![font/ucg_font_fur17_hf.png](font/ucg_font_fur17_hf.png)
+
+![font/ucg_font_fur17_hr.png](font/ucg_font_fur17_hr.png)
+
+![font/ucg_font_fur17_hn.png](font/ucg_font_fur17_hn.png)
+
+![font/ucg_font_fub17_hf.png](font/ucg_font_fub17_hf.png)
+
+![font/ucg_font_fub17_hr.png](font/ucg_font_fub17_hr.png)
+
+![font/ucg_font_fub17_hn.png](font/ucg_font_fub17_hn.png)
 
 ## 20
 
-![font/ucg_font_fur20.png](font/ucg_font_fur20.png)
+### Transparent
 
-![font/ucg_font_fur20r.png](font/ucg_font_fur20r.png)
+![font/ucg_font_fur20_tf.png](font/ucg_font_fur20_tf.png)
 
-![font/ucg_font_fur20n.png](font/ucg_font_fur20n.png)
+![font/ucg_font_fur20_tr.png](font/ucg_font_fur20_tr.png)
 
-![font/ucg_font_fub20.png](font/ucg_font_fub20.png)
+![font/ucg_font_fur20_tn.png](font/ucg_font_fur20_tn.png)
 
-![font/ucg_font_fub20r.png](font/ucg_font_fub20r.png)
+![font/ucg_font_fub20_tf.png](font/ucg_font_fub20_tf.png)
 
-![font/ucg_font_fub20n.png](font/ucg_font_fub20n.png)
+![font/ucg_font_fub20_tr.png](font/ucg_font_fub20_tr.png)
+
+![font/ucg_font_fub20_tn.png](font/ucg_font_fub20_tn.png)
+
+### Common Height
+
+![font/ucg_font_fur20_hf.png](font/ucg_font_fur20_hf.png)
+
+![font/ucg_font_fur20_hr.png](font/ucg_font_fur20_hr.png)
+
+![font/ucg_font_fur20_hn.png](font/ucg_font_fur20_hn.png)
+
+![font/ucg_font_fub20_hf.png](font/ucg_font_fub20_hf.png)
+
+![font/ucg_font_fub20_hr.png](font/ucg_font_fub20_hr.png)
+
+![font/ucg_font_fub20_hn.png](font/ucg_font_fub20_hn.png)
 
 ## 25
 
-![font/ucg_font_fur25.png](font/ucg_font_fur25.png)
+### Transparent
 
-![font/ucg_font_fur25r.png](font/ucg_font_fur25r.png)
+![font/ucg_font_fur25_tf.png](font/ucg_font_fur25_tf.png)
 
-![font/ucg_font_fur25n.png](font/ucg_font_fur25n.png)
+![font/ucg_font_fur25_tr.png](font/ucg_font_fur25_tr.png)
 
-![font/ucg_font_fub25.png](font/ucg_font_fub25.png)
+![font/ucg_font_fur25_tn.png](font/ucg_font_fur25_tn.png)
 
-![font/ucg_font_fub25r.png](font/ucg_font_fub25r.png)
+![font/ucg_font_fub25_tf.png](font/ucg_font_fub25_tf.png)
 
-![font/ucg_font_fub25n.png](font/ucg_font_fub25n.png)
+![font/ucg_font_fub25_tr.png](font/ucg_font_fub25_tr.png)
+
+![font/ucg_font_fub25_tn.png](font/ucg_font_fub25_tn.png)
+
+### Common Height
+
+![font/ucg_font_fur25_hf.png](font/ucg_font_fur25_hf.png)
+
+![font/ucg_font_fur25_hr.png](font/ucg_font_fur25_hr.png)
+
+![font/ucg_font_fur25_hn.png](font/ucg_font_fur25_hn.png)
+
+![font/ucg_font_fub25_hf.png](font/ucg_font_fub25_hf.png)
+
+![font/ucg_font_fub25_hr.png](font/ucg_font_fub25_hr.png)
+
+![font/ucg_font_fub25_hn.png](font/ucg_font_fub25_hn.png)
 
 ## 30
 
-![font/ucg_font_fur30.png](font/ucg_font_fur30.png)
+### Transparent
 
-![font/ucg_font_fur30r.png](font/ucg_font_fur30r.png)
+![font/ucg_font_fur30_tf.png](font/ucg_font_fur30_tf.png)
 
-![font/ucg_font_fur30n.png](font/ucg_font_fur30n.png)
+![font/ucg_font_fur30_tr.png](font/ucg_font_fur30_tr.png)
 
-![font/ucg_font_fub30.png](font/ucg_font_fub30.png)
+![font/ucg_font_fur30_tn.png](font/ucg_font_fur30_tn.png)
 
-![font/ucg_font_fub30r.png](font/ucg_font_fub30r.png)
+![font/ucg_font_fub30_tf.png](font/ucg_font_fub30_tf.png)
 
-![font/ucg_font_fub30n.png](font/ucg_font_fub30n.png)
+![font/ucg_font_fub30_tr.png](font/ucg_font_fub30_tr.png)
+
+![font/ucg_font_fub30_tn.png](font/ucg_font_fub30_tn.png)
+
+### Common Height
+
+![font/ucg_font_fur30_hf.png](font/ucg_font_fur30_hf.png)
+
+![font/ucg_font_fur30_hr.png](font/ucg_font_fur30_hr.png)
+
+![font/ucg_font_fur30_hn.png](font/ucg_font_fur30_hn.png)
+
+![font/ucg_font_fub30_hf.png](font/ucg_font_fub30_hf.png)
+
+![font/ucg_font_fub30_hr.png](font/ucg_font_fub30_hr.png)
+
+![font/ucg_font_fub30_hn.png](font/ucg_font_fub30_hn.png)
 
 ## 35
 
-![font/ucg_font_fur35n.png](font/ucg_font_fur35n.png)
+### Transparent
 
-![font/ucg_font_fub35n.png](font/ucg_font_fub35n.png)
+![font/ucg_font_fur35_tf.png](font/ucg_font_fur35_tf.png)
+
+![font/ucg_font_fur35_tr.png](font/ucg_font_fur35_tr.png)
+
+![font/ucg_font_fur35_tn.png](font/ucg_font_fur35_tn.png)
+
+![font/ucg_font_fub35_tf.png](font/ucg_font_fub35_tf.png)
+
+![font/ucg_font_fub35_tr.png](font/ucg_font_fub35_tr.png)
+
+![font/ucg_font_fub35_tn.png](font/ucg_font_fub35_tn.png)
+
+### Common Height
+
+![font/ucg_font_fur35_hf.png](font/ucg_font_fur35_hf.png)
+
+![font/ucg_font_fur35_hr.png](font/ucg_font_fur35_hr.png)
+
+![font/ucg_font_fur35_hn.png](font/ucg_font_fur35_hn.png)
+
+![font/ucg_font_fub35_hf.png](font/ucg_font_fub35_hf.png)
+
+![font/ucg_font_fub35_hr.png](font/ucg_font_fub35_hr.png)
+
+![font/ucg_font_fub35_hn.png](font/ucg_font_fub35_hn.png)
 
 ## 42
 
-![font/ucg_font_fur42n.png](font/ucg_font_fur42n.png)
+### Transparent
 
-![font/ucg_font_fub42n.png](font/ucg_font_fub42n.png)
+![font/ucg_font_fur42_tf.png](font/ucg_font_fur42_tf.png)
+
+![font/ucg_font_fur42_tr.png](font/ucg_font_fur42_tr.png)
+
+![font/ucg_font_fur42_tn.png](font/ucg_font_fur42_tn.png)
+
+![font/ucg_font_fub42_tf.png](font/ucg_font_fub42_tf.png)
+
+![font/ucg_font_fub42_tr.png](font/ucg_font_fub42_tr.png)
+
+![font/ucg_font_fub42_tn.png](font/ucg_font_fub42_tn.png)
+
+### Common Height
+
+![font/ucg_font_fur42_hf.png](font/ucg_font_fur42_hf.png)
+
+![font/ucg_font_fur42_hr.png](font/ucg_font_fur42_hr.png)
+
+![font/ucg_font_fur42_hn.png](font/ucg_font_fur42_hn.png)
+
+![font/ucg_font_fub42_hf.png](font/ucg_font_fub42_hf.png)
+
+![font/ucg_font_fub42_hr.png](font/ucg_font_fub42_hr.png)
+
+![font/ucg_font_fub42_hn.png](font/ucg_font_fub42_hn.png)
 
 ## 49
 
-![font/ucg_font_fur49n.png](font/ucg_font_fur49n.png)
+### Transparent
 
-![font/ucg_font_fub49n.png](font/ucg_font_fub49n.png)
+![font/ucg_font_fur49_tn.png](font/ucg_font_fur49_tn.png)
+
+![font/ucg_font_fub49_tn.png](font/ucg_font_fub49_tn.png)
+
+### Common Height
+
+![font/ucg_font_fur49_hn.png](font/ucg_font_fur49_hn.png)
+
+![font/ucg_font_fub49_hn.png](font/ucg_font_fub49_hn.png)
 
