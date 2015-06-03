@@ -17,9 +17,9 @@ licensed under a Creative Commons Attribution Share Alike license
 
 ## Font Details
 
-![font/ucg_font_baby.png](font/ucg_font_baby.png)
-![font/ucg_font_babyr.png](font/ucg_font_babyr.png)
-![font/ucg_font_babyn.png](font/ucg_font_babyn.png)
+![font/ucg_font_baby_hf.png](font/ucg_font_baby_hf.png)
+![font/ucg_font_baby_hr.png](font/ucg_font_baby_hr.png)
+![font/ucg_font_baby_hn.png](font/ucg_font_baby_hn.png)
 
 # Blipfest 07
 
@@ -36,9 +36,9 @@ under a Creative Commons Attribution Share Alike license
 
 ## Font Details
 
-![font/ucg_font_blipfest_07.png](font/ucg_font_blipfest_07.png)
-![font/ucg_font_blipfest_07r.png](font/ucg_font_blipfest_07r.png)
-![font/ucg_font_blipfest_07n.png](font/ucg_font_blipfest_07n.png)
+![font/ucg_font_blipfest_07_hf.png](font/ucg_font_blipfest_07_hf.png)
+![font/ucg_font_blipfest_07_hr.png](font/ucg_font_blipfest_07_hr.png)
+![font/ucg_font_blipfest_07_hn.png](font/ucg_font_blipfest_07_hn.png)
 
 # Chikita
 
@@ -59,9 +59,9 @@ Chiu, which is licensed under a Creative Commons Attribution Share Alike license
 
 ## Font Details
 
-![font/ucg_font_chikita.png](font/ucg_font_chikita.png)
-![font/ucg_font_chikitar.png](font/ucg_font_chikitar.png)
-![font/ucg_font_chikitan.png](font/ucg_font_chikitan.png)
+![font/ucg_font_chikita_hf.png](font/ucg_font_chikita_hf.png)
+![font/ucg_font_chikita_hr.png](font/ucg_font_chikita_hr.png)
+![font/ucg_font_chikita_hn.png](font/ucg_font_chikita_hn.png)
 
 
 # Lucasfont Alternate
@@ -83,9 +83,9 @@ Lauke, which is licensed under a Creative Commons Attribution license
 
 ## Font Details
 
-![font/ucg_font_lucasfont_alternate.png](font/ucg_font_lucasfont_alternate.png)
-![font/ucg_font_lucasfont_alternater.png](font/ucg_font_lucasfont_alternater.png)
-![font/ucg_font_lucasfont_alternaten.png](font/ucg_font_lucasfont_alternaten.png)
+![font/ucg_font_lucasfont_alternate_hf.png](font/ucg_font_lucasfont_alternate_hf.png)
+![font/ucg_font_lucasfont_alternate_hr.png](font/ucg_font_lucasfont_alternate_hr.png)
+![font/ucg_font_lucasfont_alternate_hn.png](font/ucg_font_lucasfont_alternate_hn.png)
 
 # P01type
 
@@ -102,9 +102,9 @@ under a Creative Commons Attribution license
 
 ## Font Details
 
-![font/ucg_font_p01type.png](font/ucg_font_p01type.png)
-![font/ucg_font_p01typer.png](font/ucg_font_p01typer.png)
-![font/ucg_font_p01typen.png](font/ucg_font_p01typen.png)
+![font/ucg_font_p01type_hf.png](font/ucg_font_p01type_hf.png)
+![font/ucg_font_p01type_hr.png](font/ucg_font_p01type_hr.png)
+![font/ucg_font_p01type_hn.png](font/ucg_font_p01type_hn.png)
 
 
 # Pixelle (Micro)
@@ -122,9 +122,9 @@ under a Creative Commons Attribution Share Alike license
 
 ## Font Details
 
-![font/ucg_font_pixelle_micro.png](font/ucg_font_pixelle_micro.png)
-![font/ucg_font_pixelle_micror.png](font/ucg_font_pixelle_micror.png)
-![font/ucg_font_pixelle_micron.png](font/ucg_font_pixelle_micron.png)
+![font/ucg_font_pixelle_micro_hf.png](font/ucg_font_pixelle_micro_hf.png)
+![font/ucg_font_pixelle_micro_hr.png](font/ucg_font_pixelle_micro_hr.png)
+![font/ucg_font_pixelle_micro_hn.png](font/ucg_font_pixelle_micro_hn.png)
 
 
 # Robot de Niro
@@ -142,9 +142,9 @@ under a Creative Commons Attribution Share Alike license
 
 ## Font Details
 
-![font/ucg_font_robot_de_niro.png](font/ucg_font_robot_de_niro.png)
-![font/ucg_font_robot_de_niror.png](font/ucg_font_robot_de_niror.png)
-![font/ucg_font_robot_de_niron.png](font/ucg_font_robot_de_niron.png)
+![font/ucg_font_robot_de_niro_hf.png](font/ucg_font_robot_de_niro_hf.png)
+![font/ucg_font_robot_de_niro_hr.png](font/ucg_font_robot_de_niro_hr.png)
+![font/ucg_font_robot_de_niro_hn.png](font/ucg_font_robot_de_niro_hn.png)
 
 
 # Trixel Square
@@ -162,9 +162,9 @@ under a Creative Commons Attribution Share Alike license
 
 ## Font Details
 
-![font/ucg_font_trixel_square.png](font/ucg_font_trixel_square.png)
-![font/ucg_font_trixel_squarer.png](font/ucg_font_trixel_squarer.png)
-![font/ucg_font_trixel_squaren.png](font/ucg_font_trixel_squaren.png)
+![font/ucg_font_trixel_square_hf.png](font/ucg_font_trixel_square_hf.png)
+![font/ucg_font_trixel_square_hr.png](font/ucg_font_trixel_square_hr.png)
+![font/ucg_font_trixel_square_hn.png](font/ucg_font_trixel_square_hn.png)
 
 # Amstrad CPC extended
 
@@ -187,3 +187,17 @@ under a Creative Commons Attribution license
 ![font/ucg_font_amstrad_cpc_8r.png](font/ucg_font_amstrad_cpc_8r.png)
 
 
+# Notes
+
+| Build Mode | Font Purpose | Description |
+|---------------------|---------------------|-----------------|
+| 0 | `t` | Transparent font, use together with `UCG_FONT_MODE_TRANSPARENT`. |
+| 1 | `h` | All glyphs have common height, use together with `UCG_FONT_MODE_TRANSPARENT` and `UCG_FONT_MODE_SOLID`. |
+| 2 | `m` | All glyphs have common height and width (monospace), use together with `UCG_FONT_MODE_TRANSPARENT` and `UCG_FONT_MODE_SOLID`. |
+| 3 | `8` | All glyphs have common height and width, use together with `UCG_FONT_MODE_TRANSPARENT` and `UCG_FONT_MODE_SOLID`. Height and width are devisible by 8. |
+
+| Font Char Set | Description |
+|---------------------|-----------------|
+| `f` | The font includes up to 256 glyphs. |
+| `r` | Only glyphs on the range of the ASCII codes 32 to 127 are included in the font. |
+| `n` | Only numbers and extra glyphs for writing date and time strings are included in the font. |
