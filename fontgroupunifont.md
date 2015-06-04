@@ -22,9 +22,13 @@ GNU Font Embedding Exception: http://www.gnu.org/licenses/gpl-faq.html#FontExcep
 
 # Font Details
 
-![font/ucg_font_unifont.png](font/ucg_font_unifont.png)
+![font/ucg_font_unifont_tf.png](font/ucg_font_unifont_tf.png)
 
-![font/ucg_font_unifontr.png](font/ucg_font_unifontr.png)
+![font/ucg_font_unifont_tr.png](font/ucg_font_unifont_tr.png)
+
+![font/ucg_font_unifont_mf.png](font/ucg_font_unifont_mf.png)
+
+![font/ucg_font_unifont_mr.png](font/ucg_font_unifont_mr.png)
 
 ![font/ucg_font_unifont_2_3.png](font/ucg_font_unifont_2_3.png)
 
