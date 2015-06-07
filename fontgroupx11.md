@@ -92,17 +92,21 @@ Copyright string from the font file: "Public domain font.  Share and enjoy." or 
 
 ## 6x13
 
-![font/ucg_font_6x13.png](font/ucg_font_6x13.png) 
+![font/ucg_font_6x13_tf.png](font/ucg_font_6x13_tf.png) 
 
-![font/ucg_font_6x13r.png](font/ucg_font_6x13r.png)
+![font/ucg_font_6x13_tr.png](font/ucg_font_6x13_tr.png)
 
-![font/ucg_font_6x13B.png](font/ucg_font_6x13B.png) 
+![font/ucg_font_6x13_mf.png](font/ucg_font_6x13_mf.png) 
 
-![font/ucg_font_6x13Br.png](font/ucg_font_6x13Br.png)
+![font/ucg_font_6x13_mr.png](font/ucg_font_6x13_mr.png)
 
-![font/ucg_font_6x13O.png](font/ucg_font_6x13O.png) 
+![font/ucg_font_6x13B_tf.png](font/ucg_font_6x13B_tf.png) 
 
-![font/ucg_font_6x13Or.png](font/ucg_font_6x13Or.png)
+![font/ucg_font_6x13B_tr.png](font/ucg_font_6x13B_tr.png)
+
+![font/ucg_font_6x13O_tf.png](font/ucg_font_6x13O_tf.png) 
+
+![font/ucg_font_6x13O_tr.png](font/ucg_font_6x13O_tr.png)
 
 ![font/ucg_font_6x13_67_75.png](font/ucg_font_6x13_67_75.png)  
 
