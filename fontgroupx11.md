@@ -124,15 +124,13 @@ Copyright string from the font file: "Public domain font.  Share and enjoy." or 
 
 ![font/ucg_font_7x13B_tf.png](font/ucg_font_7x13B_tf.png) 
 
-![font/ucg_font_7x13Br.png](font/ucg_font_7x13Br.png)
+![font/ucg_font_7x13B_tr.png](font/ucg_font_7x13B_tr.png)
 
-![font/ucg_font_7x13O.png](font/ucg_font_7x13O.png) 
+![font/ucg_font_7x13O_tf.png](font/ucg_font_7x13O_tf.png) 
 
-![font/ucg_font_7x13Or.png](font/ucg_font_7x13Or.png)
+![font/ucg_font_7x13O_tr.png](font/ucg_font_7x13O_tr.png)
 
 ![font/ucg_font_7x13_67_75.png](font/ucg_font_7x13_67_75.png)
-
-![font/ucg_font_7x13_75r.png](font/ucg_font_7x13_75r.png)
 
 ## 7x14
 
