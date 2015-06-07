@@ -112,15 +112,17 @@ Copyright string from the font file: "Public domain font.  Share and enjoy." or 
 
 ![font/ucg_font_6x13_78_79.png](font/ucg_font_6x13_78_79.png)
 
-![font/ucg_font_6x13_75r.png](font/ucg_font_6x13_75r.png)
-
 ## 7x13
 
-![font/ucg_font_7x13.png](font/ucg_font_7x13.png) 
+![font/ucg_font_7x13_tf.png](font/ucg_font_7x13_tf.png) 
 
-![font/ucg_font_7x13r.png](font/ucg_font_7x13r.png)
+![font/ucg_font_7x13_tr.png](font/ucg_font_7x13_tr.png)
 
-![font/ucg_font_7x13B.png](font/ucg_font_7x13B.png) 
+![font/ucg_font_7x13_mf.png](font/ucg_font_7x13_mf.png) 
+
+![font/ucg_font_7x13_mr.png](font/ucg_font_7x13_mr.png)
+
+![font/ucg_font_7x13B_tf.png](font/ucg_font_7x13B_tf.png) 
 
 ![font/ucg_font_7x13Br.png](font/ucg_font_7x13Br.png)
 
@@ -134,13 +136,21 @@ Copyright string from the font file: "Public domain font.  Share and enjoy." or 
 
 ## 7x14
 
-![font/ucg_font_7x14.png](font/ucg_font_7x14.png) 
+![font/ucg_font_7x14_tf.png](font/ucg_font_7x14_tf.png) 
 
-![font/ucg_font_7x14r.png](font/ucg_font_7x14r.png)
+![font/ucg_font_7x14_tr.png](font/ucg_font_7x14_tr.png)
 
-![font/ucg_font_7x14B.png](font/ucg_font_7x14B.png) 
+![font/ucg_font_7x14B_tf.png](font/ucg_font_7x14B_tf.png) 
 
-![font/ucg_font_7x14Br.png](font/ucg_font_7x14Br.png)
+![font/ucg_font_7x14B_tr.png](font/ucg_font_7x14B_tr.png)
+
+![font/ucg_font_7x14_mf.png](font/ucg_font_7x14_mf.png) 
+
+![font/ucg_font_7x14_mr.png](font/ucg_font_7x14_mr.png)
+
+![font/ucg_font_7x14B_mf.png](font/ucg_font_7x14B_mf.png) 
+
+![font/ucg_font_7x14B_mr.png](font/ucg_font_7x14B_mr.png)
 
 ## 8x13
 
