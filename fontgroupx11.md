@@ -15,91 +15,186 @@ Copyright string from the font file: "Public domain font.  Share and enjoy." or 
 # Font Details
 
 ## cursor
+
 ![font/ucg_font_cursor.png](font/ucg_font_cursor.png)
+
 ![font/ucg_font_cursorr.png](font/ucg_font_cursorr.png)
 
 ## micro
-![font/ucg_font_micro.png](font/ucg_font_micro.png)
+
+![font/ucg_font_micro.png](font/ucg_font_micro_tf.png)
+
+![font/ucg_font_micro.png](font/ucg_font_micro_mf.png)
 
 ## 4x6
-![font/ucg_font_4x6.png](font/ucg_font_4x6.png) ![font/ucg_font_4x6r.png](font/ucg_font_4x6r.png)
+
+![font/ucg_font_4x6.png](font/ucg_font_4x6_tf.png)
+
+![font/ucg_font_4x6_tr.png](font/ucg_font_4x6_tr.png)
+
+![font/ucg_font_4x6.png](font/ucg_font_4x6_mf.png)
+
+![font/ucg_font_4x6_tr.png](font/ucg_font_4x6_mr.png)
 
 ## 5x7
-![font/ucg_font_5x7.png](font/ucg_font_5x7.png) ![font/ucg_font_5x7r.png](font/ucg_font_5x7r.png)
+
+![font/ucg_font_5x7_tf.png](font/ucg_font_5x7_tf.png) 
+
+![font/ucg_font_5x7_tr.png](font/ucg_font_5x7_tr.png)
+
+![font/ucg_font_5x7_tf.png](font/ucg_font_5x7_mf.png) 
+
+![font/ucg_font_5x7_tr.png](font/ucg_font_5x7_mr.png)
+
+![font/ucg_font_5x7_tf.png](font/ucg_font_5x7_8f.png) 
+
+![font/ucg_font_5x7_tr.png](font/ucg_font_5x7_8r.png)
 
 ## 5x8
-![font/ucg_font_5x8.png](font/ucg_font_5x8.png) ![font/ucg_font_5x8r.png](font/ucg_font_5x8r.png)
+
+![font/ucg_font_5x8_tf.png](font/ucg_font_5x8_tf.png) 
+
+![font/ucg_font_5x8_tr.png](font/ucg_font_5x8_tr.png)
 
 ## 6x10
-![font/ucg_font_6x10.png](font/ucg_font_6x10.png) ![font/ucg_font_6x10r.png](font/ucg_font_6x10r.png)
+
+![font/ucg_font_6x10_tf.png](font/ucg_font_6x10_tf.png) 
+
+![font/ucg_font_6x10_tr.png](font/ucg_font_6x10_tr.png)
 
 ## 6x12
-![font/ucg_font_6x12.png](font/ucg_font_6x12.png) ![font/ucg_font_6x12r.png](font/ucg_font_6x12r.png)
 
-![font/ucg_font_6x12_67_75.png](font/ucg_font_6x12_67_75.png)  ![font/ucg_font_6x12_78_79.png](font/ucg_font_6x12_78_79.png)
+![font/ucg_font_6x12_tf.png](font/ucg_font_6x12_tf.png) 
+
+![font/ucg_font_6x12_tr.png](font/ucg_font_6x12_tr.png)
+
+![font/ucg_font_6x12_67_75.png](font/ucg_font_6x12_67_75.png)  
+
+![font/ucg_font_6x12_78_79.png](font/ucg_font_6x12_78_79.png)
 
 ![font/ucg_font_6x12_75r.png](font/ucg_font_6x12_75r.png)
 
 ## 6x13
-![font/ucg_font_6x13.png](font/ucg_font_6x13.png) ![font/ucg_font_6x13r.png](font/ucg_font_6x13r.png)
 
-![font/ucg_font_6x13B.png](font/ucg_font_6x13B.png) ![font/ucg_font_6x13Br.png](font/ucg_font_6x13Br.png)
+![font/ucg_font_6x13.png](font/ucg_font_6x13.png) 
 
-![font/ucg_font_6x13O.png](font/ucg_font_6x13O.png) ![font/ucg_font_6x13Or.png](font/ucg_font_6x13Or.png)
+![font/ucg_font_6x13r.png](font/ucg_font_6x13r.png)
 
-![font/ucg_font_6x13_67_75.png](font/ucg_font_6x13_67_75.png)  ![font/ucg_font_6x13_78_79.png](font/ucg_font_6x13_78_79.png)
+![font/ucg_font_6x13B.png](font/ucg_font_6x13B.png) 
+
+![font/ucg_font_6x13Br.png](font/ucg_font_6x13Br.png)
+
+![font/ucg_font_6x13O.png](font/ucg_font_6x13O.png) 
+
+![font/ucg_font_6x13Or.png](font/ucg_font_6x13Or.png)
+
+![font/ucg_font_6x13_67_75.png](font/ucg_font_6x13_67_75.png)  
+
+![font/ucg_font_6x13_78_79.png](font/ucg_font_6x13_78_79.png)
 
 ![font/ucg_font_6x13_75r.png](font/ucg_font_6x13_75r.png)
 
 ## 7x13
-![font/ucg_font_7x13.png](font/ucg_font_7x13.png) ![font/ucg_font_7x13r.png](font/ucg_font_7x13r.png)
 
-![font/ucg_font_7x13B.png](font/ucg_font_7x13B.png) ![font/ucg_font_7x13Br.png](font/ucg_font_7x13Br.png)
+![font/ucg_font_7x13.png](font/ucg_font_7x13.png) 
 
-![font/ucg_font_7x13O.png](font/ucg_font_7x13O.png) ![font/ucg_font_7x13Or.png](font/ucg_font_7x13Or.png)
+![font/ucg_font_7x13r.png](font/ucg_font_7x13r.png)
+
+![font/ucg_font_7x13B.png](font/ucg_font_7x13B.png) 
+
+![font/ucg_font_7x13Br.png](font/ucg_font_7x13Br.png)
+
+![font/ucg_font_7x13O.png](font/ucg_font_7x13O.png) 
+
+![font/ucg_font_7x13Or.png](font/ucg_font_7x13Or.png)
 
 ![font/ucg_font_7x13_67_75.png](font/ucg_font_7x13_67_75.png)
 
 ![font/ucg_font_7x13_75r.png](font/ucg_font_7x13_75r.png)
 
 ## 7x14
-![font/ucg_font_7x14.png](font/ucg_font_7x14.png) ![font/ucg_font_7x14r.png](font/ucg_font_7x14r.png)
 
-![font/ucg_font_7x14B.png](font/ucg_font_7x14B.png) ![font/ucg_font_7x14Br.png](font/ucg_font_7x14Br.png)
+![font/ucg_font_7x14.png](font/ucg_font_7x14.png) 
+
+![font/ucg_font_7x14r.png](font/ucg_font_7x14r.png)
+
+![font/ucg_font_7x14B.png](font/ucg_font_7x14B.png) 
+
+![font/ucg_font_7x14Br.png](font/ucg_font_7x14Br.png)
 
 ## 8x13
-![font/ucg_font_8x13.png](font/ucg_font_8x13.png) ![font/ucg_font_8x13r.png](font/ucg_font_8x13r.png)
 
-![font/ucg_font_8x13B.png](font/ucg_font_8x13B.png) ![font/ucg_font_8x13Br.png](font/ucg_font_8x13Br.png)
+![font/ucg_font_8x13.png](font/ucg_font_8x13.png) 
 
-![font/ucg_font_8x13O.png](font/ucg_font_8x13O.png) ![font/ucg_font_8x13Or.png](font/ucg_font_8x13Or.png)
+![font/ucg_font_8x13r.png](font/ucg_font_8x13r.png)
+
+![font/ucg_font_8x13B.png](font/ucg_font_8x13B.png) 
+
+![font/ucg_font_8x13Br.png](font/ucg_font_8x13Br.png)
+
+![font/ucg_font_8x13O.png](font/ucg_font_8x13O.png) 
+
+![font/ucg_font_8x13Or.png](font/ucg_font_8x13Or.png)
 
 ![font/ucg_font_8x13_67_75.png](font/ucg_font_8x13_67_75.png)
 
 ![font/ucg_font_8x13_75r.png](font/ucg_font_8x13_75r.png)
 
 ## 9x15
-![font/ucg_font_9x15.png](font/ucg_font_9x15.png) ![font/ucg_font_9x15r.png](font/ucg_font_9x15r.png)
 
-![font/ucg_font_9x15B.png](font/ucg_font_9x15B.png) ![font/ucg_font_9x15Br.png](font/ucg_font_9x15Br.png)
+![font/ucg_font_9x15.png](font/ucg_font_9x15.png) 
 
-![font/ucg_font_9x15_67_75.png](font/ucg_font_9x15_67_75.png) ![font/ucg_font_9x15_78_79.png](font/ucg_font_9x15_78_79.png)
+![font/ucg_font_9x15r.png](font/ucg_font_9x15r.png)
+
+![font/ucg_font_9x15B.png](font/ucg_font_9x15B.png) 
+
+![font/ucg_font_9x15Br.png](font/ucg_font_9x15Br.png)
+
+![font/ucg_font_9x15_67_75.png](font/ucg_font_9x15_67_75.png) 
+
+![font/ucg_font_9x15_78_79.png](font/ucg_font_9x15_78_79.png)
 
 ![font/ucg_font_9x15_75r.png](font/ucg_font_9x15_75r.png)
 
 ## 9x18
-![font/ucg_font_9x18.png](font/ucg_font_9x18.png) ![font/ucg_font_9x18r.png](font/ucg_font_9x18r.png)
 
-![font/ucg_font_9x18B.png](font/ucg_font_9x18B.png) ![font/ucg_font_9x18Br.png](font/ucg_font_9x18Br.png)
+![font/ucg_font_9x18.png](font/ucg_font_9x18.png) 
 
-![font/ucg_font_9x18_67_75.png](font/ucg_font_9x18_67_75.png) ![font/ucg_font_9x18_78_79.png](font/ucg_font_9x18_78_79.png)
+![font/ucg_font_9x18r.png](font/ucg_font_9x18r.png)
+
+![font/ucg_font_9x18B.png](font/ucg_font_9x18B.png) 
+
+![font/ucg_font_9x18Br.png](font/ucg_font_9x18Br.png)
+
+![font/ucg_font_9x18_67_75.png](font/ucg_font_9x18_67_75.png) 
+
+![font/ucg_font_9x18_78_79.png](font/ucg_font_9x18_78_79.png)
 
 ![font/ucg_font_9x18_75r.png](font/ucg_font_9x18_75r.png)
 
 ## 10x20
-![font/ucg_font_10x20.png](font/ucg_font_10x20.png) ![font/ucg_font_10x20r.png](font/ucg_font_10x20r.png)
 
-![font/ucg_font_10x20_67_75.png](font/ucg_font_10x20_67_75.png) ![font/ucg_font_10x20_78_79.png](font/ucg_font_10x20_78_79.png)
+![font/ucg_font_10x20.png](font/ucg_font_10x20.png) 
+
+![font/ucg_font_10x20r.png](font/ucg_font_10x20r.png)
+
+![font/ucg_font_10x20_67_75.png](font/ucg_font_10x20_67_75.png) 
+
+![font/ucg_font_10x20_78_79.png](font/ucg_font_10x20_78_79.png)
 
 ![font/ucg_font_10x20_75r.png](font/ucg_font_10x20_75r.png)
 
+# Notes
+
+| Build Mode | Font Purpose | Description |
+|---------------------|---------------------|-----------------|
+| 0 | `t` | Transparent font, use together with `UCG_FONT_MODE_TRANSPARENT`. |
+| 1 | `h` | All glyphs have common height, use together with `UCG_FONT_MODE_TRANSPARENT` and `UCG_FONT_MODE_SOLID`. |
+| 2 | `m` | All glyphs have common height and width (monospace), use together with `UCG_FONT_MODE_TRANSPARENT` and `UCG_FONT_MODE_SOLID`. |
+| 3 | `8` | All glyphs have common height and width, use together with `UCG_FONT_MODE_TRANSPARENT` and `UCG_FONT_MODE_SOLID`. Height and width are devisible by 8. |
+
+| Font Char Set | Description |
+|---------------------|-----------------|
+| `f` | The font includes up to 256 glyphs. |
+| `r` | Only glyphs on the range of the ASCII codes 32 to 127 are included in the font. |
+| `n` | Only numbers and extra glyphs for writing date and time strings are included in the font. |
