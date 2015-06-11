@@ -176,10 +176,8 @@ Copyright string from the font file: "Public domain font.  Share and enjoy." or 
 
 ![font/ucg_font_8x13O_mr.png](font/ucg_font_8x13O_mr.png)
 
-
 ![font/ucg_font_8x13_67_75.png](font/ucg_font_8x13_67_75.png)
 
-![font/ucg_font_8x13_75r.png](font/ucg_font_8x13_75r.png)
 
 ## 9x15
 
