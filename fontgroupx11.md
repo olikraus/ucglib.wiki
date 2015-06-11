@@ -181,35 +181,39 @@ Copyright string from the font file: "Public domain font.  Share and enjoy." or 
 
 ## 9x15
 
-![font/ucg_font_9x15.png](font/ucg_font_9x15.png) 
+![font/ucg_font_9x15_tf.png](font/ucg_font_9x15_tf.png) 
 
-![font/ucg_font_9x15r.png](font/ucg_font_9x15r.png)
+![font/ucg_font_9x15_tr.png](font/ucg_font_9x15_tr.png)
 
-![font/ucg_font_9x15B.png](font/ucg_font_9x15B.png) 
+![font/ucg_font_9x15B_tf.png](font/ucg_font_9x15B_tf.png) 
 
-![font/ucg_font_9x15Br.png](font/ucg_font_9x15Br.png)
+![font/ucg_font_9x15B_tr.png](font/ucg_font_9x15B_tr.png)
+
+![font/ucg_font_9x15_mf.png](font/ucg_font_9x15_mf.png) 
+
+![font/ucg_font_9x15_mr.png](font/ucg_font_9x15_mr.png)
+
+![font/ucg_font_9x15B_mf.png](font/ucg_font_9x15B_mf.png) 
+
+![font/ucg_font_9x15B_mr.png](font/ucg_font_9x15B_mr.png)
 
 ![font/ucg_font_9x15_67_75.png](font/ucg_font_9x15_67_75.png) 
 
 ![font/ucg_font_9x15_78_79.png](font/ucg_font_9x15_78_79.png)
 
-![font/ucg_font_9x15_75r.png](font/ucg_font_9x15_75r.png)
-
 ## 9x18
 
-![font/ucg_font_9x18.png](font/ucg_font_9x18.png) 
+![font/ucg_font_9x18_tf.png](font/ucg_font_9x18_tf.png) 
 
-![font/ucg_font_9x18r.png](font/ucg_font_9x18r.png)
+![font/ucg_font_9x18_tr.png](font/ucg_font_9x18_tr.png)
 
-![font/ucg_font_9x18B.png](font/ucg_font_9x18B.png) 
+![font/ucg_font_9x18B_tf.png](font/ucg_font_9x18B_tf.png) 
 
-![font/ucg_font_9x18Br.png](font/ucg_font_9x18Br.png)
+![font/ucg_font_9x18B_tr.png](font/ucg_font_9x18B_tr.png)
 
 ![font/ucg_font_9x18_67_75.png](font/ucg_font_9x18_67_75.png) 
 
 ![font/ucg_font_9x18_78_79.png](font/ucg_font_9x18_78_79.png)
-
-![font/ucg_font_9x18_75r.png](font/ucg_font_9x18_75r.png)
 
 ## 10x20
 
