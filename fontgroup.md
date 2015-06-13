@@ -43,7 +43,7 @@
 
 
 
-# Font Overview v1.00 and v1,01
+# Font Overview v1.00 and v1.01
 
 [fontgroupu8g_old](fontgroupu8g_old) Special u8g fonts
 
