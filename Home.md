@@ -21,10 +21,11 @@ Download stable ucglib from Bintray: [![](https://api.bintray.com/packages/olikr
   * [How to connect a PCF8833 display](connectpcf8833)
   * [How to connect a SSD1351 display](connectssd1351)
 
-## Reference
+## Documentation
 
   * [Reference Manual](reference)
   * [Supported Displays](displays)
+  * Tutorials: [ST7735](connectst7735), [ILI9341](connectili9341), [PCF8833](connectpcf8833), [SSD1351](connectssd1351)
   * [Fonts, sorted by size](fontsize_old)
   * [Fonts, sorted by group](fontgroup)
 
