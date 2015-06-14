@@ -12,7 +12,11 @@ Download stable ucglib from Bintray: [![](https://api.bintray.com/packages/olikr
 
 [Download Ucglib Arduino Library v1.02 Prerelase](https://github.com/olikraus/Ucglib_Arduino/releases/latest)
 
-[Install Instructions for Libraries](http://www.arduino.cc/en/Guide/Libraries)
+[Install Instructions for Arduino Libraries](http://www.arduino.cc/en/Guide/Libraries)
+
+Please note: Arduino IDE 1.6.4 will show the Ucglib examples only after restart.
+
+![pic/arduino_ide_1_6_4_ucglib.png](pic/arduino_ide_1_6_4_ucglib.png)
 
 ## Documentation
 
