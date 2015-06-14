@@ -98,5 +98,21 @@ This page describes supported displays. Ucglib only supports color displays with
   * Controller Devices: `ucg_dev_ssd1351_18x128x128_ilsoft`, `ucg_dev_ssd1351_18x128x128_ft`
   * Extensions: `ucg_ext_ssd1351_18`, `ucg_ext_none`
 
+# LD50T6160
+
+  * Type: Color OLED
+  * Dimension: 160x128
+  * Color Depth: 18 Bit
+  * Interfaces: 6 Bit parallel
+
+## Arduino Constructor
+| **Constructor** | **Description** |
+|:----------------|:----------------|
+| Ucglib_LD50T6160_18x160x128_6Bit ucg( `d0`, `d1`, `d2`, `d3`, `d4`, `d5`, `wr`, `cd`, `[cs]`, `[reset]`) | 6 Bit parallel    |
+
+## Device Procedures
+  * Controller Device: `ucg_dev_ld50t6160_18x160x128_samsung`
+  * Extensions: `ucg_ext_ld50t6160_18`, `ucg_ext_none`
+
 
 
