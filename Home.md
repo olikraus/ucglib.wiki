@@ -16,9 +16,9 @@ Download stable ucglib from Bintray: [![](https://api.bintray.com/packages/olikr
 
 Please note: Arduino IDE 1.6.4 will show the Ucglib examples only after restart.
 
-![pic/arduino_ide_1_6_4_ucglib.png](pic/arduino_ide_1_6_4_ucglib.png)
+[![]pic/arduino_ide_1_6_4_ucglib.png](pic/arduino_ide_1_6_4_ucglib.png)
 
-![font/ucg_font_7x13_mf_short.png](font/ucg_font_7x13_mf_short.png)
+[![]font/ucg_font_7x13_mf_short.png](font/ucg_font_7x13_mf_short.png)
 
 ## Documentation
 
