@@ -14,7 +14,11 @@ Download stable ucglib from Bintray: [![](https://api.bintray.com/packages/olikr
 
 [Install Instructions for Arduino Libraries](http://www.arduino.cc/en/Guide/Libraries)
 
-Please note: Arduino IDE 1.6.4 will show the Ucglib examples only after restart in "File" > "Sketchbook" > "libraries".
+Please note: Arduino IDE 1.6.4 will show the Ucglib examples only after restart in 
+"File" > "Sketchbook" > "libraries".
+
+![](https://raw.githubusercontent.com/wiki/olikraus/ucglib/pic/arduino_ide_1_6_4_ucglib.png)
+
 
 [//]: # (the following line does not work)
 [//]: # (  ![pic/arduino_ide_1_6_4_ucglib.png](pic/arduino_ide_1_6_4_ucglib.png) )
