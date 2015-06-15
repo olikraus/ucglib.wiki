@@ -96,9 +96,8 @@ All existing fonts have to be renamed:
 
 ## Font Mode UCG_FONT_MODE_SOLID
 
-This mode is still supported, however, this mode requires special fonts. 
-`_tf`, `_tr` and `_tn` will not look very nicely, use `_hf`, `_hr`, `_hn` or 
-`_mf`, `_mr` and `_mn` (whatever is avialable).
+This mode is still supported, however, this mode requires special fonts. Use `_hf`, `_hr`, `_hn` or 
+`_mf`, `_mr` and `_mn` (whatever is avialable) for best quality.
 
 ![ref/solid_font_variants.png](ref/solid_font_variants.png)
 
