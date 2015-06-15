@@ -570,8 +570,7 @@ void Ucglib::setFont(const ucg_fntpgm_uint8_t *font)
   * **Description:** Set the current font for all text and print procedures.
 All fonts will start with `ucg_font_` and will have a two character postfix (since v1.02). 
 These two characters 
-indicate (1) the purpose of the font (`t` transparent, `m` monospace, see below for 
-a complete list) and (2) the number of glyphs in the font (`f` full, `r` reduced, see below).  
+indicate (1) the purpose of the font (`t` transparent, `m` monospace, `h` common height, `8` 8x8 box) and (2) the number of glyphs in the font (`f` full, `r` reduced, `n` numbers).  
   * **Arguments:**
     * `font`: Pointer to the ucg font. Fonts, which are part of Ucglib start `ucg_font_`. A list of all available fonts is [here](fontsize_old).
   * **Returns:** 0, if the init procedure fails.
