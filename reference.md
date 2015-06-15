@@ -508,7 +508,7 @@ ucg_int_t Ucglib::getWidth(void)
 ```
 size_t Ucglib::print()
 ```
-  * **Description:** Print text or values. The print function is identical to `Serial.print` from the Arduino Environment ([see Serial.print](http://arduino.cc/en/Serial/Print)). The position of the output is defined by `setPrintPos()`, the writing direction is defined by `setPrintDir()`. Values and text will have the current color from index 0. If the [setFontMode](reference#setfontmode) is `UCG_FONT_MODE_SOLID`, then the background color is defined by color index 1 (`ucg.setColor(1, r, g, b)`)
+  * **Description:** Print text or values. The print function is identical to `Serial.print` from the Arduino Environment ([see Serial.print](http://arduino.cc/en/Serial/Print)). The position of the output is defined by `setPrintPos()`, the writing direction is defined by `setPrintDir()`. Values and text will have the current color from index 0. If the [setFontMode](reference#setfontmode) is `UCG_FONT_MODE_SOLID`, then the background color is defined by color index 1 (`ucg.setColor(1, r, g, b)`). For best results use `h`, `m` or `8` fonts with `UCG_FONT_MODE_SOLID` (see also [setFont](reference#setFont)).
   * **Arguments:** None.
   * **Returns:** Number of characters.
   * **See also:** [setPrintDir](reference#setprintdir) [setPrintPos](reference#setprintpos) [Serial.print](http://arduino.cc/en/Serial/Print)
