@@ -25,14 +25,14 @@ Please note: Arduino IDE 1.6.4 will show the Ucglib examples only after restart 
 
 ## Documentation
 
-  * [Reference Manual](reference)
-  * [Supported Displays](displays)
-  * [Gallery](gallery)
-  * Tutorials: [ST7735](connectst7735), [ILI9341](connectili9341), [PCF8833](connectpcf8833)
-  * [Fonts, sorted by size](fontsize_old)
-  * [Fonts, sorted by group](fontgroup)
+  * [Reference Manual](/olikraus/ucglib/wiki/reference)
+  * [Supported Displays](/olikraus/ucglib/wiki/displays)
+  * [Gallery](/olikraus/ucglib/wiki/gallery)
+  * Tutorials: [ST7735](/olikraus/ucglib/wiki/connectst7735), [ILI9341](/olikraus/ucglib/wiki/connectili9341), [PCF8833](/olikraus/ucglib/wiki/connectpcf8833)
+  * [Fonts, sorted by size](/olikraus/ucglib/wiki/fontsize_old)
+  * [Fonts, sorted by group](/olikraus/ucglib/wiki/fontgroup)
 
 ## Library Information
 
-  * [Ucglib Hardware Abstraction Layer](hal)
-  * [SDL debugging environment for Ucglib (Ubuntu/Linux)](sdl)
+  * [Ucglib Hardware Abstraction Layer](/olikraus/ucglib/wiki/hal)
+  * [SDL debugging environment for Ucglib (Ubuntu/Linux)](/olikraus/ucglib/wiki/sdl)
