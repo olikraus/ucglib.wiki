@@ -96,9 +96,8 @@ All existing fonts have to be renamed:
 
 ## Font Mode UCG_FONT_MODE_SOLID
 
-This mode is still supported, however, this mode requires special fonts. 
-`_tf`, `_tr` and `_tn` will not look very nicely, use `_hf`, `_hr`, `_hn` or 
-`_mf`, `_mr` and `_mn` (whatever is avialable).
+This mode is still supported, however, this mode requires special fonts. Use `_hf`, `_hr`, `_hn` or 
+`_mf`, `_mr` and `_mn` (whatever is avialable) for best quality.
 
 ![ref/solid_font_variants.png](ref/solid_font_variants.png)
 
@@ -508,7 +507,7 @@ ucg_int_t Ucglib::getWidth(void)
 ```
 size_t Ucglib::print()
 ```
-  * **Description:** Print text or values. The print function is identical to `Serial.print` from the Arduino Environment ([see Serial.print](http://arduino.cc/en/Serial/Print)). The position of the output is defined by `setPrintPos()`, the writing direction is defined by `setPrintDir()`. Values and text will have the current color from index 0. If the [setFontMode](reference#setfontmode) is `UCG_FONT_MODE_SOLID`, then the background color is defined by color index 1 (`ucg.setColor(1, r, g, b)`)
+  * **Description:** Print text or values. The print function is identical to `Serial.print` from the Arduino Environment ([see Serial.print](http://arduino.cc/en/Serial/Print)). The position of the output is defined by `setPrintPos()`, the writing direction is defined by `setPrintDir()`. Values and text will have the current color from index 0. If the [setFontMode](reference#setfontmode) is `UCG_FONT_MODE_SOLID`, then the background color is defined by color index 1 (`ucg.setColor(1, r, g, b)`). For best results use `h`, `m` or `8` fonts with `UCG_FONT_MODE_SOLID` (see also [setFont](reference#setfont)).
   * **Arguments:** None.
   * **Returns:** Number of characters.
   * **See also:** [setPrintDir](reference#setprintdir) [setPrintPos](reference#setprintpos) [Serial.print](http://arduino.cc/en/Serial/Print)
@@ -570,8 +569,7 @@ void Ucglib::setFont(const ucg_fntpgm_uint8_t *font)
   * **Description:** Set the current font for all text and print procedures.
 All fonts will start with `ucg_font_` and will have a two character postfix (since v1.02). 
 These two characters 
-indicate (1) the purpose of the font (`t` transparent, `m` monospace, see below for 
-a complete list) and (2) the number of glyphs in the font (`f` full, `r` reduced, see below).  
+indicate (1) the purpose of the font (`t` transparent, `m` monospace, `h` common height, `8` 8x8 box) and (2) the number of glyphs in the font (`f` full, `r` reduced, `n` numbers).  
   * **Arguments:**
     * `font`: Pointer to the ucg font. Fonts, which are part of Ucglib start `ucg_font_`. A list of all available fonts is [here](fontsize_old).
   * **Returns:** 0, if the init procedure fails.
