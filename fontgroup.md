@@ -1,4 +1,4 @@
-# Font Overview v1.02
+# Font Overview v1.2
 
 [fontgroupu8g](fontgroupu8g) Special u8g fonts
 
