@@ -2,7 +2,7 @@
 
 True color TFT and OLED graphics library for embedded systems.
 
-Supported controller: ST7735, ILI9341, PCF8833, SSD1351, LD50T6160 (v1.02), ILI9163 (v1.02).
+Supported controller: ST7735, ILI9341, PCF8833, SSD1351, LD50T6160 (v1.2), ILI9163 (v1.2).
 
 ## Download
 
@@ -22,10 +22,10 @@ Download ucglib v1.01 from Bintray: [![](https://api.bintray.com/packages/olikra
   * [Supported Displays](/olikraus/ucglib/wiki/displays)
   * [Gallery](/olikraus/ucglib/wiki/gallery)
   * Tutorials: [ST7735](/olikraus/ucglib/wiki/connectst7735), [ILI9341](/olikraus/ucglib/wiki/connectili9341), [PCF8833](/olikraus/ucglib/wiki/connectpcf8833)
-  * [Fonts, sorted by size (v1.02)](/olikraus/ucglib/wiki/fontsize)
+  * [Fonts, sorted by size (v1.2)](/olikraus/ucglib/wiki/fontsize)
   * [Fonts, sorted by size (v1.01)](/olikraus/ucglib/wiki/fontsize_old)
   * [Fonts, sorted by group](/olikraus/ucglib/wiki/fontgroup)
-  * [Fonts, monospace subset (v1.02)](/olikraus/ucglib/wiki/fontmono)
+  * [Fonts, monospace subset (v1.2)](/olikraus/ucglib/wiki/fontmono)
 
 
 
