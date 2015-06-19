@@ -5,7 +5,7 @@
 
 Name: **GNU Unifont**
 
-Unifont has been updated for Ucglib v1.02.
+Unifont has been updated for Ucglib v1.2.
 
 Download location: ftp://ftp.gnu.org/gnu/unifont/unifont-7.0.06/
 
