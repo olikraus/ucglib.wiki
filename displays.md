@@ -2,7 +2,8 @@
 
 This page describes supported displays. Ucglib only supports color displays with internal controller and local display RAM. The setup for Ucglib depends on the internal controller, which is build into the color display.
 
-Alternative names and descriptions for the pins
+Alternative names and descriptions for the pins:
+
 | **Ucglib Pin Name** | *Description** | **Other Names* |
 |:----------------|:----------------|:----------------|
 | sclk | SPI clock signal | CLK, SCK |
