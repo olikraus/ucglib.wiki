@@ -6,7 +6,7 @@ Supported controller: ST7735, ILI9341, PCF8833, SSD1351, LD50T6160 (v1.2), ILI91
 
 ## Download
 
-Ucglib can be installed directly from the library manager in the Arduino IDE: [Install Instructions for Arduino Libraries](http://www.arduino.cc/en/Guide/Libraries).
+Ucglib can be installed by using the library manager of the Arduino IDE: [Install Instructions for Arduino Libraries](http://www.arduino.cc/en/Guide/Libraries).
 
 [//]: # ([Manual Download Ucglib Arduino Library](https://github.com/olikraus/Ucglib_Arduino/releases/latest))
 
