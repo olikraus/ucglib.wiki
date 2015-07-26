@@ -4,7 +4,7 @@ This page describes supported displays. Ucglib only supports color displays with
 
 Alternative names and descriptions for the pins:
 
-| **Ucglib Pin Name** | *Description** | **Other Names* |
+| **Ucglib Pin Name** | **Description** | **Other Names** |
 |:----------------|:----------------|:----------------|
 | sclk | SPI clock signal | CLK, SCK |
 | data | SPI data signal | DIN, SDI, MOSI |
