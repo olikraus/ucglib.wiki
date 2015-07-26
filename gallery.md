@@ -2,7 +2,7 @@
 
 ![pic/seps225_uno.jpg](pic/seps225_uno.jpg)
 
-A nice [128x128 OLED Module](http://oled.jimdo.com/2014/02/21/ug-2828gdeaf02-oled-module-for-arduino/) with SEPS225 controller. Support added in Ucglib 1.3.
+A nice [128x128 OLED Module](http://oled.jimdo.com/2014/02/21/ug-2828gdeaf02-oled-module-for-arduino/) with SEPS225 controller. Support added in Ucglib 1.3. The brightness difference of the background blue color is caused by the short exposure time of the picture. 
 
 
 # SSD1331 OLED
