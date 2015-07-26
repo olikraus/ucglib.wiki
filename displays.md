@@ -77,6 +77,19 @@ This page describes supported displays. Ucglib only supports color displays with
   * Controller Device: `ucg_dev_pcf8833_16x132x132`
   * Extensions: `ucg_ext_pcf8833_16`, `ucg_ext_none`
 
+# SSD1331
+
+  * Type: Color OLED
+  * Dimension: 96x64
+  * Color Depth: 16 Bit (Note: The interface uses 18 bit transfers, but the display only has 16 bit color depth)
+  * Interfaces: HW SPI, SW SPI
+  * Tutorial: n.a.
+
+## Arduino Constructor
+| **Constructor** | **Description** |
+|:----------------|:----------------|
+| Ucglib\_SSD1331\_18x96x64\_UNIVISION\_SWSPI ucg(`sclk`, `data`, `cd`, `cs`, `[reset]`) | Software SPI    |
+| Ucglib\_SSD1331\_18x96x64\_UNIVISION\_HWSPI ucg(`cd`, `cs`, `[reset]`) | Hardware SPI    |
 
 # SSD1351
 
@@ -113,6 +126,20 @@ This page describes supported displays. Ucglib only supports color displays with
 ## Device Procedures
   * Controller Device: `ucg_dev_ld50t6160_18x160x128_samsung`
   * Extensions: `ucg_ext_ld50t6160_18`, `ucg_ext_none`
+
+# SEPS225
+
+  * Type: Color OLED
+  * Dimension: 96x64
+  * Color Depth: 16 Bit (Note: The display supports 18 bit, but the SPI interface of the controller only allows 16 bit color depth with byte transfers)
+  * Interfaces: HW SPI, SW SPI
+  * Tutorial: n.a.
+
+## Arduino Constructor
+| **Constructor** | **Description** |
+|:----------------|:----------------|
+| Ucglib\_SEPS225\_16x128x128\_UNIVISION\_SWSPI ucg(`sclk`, `data`, `cd`, `cs`, `[reset]`) | Software SPI    |
+| Ucglib\_SEPS225\_16x128x128\_UNIVISION\_SWSPI ucg(`cd`, `cs`, `[reset]`) | Hardware SPI    |
 
 
 
