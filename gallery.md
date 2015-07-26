@@ -2,7 +2,7 @@
 
 ![pic/ssd1331_uno.jpg](pic/ssd1331_uno.jpg)
 
-Added to version 1.3: Support for SSD1331 OLEDS. Usually OLEDs with this controller are very small. The Ucglib logo does not fully fit on this 96x64 display. The picture shows the [WaveShare 96x64 OLED](http://www.wvshare.com/product/0.95inch-RGB-OLED-A.htm)
+Added to version 1.3: Support for SSD1331 OLEDS. Usually OLEDs with this controller are very small. The Ucglib logo does not fully fit on this 96x64 display. The picture shows a [WaveShare 96x64 OLED](http://www.wvshare.com/product/0.95inch-RGB-OLED-A.htm).
 
 # ILI9163
 
