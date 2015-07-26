@@ -12,6 +12,7 @@ Supported controller: ST7735, ILI9341, PCF8833, SSD1351, LD50T6160 (v1.2), ILI91
 
 Download ucglib v1.01 from Bintray: [![](https://api.bintray.com/packages/olikraus/Ucglib/Arduino/images/download.png)](https://bintray.com/olikraus/Ucglib/Arduino/_latestVersion)
 
+[Download BDF font converter](https://drive.google.com/folderview?id=0B5b6Dv0wCeCRfi1xM0l5eDdzSnhiSHY3X3JXZi0wOHZFNzRYOTZEZ0M5ZWp1Z3BTYzhkU2M&usp=sharing)
 
 [Install Instructions for Arduino Libraries](http://www.arduino.cc/en/Guide/Libraries)
 
