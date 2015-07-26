@@ -2,7 +2,7 @@
 
 True color TFT and OLED graphics library for embedded systems.
 
-Supported controller: ST7735, ILI9341, PCF8833, SSD1351, LD50T6160 (v1.2), ILI9163 (v1.2).
+Supported controller: ST7735, ILI9341, PCF8833, SSD1351, LD50T6160 (v1.2), ILI9163 (v1.2), SSD1331 (v1.3), SEPS225 (v1.3).
 
 ## Download
 
