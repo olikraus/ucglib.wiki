@@ -555,7 +555,7 @@ void Ucglib::setColor(uint8_t r, uint8_t g, uint8_t b)
 ```
   * **Description:** Defines up to four different colors for the graphics primitives. Most commands will use the color at index position 0. If the index (first argument) is skipped, then the color is stored as index 0.
   * **Arguments:**
-    * `idx`, `y`: Upper left position of the drawing area.
+    * `idx`: The index of the color being set. See each drawing function to determine the index to use. (Default: 0)
     * `r`, `g`, `b`: Red, green and blue component of the color. Color range is always from 0 to 255 for each of the color components.
   * **Returns:** -
   * **See also:**
