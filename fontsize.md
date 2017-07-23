@@ -1,4 +1,4 @@
-# All Ucglib Fonts, Captial A Height
+# All Ucglib Fonts, Capital A Height
 
 ## 4 Pixel Height
 ![font/ucg_font_p01type_hf_short.png](font/ucg_font_p01type_hf_short.png)
