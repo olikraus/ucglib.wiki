@@ -32,6 +32,8 @@
     * [getStrWidth](#getstrwidth)
     * [getUcg](#getucg)
     * [getWidth](#getwidth)
+    * [powerDown](#powerdown)
+    * [powerUp](#powerup)
     * [print](#print)
     * [setClipRange](#setcliprange)
     * [setColor](#setcolor)
@@ -501,6 +503,26 @@ ucg_int_t Ucglib::getWidth(void)
   * **Arguments:** None.
   * **Returns:** The width of the display.
   * **See also:** [getHeight](reference#getheight)
+
+## powerDown
+  * **C++ Prototype:**
+```
+void Ucglib::powerDown(void)
+```
+  * **Description:** Put display into power down state (not implemented for all displays).
+  * **Arguments:** None.
+  * **Returns:** -
+  * **See also:** [powerUp](reference#powerUp)
+
+## powerUp
+  * **C++ Prototype:**
+```
+void Ucglib::powerUp(void)
+```
+  * **Description:** Wakeup display from power down state (not implemented for all displays).
+  * **Arguments:** None.
+  * **Returns:** -
+  * **See also:** [powerDown](reference#powerDown)
 
 ## print
   * **C++ Prototype:**
